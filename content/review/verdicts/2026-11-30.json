@@ -1,0 +1,7 @@
+{
+  "note": "2026-11-30",
+  "commit": "cb6fb77535bc35546b412a7e5343ca02d4efa92a",
+  "verdict": "APPROVED",
+  "at": "2026-11-29T16:46:53.085Z",
+  "notes": "Fixed by the review run, then approved:\n1. Dek: old \"while banks and labs are still working out how to show these systems behave\"; sources: AISI study \"calls into question what those tests actually prove\" (Decoder); NH article says nothing about banks working out how to show behavior. New: \"while a UK study questions what safety tests for AI agents prove.\"\n2. Section 1: old \"That is a lot of people trying something new in one day\"; source gives only \"One-third of shoppers used an AI agent for the first time\" and says \"the actual volume is likely still low\". Cut the sentence clause.\n3. Section 3: old \"NH NongHyup Bank has laid out ... The bank also says it will\"; source: \"According to financial industry sources ... the bank laid out\", \"The bank will ... put in place a basis\". New: attributed to industry sources cited by Seoul Economic Daily, and \"The bank will also put in place\"."
+}
