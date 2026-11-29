@@ -2,7 +2,7 @@
   "date": "2026-11-30",
   "publishedAt": "2026-11-30T07:00:00+07:00",
   "title": "Agent volume is growing, and the proof is still thin",
-  "dek": "Shopping agents had a record Friday, while banks and labs are still working out how to show these systems behave.",
+  "dek": "Shopping agents had a record Friday, while a UK study questions what safety tests for AI agents prove.",
   "lead": "2026-11-29-stripe-black-friday-ai-agent-spending",
   "stories": [
     "2026-11-29-nh-nonghyup-ai-strategy",
@@ -12,7 +12,7 @@
   "body": [
     {
       "head": "A record day for shopping agents",
-      "text": "Stripe data, as relayed by The Decoder, puts Black Friday as the busiest day yet for AI shopping agents. Transaction volume rose 36 percent from the previous record, according to Stripe employee Ernie Tedeschi, and one-third of shoppers used an AI agent for the first time. That is a lot of people trying something new in one day, and payments teams will want to know what those first-time customers expect when something goes wrong.",
+      "text": "Stripe data, as relayed by The Decoder, puts Black Friday as the busiest day yet for AI shopping agents. Transaction volume rose 36 percent from the previous record, according to Stripe employee Ernie Tedeschi, and one-third of shoppers used an AI agent for the first time. Payments teams will want to know what those first-time customers expect when something goes wrong.",
       "support": [
         "Black Friday was the busiest day yet for AI shopping agents.",
         "Transaction volume rose 36 percent from the previous record, Stripe employee Ernie Tedeschi writes , citing Stripe and Link data.",
@@ -29,8 +29,9 @@
     },
     {
       "head": "A bank plans around agents",
-      "text": "Meanwhile, NH NongHyup Bank has laid out five strategic initiatives, and one of them is building a trust-based agentic AI bank, which starts with redesigning operations around AI. The bank also says it will put in place a basis for using the technology with reliability and accountability, and that is the part worth watching as it expands.",
+      "text": "According to financial industry sources cited by Seoul Economic Daily, NH NongHyup Bank has laid out five strategic initiatives, and one of them is building a trust-based agentic AI bank, which starts with redesigning operations around AI. The bank will also put in place a basis for using the technology with reliability and accountability, and that is the part worth watching as it expands.",
       "support": [
+        "According to financial industry sources on the 29th, NH NongHyup Bank set its management vision for next year as \"finance that breaks limits, widens possibilities and opens a new era — super-intelligence, super-finance and an unrivaled competitive edge.\"",
         "To that end, the bank laid out five strategic initiatives: shared growth with customers, building a trust-based agentic AI bank, driving the nation's future growth, strengthening trust and accountable management, and establishing a foundation for sustainable management.",
         "Building a trust-based agentic AI bank starts with redesigning operations around AI.",
         "The bank will expand the use of AI across management and sales decision-making as well as customer service to raise productivity, and will put in place a basis for using the technology with reliability and accountability."
