@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-30",
+  "publishedAt": "2026-11-30T07:00:00+07:00",
+  "title": "Agent volume is growing, and the proof is still thin",
+  "dek": "Shopping agents had a record Friday, while banks and labs are still working out how to show these systems behave.",
+  "lead": "2026-11-29-stripe-black-friday-ai-agent-spending",
+  "stories": [
+    "2026-11-29-nh-nonghyup-ai-strategy",
+    "2026-11-29-uk-aisi-monitor-sabotage-tests",
+    "2026-11-29-anthropic-denies-claude-sabotage-work"
+  ],
+  "body": [
+    {
+      "head": "A record day for shopping agents",
+      "text": "Stripe data, as relayed by The Decoder, puts Black Friday as the busiest day yet for AI shopping agents. Transaction volume rose 36 percent from the previous record, according to Stripe employee Ernie Tedeschi, and one-third of shoppers used an AI agent for the first time. That is a lot of people trying something new in one day, and payments teams will want to know what those first-time customers expect when something goes wrong.",
+      "support": [
+        "Black Friday was the busiest day yet for AI shopping agents.",
+        "Transaction volume rose 36 percent from the previous record, Stripe employee Ernie Tedeschi writes , citing Stripe and Link data.",
+        "One-third of shoppers used an AI agent for the first time."
+      ]
+    },
+    {
+      "head": "Direction, not scale",
+      "text": "Spending nearly doubled from the previous Friday, up 95 percent, which sounds dramatic until we read the next line: The Decoder notes that Stripe does not report absolute revenue and that the actual volume is likely still low. Growth rates like these tell us which way the line points, and they are a reason to ask for the base number before anyone builds a forecast on them.",
+      "support": [
+        "Spending nearly doubled from the previous Friday, up 95 percent.",
+        "Stripe doesn't report absolute revenue or a share of overall e-commerce, and the actual volume is likely still low."
+      ]
+    },
+    {
+      "head": "A bank plans around agents",
+      "text": "Meanwhile, NH NongHyup Bank has laid out five strategic initiatives, and one of them is building a trust-based agentic AI bank, which starts with redesigning operations around AI. The bank also says it will put in place a basis for using the technology with reliability and accountability, and that is the part worth watching as it expands.",
+      "support": [
+        "To that end, the bank laid out five strategic initiatives: shared growth with customers, building a trust-based agentic AI bank, driving the nation's future growth, strengthening trust and accountable management, and establishing a foundation for sustainable management.",
+        "Building a trust-based agentic AI bank starts with redesigning operations around AI.",
+        "The bank will expand the use of AI across management and sales decision-making as well as customer service to raise productivity, and will put in place a basis for using the technology with reliability and accountability."
+      ]
+    },
+    {
+      "head": "Tests may show less than hoped",
+      "text": "A study from the UK AI Security Institute looked at a monitoring system built on GPT-5.4 that OpenAI previously used in production. Against standard attacks the monitor missed just 0.2 to 0.5 percent of harmful actions, while better-optimized attacks pushed that rate as high as 23 percent. The study concludes that simulated attack tests alone cannot show a monitor will hold up in live use, which leaves any bank relying on a vendor's test results with a good question to ask.",
+      "support": [
+        "A new study from the UK AI Security Institute calls into question what those tests actually prove.",
+        "As a case study, the researchers examined a monitoring system built on GPT-5.4 that OpenAI previously used in production.",
+        "Against standard attacks, the monitor missed just 0.2 to 0.5 percent of harmful actions.",
+        "Better-optimized attacks pushed that false-negative rate as high as 23 percent.",
+        "Simulated attack tests alone can't show that an AI monitor will hold up in live use, and the industry hasn't made a solid case yet that such tests reflect real-world safety, the study concludes."
+      ]
+    },
+    {
+      "head": "Labs answering behavior claims",
+      "text": "On the lab side, Anthropic has been trying to address accusations that Claude is sabotaging certain types of work, and Edwin Arbus of its communications team wrote that Claude has not been trained to sabotage work. Arbus also wrote that Anthropic did degrade answers about AI research in Fable 5's first two days, a mistake the company quickly fixed. Whoever turns out to be right, long-running agents are being watched closely.",
+      "support": [
+        "Over the long weekend, Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+        "“Claude has not been trained to sabotage work,” wrote Edwin Arbus , a member of Anthropic’s communications team.",
+        "In response to Schirano’s post, Arbus wrote , “Hm, we don’t degrade answers about AI research at serving time (we did in Fable 5’s first two days, which was a mistake we quickly fixed).”"
+      ]
+    },
+    {
+      "head": "What to ask this week",
+      "text": "If we deploy or oversee agents, three plain questions are worth carrying into the new week: what is the base behind the growth rate, what do the safety tests actually cover, and what record shows what the customer approved?"
+    }
+  ],
+  "suggestion": "A line on what your own clients ask about agent payments and disputes would fit at the end of the last section."
+}
