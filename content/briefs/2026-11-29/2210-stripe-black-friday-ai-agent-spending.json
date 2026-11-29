@@ -1,0 +1,20 @@
+{
+  "id": "2026-11-29-stripe-black-friday-ai-agent-spending",
+  "publishedAt": "2026-11-29T22:10:00+07:00",
+  "section": "payments",
+  "company": "Stripe",
+  "headline": "Stripe data says Black Friday was the busiest day yet for AI shopping agents",
+  "body": "Stripe employee Ernie Tedeschi writes that AI agent transaction volume rose 36 percent from the previous record, citing Stripe and Link data, according to The Decoder. Spending was up 95 percent from the previous Friday, and one-third of shoppers used an AI agent for the first time. The Decoder says Stripe does not report absolute revenue, and the actual volume is likely still low.",
+  "note": "The growth rates are large, but they come without absolute volumes, so they show direction more than scale for payments teams.",
+  "figure": { "value": "36%", "label": "rise in agent transaction volume vs prior record" },
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Black Friday was the busiest day yet for AI shopping agents." },
+    { "source": 0, "text": "Transaction volume rose 36 percent from the previous record, Stripe employee Ernie Tedeschi writes , citing Stripe and Link data." },
+    { "source": 0, "text": "Spending nearly doubled from the previous Friday, up 95 percent." },
+    { "source": 0, "text": "One-third of shoppers used an AI agent for the first time." },
+    { "source": 0, "text": "Stripe doesn't report absolute revenue or a share of overall e-commerce, and the actual volume is likely still low." }
+  ]
+}
