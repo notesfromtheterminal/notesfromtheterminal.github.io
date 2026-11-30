@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-01",
+  "commit": "4db3d28ae68a011b90a1196e2d3e4bfaddfdcaf2",
+  "verdict": "APPROVED",
+  "at": "2026-11-30T16:47:21.448Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 1. Note: \"to stop models from autonomously building their successors\". Source: \"would keep AI models from autonomously building their successors without human understanding\". New: \"to keep models from autonomously building their successors without human understanding.\"\n2. Section 4. Note: \"and the request puts the evidence behind a safety claim in front of lawmakers\". Source makes no such claim. Cut.\n3. Section 5. Note: \"noted it is deepening interconnections\". Source: \"is also contributing to a deepening of interconnections\". New: \"said it is contributing to a deepening of interconnections\".\n4. Section 5. Note: \"some private credit funds are becoming more selective\" stated as fact. Source: \"Recent market intelligence suggests that some private credit funds are becoming more selective\". New: \"recent market intelligence suggests some private credit funds are becoming more selective\"."
+}
