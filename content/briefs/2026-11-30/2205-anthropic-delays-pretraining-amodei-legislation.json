@@ -1,0 +1,22 @@
+{
+  "id": "2026-11-30-anthropic-delays-pretraining-amodei-legislation",
+  "publishedAt": "2026-11-30T22:05:00+07:00",
+  "section": "rules",
+  "tags": ["models"],
+  "star": true,
+  "company": "Anthropic",
+  "headline": "Anthropic delays pretraining of its next models by at least six weeks, Amodei writes",
+  "body": "In his essay \"We Must Pace the Frontier, Part 2,\" Dario Amodei writes that Anthropic delayed pretraining for its next generation by at least six weeks, from November to January. The Decoder reports that Amodei also proposes binding legislation, including a legal waiting period, initially 60 to 90 days, against models autonomously building their successors.",
+  "note": "Amodei points to Federal Reserve supervision as the model for outside evaluators, a reminder that bank-style oversight is becoming the reference point for frontier AI.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "In his essay \"We Must Pace the Frontier, Part 2,\" Dario Amodei writes that Anthropic is slowing development of its most powerful AI models." },
+    { "source": 0, "text": "The company delayed pretraining for its next generation by at least six weeks, from November to January." },
+    { "source": 0, "text": "CEO Dario Amodei is also calling for binding legislation targeting leading AI developers." },
+    { "source": 0, "text": "Amodei is also proposing five principles for binding AI legislation, including mandatory waiting periods to slow self-improving AI." },
+    { "source": 0, "text": "A legal waiting period, initially 60 to 90 days, would keep AI models from autonomously building their successors without human understanding." },
+    { "source": 0, "text": "Amodei points to Federal Reserve supervision as a model." }
+  ]
+}
