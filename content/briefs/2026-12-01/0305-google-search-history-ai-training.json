@@ -14,7 +14,7 @@
     { "source": 0, "text": "Google is backing away from a controversial policy change announced earlier this year that allowed the tech giant to train its AI models on users’ search history unless they turned off search history entirely." },
     { "source": 0, "text": "On Monday, Google said that it will now decouple users’ search history from allowing the data to be used for AI training." },
     { "source": 0, "text": "That means users can continue recording and accessing the search history associated with their Google account without being forced to let Google train its AI models on their data." },
-    { "source": 0, "text": "Previously, Google provided a way to opt out of AI training, but it wasn’t a standalone control, which made it an all-or-nothing choice." },
+    { "source": 0, "text": "Previously, Google provided a way to opt out of AI training, but it wasn’t a stand-alone control, which made it an all-or-nothing choice." },
     { "source": 0, "text": "The setting will be rolling out globally over the months ahead, the company added." },
     { "source": 0, "text": "Google didn’t share the reason for backtracking, but the policy certainly had its critics." },
     { "source": 0, "text": "Nonprofit advocacy groups, like the Electronic Frontier Foundation and the Consumer Federation of America, had raised concerns about the burden this change had placed on consumers to protect their data." },
