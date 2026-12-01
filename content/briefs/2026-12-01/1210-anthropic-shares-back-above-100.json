@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-01-anthropic-shares-back-above-100",
+  "publishedAt": "2026-12-01T12:10:00+07:00",
+  "section": "deals",
+  "tags": [
+    "models"
+  ],
+  "company": "Anthropic",
+  "headline": "Anthropic shares closed up nearly 16%, back above $100 after volatile debut week",
+  "body": "Anthropic shares closed up nearly 16% on Monday, back above $100 for the first time since the company's debut, CNBC says. Shares had a volatile first week of trading after a record initial public offering.",
+  "note": "Anthropic listed on Nasdaq on November 19 and warned investors it would have to balance safety with its commercial interests. For banks weighing it as a model vendor, that trade-off is now in front of public shareholders.",
+  "figure": {
+    "value": "Nearly 16%",
+    "label": "Anthropic share price gain at Monday's close"
+  },
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Shares of the newly public AI lab closed up nearly 16% on Monday, putting it back above $100 for the first time since its debut after a volatile initial week of trading."
+    },
+    {
+      "source": 0,
+      "text": "Amodei's latest essay expands on many of his previous ideas on AI safety, and is his first major post since the company began trading on the Nasdaq after a record initial public offering."
+    },
+    {
+      "source": 0,
+      "text": "The company repeatedly warned investors ahead of its Nasdaq debut that it would have to work to balance safety and its commercial interests."
+    },
+    {
+      "source": 0,
+      "text": "The essay marks Amodei's first major post since Anthropic's historic initial public offering on Nov. 19."
+    }
+  ]
+}
