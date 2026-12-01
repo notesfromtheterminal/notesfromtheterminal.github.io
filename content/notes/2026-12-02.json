@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "publishedAt": "2026-12-02T07:00:00+07:00",
+  "title": "Labs propose limits while shareholders look on",
+  "dek": "OpenAI describes limits with no enforcer, and Anthropic now trades publicly.",
+  "lead": "2026-12-01-openai-superintelligence-limits-no-mechanism",
+  "stories": [
+    "2026-12-01-anthropic-shares-back-above-100"
+  ],
+  "body": [
+    {
+      "head": "OpenAI proposes limits without an enforcer",
+      "text": "A few hours after Dario Amodei published a detailed essay on pacing the frontier, Sam Altman and Greg Brockman wrote their own post, with far fewer details and no mention of government involvement. They propose \"evolving limits on how smart superintelligence becomes relative to people\", and unlike Amodei they don't propose any mechanisms to enforce them. For those of us who work around supervision, that is the first thing to notice: a limit with nobody assigned to hold it.",
+      "support": [
+        "A few hours after Anthropic CEO Dario Amodei published a detailed essay outlining legislative proposals for pacing the frontier of AI, OpenAI CEO Sam Altman and President Greg Brockman wrote their own blog post in a similar spirit — albeit with far fewer details and no mention of government involvement.",
+        "Instead, Altman and Brockman propose “evolving limits on how smart superintelligence becomes relative to people.”",
+        "Unlike Amodei, Altman and Brockman don’t propose any mechanisms to enforce the limits they describe."
+      ]
+    },
+    {
+      "head": "Both labs point to a pause",
+      "text": "Like Anthropic, OpenAI pointed to a pause in its own work as evidence of its commitment, saying it paused training and evaluation of its most capable models in September \"at a real competitive cost\". The limits themselves would shift as confidence in safety, security and alignment techniques increases. In a bank we would call that a self-assessed control, and we already know how much weight to give those until someone independent tests them.",
+      "support": [
+        "Like Anthropic, OpenAI pointed to a pause in its own work as evidence of its commitment, saying it paused training and evaluation of its most capable models in September “at a real competitive cost.”",
+        "The limits would shift based on confidence in safety, security, and alignment techniques increases."
+      ]
+    },
+    {
+      "head": "Anthropic now has public shareholders",
+      "text": "Meanwhile Anthropic shares closed up nearly 16% on Monday, back above $100 for the first time since the debut, after a volatile first week of trading. The company repeatedly warned investors ahead of its Nasdaq debut that it would have to work to balance safety and its commercial interests. Amodei's essay is his first major post since the offering on Nov. 19.",
+      "support": [
+        "Shares of the newly public AI lab closed up nearly 16% on Monday, putting it back above $100 for the first time since its debut after a volatile initial week of trading.",
+        "The company repeatedly warned investors ahead of its Nasdaq debut that it would have to work to balance safety and its commercial interests.",
+        "The essay marks Amodei's first major post since Anthropic's historic initial public offering on Nov. 19."
+      ]
+    },
+    {
+      "head": "What to ask your vendors",
+      "text": "Put the day's stories next to each other and we have limits that are described but not enforced, and a lab that now answers to public shareholders. If we are on the buying side of any of these vendors, the useful question is which commitments a vendor can show us evidence for, and which are intentions."
+    }
+  ]
+}
