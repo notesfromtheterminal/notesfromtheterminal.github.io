@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-02-codex-browser-desktop-control",
+  "publishedAt": "2026-12-02T03:05:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "OpenAI",
+  "headline": "OpenAI's Codex can now control a browser and desktop inside Codex Cloud",
+  "body": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud, OpenAI announced on X, according to The Decoder. Tasks keep running on an OpenAI virtual machine even after the user closes the laptop. According to the documentation, browser and desktop access is not available for every cloud task.",
+  "note": "An agent that keeps working on a remote machine after the laptop closes raises the same access and logging questions that bank IT teams already ask of cloud tools.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "OpenAI's coding agent Codex can now control a browser and desktop inside Codex Cloud." },
+    { "source": 0, "text": "Tasks keep running on an OpenAI virtual machine even after you close your laptop." },
+    { "source": 0, "text": "as OpenAI announced on X" },
+    { "source": 0, "text": "According to the documentation , browser and desktop access aren't available for every cloud task." }
+  ]
+}

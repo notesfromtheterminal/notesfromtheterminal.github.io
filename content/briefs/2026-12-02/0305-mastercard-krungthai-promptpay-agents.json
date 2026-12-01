@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-02-mastercard-krungthai-promptpay-agents",
+  "publishedAt": "2026-12-02T03:05:00+07:00",
+  "section": "sea",
+  "tags": ["payments"],
+  "star": true,
+  "company": "Mastercard",
+  "headline": "Mastercard launched a real-time payments partnership with Krungthai Bank to explore AI-agent payments in Thailand",
+  "body": "Mastercard and Thailand's Krungthai Bank say their collaboration explores how account-based payments can support AI-led commerce. The solution may use PromptPay, Thailand's national real-time interbank payment system, allowing consumers to pay directly from linked bank accounts. Mastercard noted that by the end of the decade, more than 300 million people worldwide are expected to routinely use agentic AI to shop and pay.",
+  "note": "Most agentic payment work so far has centered on card credentials. PYMNTS frames the bank-account route as a test of whether banks keep a direct role when AI agents choose how to pay.",
+  "figure": { "value": "300M", "label": "people expected to use agentic AI to shop and pay" },
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/partnerships/2026/mastercard-gives-bank-accounts-a-bigger-role-in-ai-shopping/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Mastercard has launched a real-time payments partnership with Thailand’s Krungthai Bank ." },
+    { "source": 0, "text": "The collaboration, announced Tuesday (Dec. 1), is designed to give consumers in Thailand greater flexibility in how they pay when using artificial intelligence (AI) agents to shop, while helping merchants support these purchases through their set-ups." },
+    { "source": 0, "text": "“The collaboration explores how existing account-based payment capabilities can facilitate AI-led commerce,” the companies said in a news release. “The proposed solution may leverage existing payment infrastructure—including PromptPay, Thailand’s national real-time interbank payment system, where applicable—for account-based payment authorization, allowing consumers to pay directly via their linked bank accounts.”" },
+    { "source": 0, "text": "Mastercard noted that by the end of the decade, more than 300 million people worldwide are expected to routinely use agentic AI to shop and pay, adding that real-time bank account payments offer another way for consumers to take part in agentic commerce ." },
+    { "source": 0, "text": "The bulk of the industry’s work on agentic payments has focused on tokenized card credentials, authentication and transaction authorization." },
+    { "source": 0, "text": "Mastercard’s new initiative introduces a larger competitive issue: how banks can keep a direct role in commerce when AI agents help consumers choose payment methods." }
+  ]
+}

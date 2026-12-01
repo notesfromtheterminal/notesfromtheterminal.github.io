@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-02-openai-20b-funding-round-struggles",
+  "publishedAt": "2026-12-02T03:05:00+07:00",
+  "section": "deals",
+  "tags": [],
+  "star": false,
+  "company": "OpenAI",
+  "headline": "OpenAI is reportedly struggling to close a $20 billion funding round",
+  "body": "The Financial Times reports that OpenAI is seeking up to $20 billion at a $1.25 trillion valuation. It originally aimed to raise $30 billion at a valuation of at least $1.4 trillion, and has extended the deadline for investors. Investors are growing concerned about the company's valuation and capital needs.",
+  "note": "The FT reports the caution follows Anthropic's IPO, the largest AI IPO ever. OpenAI projects $105 billion in revenue for 2027, against $35 billion in 2026, and the round will test how far investors accept that forecast.",
+  "figure": { "value": "$20B", "label": "funding round OpenAI is reportedly struggling to close" },
+  "sources": [
+    { "name": "The Decoder (citing the Financial Times)", "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "OpenAI is reportedly struggling to close a planned $20 billion funding round, even though it has already scaled back its original target." },
+    { "source": 0, "text": "Investors are growing concerned about the company's valuation and capital needs, the Financial Times reports, citing several people familiar with the matter." },
+    { "source": 0, "text": "Their caution comes after rival Anthropic raised more than $100 billion in the largest AI IPO ever ." },
+    { "source": 0, "text": "OpenAI originally aimed to raise $30 billion at a valuation of at least $1.4 trillion , but weak demand forced it to lower the target." },
+    { "source": 0, "text": "It's now seeking up to $20 billion at a $1.25 trillion valuation and has extended the deadline for investors, according to the FT." },
+    { "source": 0, "text": "According to the report, OpenAI projects $105 billion in revenue for 2027, up from $35 billion in 2026." }
+  ]
+}
