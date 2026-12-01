@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-01-anthropic-claude-post-quantum-weaknesses",
+  "publishedAt": "2026-12-01T17:15:00+07:00",
+  "section": "models",
+  "tags": [
+    "rules"
+  ],
+  "star": false,
+  "company": "Anthropic",
+  "headline": "Anthropic says Claude helped find theoretical weaknesses in post-quantum cryptography",
+  "body": "Anthropic says unreleased versions of Claude helped uncover theoretical weaknesses in post-quantum cryptography, but that the findings pose no immediate threat to today's computer systems. Ben Mudie, Tenable's field CTO for Asia-Pacific and Japan, says the method remains too computationally costly to threaten the two standards at their current settings.",
+  "note": "AI and quantum computers pose different risks, Mudie said: AI can help find software bugs that attackers may exploit today.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Anthropic said unreleased versions of Claude helped uncover theoretical weaknesses in post-quantum cryptography, but that the findings pose no immediate threat to today's computer systems, Bloomberg reported Monday."
+    },
+    {
+      "source": 0,
+      "text": "The company shared its results with outside cryptographers and the U.S. government before publishing papers and proofs for others to assess, said the report."
+    },
+    {
+      "source": 0,
+      "text": "The method remains too computationally costly to threaten two post-quantum standards at their current settings, said Ben Mudie, Tenable's field CTO for Asia-Pacific and Japan."
+    },
+    {
+      "source": 0,
+      "text": "AI and quantum computers pose different risks, Mudie said."
+    },
+    {
+      "source": 0,
+      "text": "AI can help find software bugs that attackers may exploit today, while a sufficiently powerful quantum computer could break some older cryptographic systems and expose data recorded earlier."
+    }
+  ]
+}

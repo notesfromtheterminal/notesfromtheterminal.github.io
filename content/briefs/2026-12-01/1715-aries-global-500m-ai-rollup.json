@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-01-aries-global-500m-ai-rollup",
+  "publishedAt": "2026-12-01T17:15:00+07:00",
+  "section": "deals",
+  "tags": [],
+  "star": false,
+  "company": "Aries Global",
+  "headline": "AI rollup Aries Global raises $500M in non-dilutive financing from General Catalyst",
+  "body": "Aries Global, a UK-based startup, has raised $500 million in non-dilutive growth financing from General Catalyst's Customer Value Fund. The startup buys B2B technology companies that primarily serve the public sector, financial services and healthcare, and has acquired more than 10 businesses to date. Its strategy aims to accelerate revenue growth by embedding forward-deployed engineers at portfolio companies to integrate AI into their products, Mitterlehner says.",
+  "note": "Aries is among a growing number of startups pursuing a strategy similar to that of private equity firms, and its targets include software companies that serve financial services.",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Aries Global , a UK-based startup that buys established software businesses and uses AI to improve their products and profitability, has raised $500 million in non-dilutive growth financing from General Catalyst’s Customer Value Fund (CVF)."
+    },
+    {
+      "source": 0,
+      "text": "Aries buys B2B technology companies that primarily serve customers in the public sector, financial services and healthcare, Mitterlehner told TechCrunch."
+    },
+    {
+      "source": 0,
+      "text": "To date, the startup has acquired more than 10 businesses, including IS Decisions, a 26-year-old French security and access management software company."
+    },
+    {
+      "source": 0,
+      "text": "The startup aims to accelerate revenue growth by embedding forward-deployed engineers at its portfolio companies to integrate AI into their products, he said"
+    },
+    {
+      "source": 0,
+      "text": "Aries is among a growing number of startups pursuing a strategy similar to that of private equity firms, with one key difference: it plans to hold acquired businesses indefinitely."
+    },
+    {
+      "source": 0,
+      "text": "Aries’ strategy, known as an AI rollup, is gaining traction among other startups, including Beacon Software, which raised a $225 million Series C from General Catalyst and HarbourVest in June."
+    }
+  ]
+}
