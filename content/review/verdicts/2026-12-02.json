@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-02",
+  "commit": "a83e155a4d64b1008ae94c6e3f009bc3449ffeef",
+  "verdict": "APPROVED",
+  "at": "2026-12-01T16:47:02.669Z",
+  "notes": "Fixed by the review run, then approved:\n1. Title. Note's old words: \"Labs promise limits while shareholders look on\". Source's words: Altman and Brockman \"propose 'evolving limits...'\"; Anthropic's essay outlines \"legislative proposals\". Proposals are not promises. New words: \"Labs propose limits while shareholders look on\"."
+}
