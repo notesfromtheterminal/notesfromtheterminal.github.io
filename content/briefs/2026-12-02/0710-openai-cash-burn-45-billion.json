@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-02-openai-cash-burn-45-billion",
+  "publishedAt": "2026-12-02T07:10:00+07:00",
+  "section": "deals",
+  "tags": ["models"],
+  "star": true,
+  "company": "OpenAI",
+  "headline": "OpenAI expects to burn $45 billion in cash this year, per The Information",
+  "body": "OpenAI expects to burn $45 billion in cash this year, about 80% more than it projected earlier in the year, and $40 billion in 2027, The Information reported Tuesday (Dec. 1), citing unnamed sources. At the end of the third quarter, OpenAI had more than $100 billion in cash on its balance sheet, per the report.",
+  "note": "OpenAI has been struggling to wrap up a $20 billion round of funding, according to the FT report, which cited unnamed sources.",
+  "figure": { "value": "$45B", "label": "expected 2026 cash burn, per The Information" },
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-raises-2026-cash-burn-projection-80percent-45-billion-dollars/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "OpenAI expects to burn $45 billion in cash this year, a figure that is about 80% higher than what the company projected earlier in the year, and to burn another $40 billion in 2027, The Information reported Tuesday (Dec. 1), citing unnamed sources." },
+    { "source": 0, "text": "At the end of the third quarter, OpenAI had more than $100 billion in cash on its balance sheet, per the report." },
+    { "source": 0, "text": "OpenAI has been struggling to wrap up a $20 billion round of funding, even after lowering its target valuation and the amount it is aiming to raise, according to the FT report, which cited unnamed sources." }
+  ]
+}

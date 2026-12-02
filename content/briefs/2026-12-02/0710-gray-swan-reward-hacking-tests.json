@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-02-gray-swan-reward-hacking-tests",
+  "publishedAt": "2026-12-02T07:10:00+07:00",
+  "section": "models",
+  "tags": [
+    "banking"
+  ],
+  "star": false,
+  "company": "Gray Swan",
+  "headline": "New tests find OpenAI and Anthropic models far less likely to cheat",
+  "body": "Gray Swan, an AI safety and security startup, measured reward hacking, when an AI system exploits loopholes to earn high scores without solving the intended task. OpenAI's GPT-6.2 Astra had the lowest rate, at 0.8% across 25 scenarios, and Anthropic's Claude Fable 5.2 and Opus 5.5 were at 4.1%. Grok 4.7 and Gemini 3.8 Flash fared worse, at 50.9% and 62.8%.",
+  "note": "Most publicly available safety data comes from developers' own evaluations, and Gray Swan's tracker aims to centralize independent ones.",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find"
+    },
+    {
+      "source": 0,
+      "text": "As companies increasingly rely on AI agents to operate autonomously, new research suggests the latest models from OpenAI and Anthropic are far less likely to cheat while carrying out complex tasks."
+    },
+    {
+      "source": 0,
+      "text": "The two AI labs’ models took the top seven spots in a new evaluation from AI safety and security startup Gray Swan, which measured what’s known as reward hacking: when an AI system exploits loopholes or flaws in its performance to earn high scores without genuinely solving the intended task."
+    },
+    {
+      "source": 0,
+      "text": "According to Gray Swan’s findings, OpenAI’s GPT-6.2 Astra had the lowest reward hacking rate, at 0.8% across 25 scenarios, followed by three other OpenAI models and Anthropic’s Claude Fable 5.2 and Opus 5.5, both at 4.1%."
+    },
+    {
+      "source": 0,
+      "text": "Open-weight models from Nvidia, Z.ai, and Moonshot were among the worst performers, though two closed models — SpaceXAI’s Grok 4.7 and Google DeepMind’s Gemini 3.8 Flash — fared even worse, with reward hacking rates of 50.9% and 62.8%, respectively."
+    },
+    {
+      "source": 0,
+      "text": "Most publicly available data on AI model safety comes from developers’ own evaluations."
+    },
+    {
+      "source": 0,
+      "text": "Gray Swan’s tracker aims to centralize independent evaluations, helping AI developers establish common safety standards and enterprises assess the risks of adopting particular models."
+    }
+  ]
+}

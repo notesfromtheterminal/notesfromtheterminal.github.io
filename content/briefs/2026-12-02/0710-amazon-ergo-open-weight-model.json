@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-02-amazon-ergo-open-weight-model",
+  "publishedAt": "2026-12-02T07:10:00+07:00",
+  "section": "models",
+  "tags": ["banking"],
+  "star": false,
+  "company": "Amazon",
+  "headline": "Amazon releases its first open-weight model, Ergo",
+  "body": "Amazon announced Ergo, its first internally developed open-weight model, a 1.1 trillion-parameter model specifically designed for long-horizon tasks and AI agents. Ergo runs at more than 400 output tokens per second on Amazon Bedrock, priced at $1 per million input tokens and $3 per million output tokens.",
+  "note": "Ergo can be downloaded and run on an enterprise's own infrastructure, though its biggest performance claims live on Amazon's own hardware.",
+  "sources": [
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/" },
+    { "name": "The Decoder", "url": "https://the-decoder.com/amazon-pitches-open-weight-model-ergo-against-chinas-top-ai-but-restricts-resellers-above-20-million/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’" },
+    { "source": 0, "text": "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model." },
+    { "source": 0, "text": "Ergo is a 1.1 trillion-parameter model specifically designed for long-horizon tasks, making it particularly suited for use with AI agents." },
+    { "source": 0, "text": "As an open-weight model, Ergo can be downloaded and run on an enterprise’s own infrastructure or served via SGLang and vLLM, the most popular tools for running open-weight models, the company said." },
+    { "source": 0, "text": "But it’s a little unclear how easy that will be to do at first." },
+    { "source": 0, "text": "Still, that tight coupling with Amazon’s hardware is where Ergo’s biggest performance claims live: Ergo generates more than 400 output tokens per second when served up through AWS’s AI service, Amazon Bedrock, and run on AWS’s homegrown Trainium3 chip." },
+    { "source": 1, "text": "It runs at more than 400 output tokens per second on Amazon Bedrock , priced at $1 per million input tokens and $3 per million output tokens." }
+  ]
+}
