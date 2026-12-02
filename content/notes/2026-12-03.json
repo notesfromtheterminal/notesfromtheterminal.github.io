@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-03",
+  "publishedAt": "2026-12-03T07:00:00+07:00",
+  "title": "AI models are heading for enterprises' own servers",
+  "dek": "Claude and Amazon's Ergo are both heading to enterprise-run infrastructure while lenders buy AI.",
+  "lead": "2026-12-02-aws-claude-on-premises",
+  "stories": [
+    "2026-12-02-amazon-ergo-open-weight-model",
+    "2026-12-02-ncino-ai-capabilities-customers"
+  ],
+  "body": [
+    {
+      "head": "Claude is moving on premises",
+      "text": "Amazon Web Services and Anthropic announced at AWS re:Invent that enterprise customers will be able to run Claude in their own data centers for the first time. The offering will be available through AWS's AI Factories service and Bedrock, and TechCrunch notes this puts a closed, proprietary model into the data centers of some of the largest, most regulated organizations.",
+      "support": [
+        "Amazon Web Services and its close partner Anthropic announced Tuesday at the AWS re:Invent conference that enterprise customers will be able to run Claude in their own data centers for the first time.",
+        "The new on-premises offering will be available through AWS’s AI Factories service and its AI management service, Bedrock.",
+        "By making Claude available through AI Factories, Anthropic puts the AI model where it couldn’t otherwise go as a closed, proprietary model: into the data centers of some of the largest, most regulated organizations."
+      ]
+    },
+    {
+      "head": "Amazon's own model can be downloaded",
+      "text": "On the same day Amazon announced Ergo, its first internally developed open-weight AI model, and the company said it can be downloaded and run on an enterprise's own infrastructure. TechCrunch adds that it is a little unclear how easy that will be to do at first (a point a risk team would want to test).",
+      "support": [
+        "Amazon on Tuesday announced Ergo, its first internally developed open-weight AI model.",
+        "As an open-weight model, Ergo can be downloaded and run on an enterprise’s own infrastructure or served via SGLang and vLLM, the most popular tools for running open-weight models, the company said.",
+        "But it’s a little unclear how easy that will be to do at first."
+      ]
+    },
+    {
+      "head": "Lenders are buying AI already",
+      "text": "At nCino, CEO Sean Desmond said AI adoption accelerated among its financial institution customers in the quarter ended Oct. 31. Among the 550 customers using one of nCino's loan origination solutions, 268 have purchased the company's AI capabilities, up from 113 a year earlier, and he said the pace far exceeds the adoption patterns of its \"conservative, deliberate and risk-averse customers base\".",
+      "support": [
+        "nCino saw artificial intelligence adoption accelerate among its financial institution customers during the quarter ended Oct. 31, CEO Sean Desmond said Tuesday (Dec. 1) during an earnings call .",
+        "Among the 550 customers using one of nCino’s loan origination solutions, 268 have purchased the company’s AI capabilities, up from 113 a year earlier.",
+        "Desmond said the pace of adoption of AI capabilities “far exceeds the new technology adoption patterns we’ve historically experienced in our conservative, deliberate and risk-averse customers base.”"
+      ]
+    },
+    {
+      "head": "Questions to ask this week",
+      "text": "Put the three stories side by side and we have two ways of keeping a model inside our own walls, one from a closed lab and one with downloadable weights, while lenders are already buying. If we sit in technology or risk at a bank, a useful question is which of our AI uses would need to stay on infrastructure we control, and who would run it."
+    }
+  ]
+}
