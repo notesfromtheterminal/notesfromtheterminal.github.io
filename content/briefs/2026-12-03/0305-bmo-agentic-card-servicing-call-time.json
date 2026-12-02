@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-03-bmo-agentic-card-servicing-call-time",
+  "publishedAt": "2026-12-03T03:05:00+07:00",
+  "section": "banking",
+  "tags": [],
+  "star": false,
+  "company": "BMO",
+  "headline": "BMO says agentic AI card servicing is reducing call handle time by 25%",
+  "body": "BMO CEO Darryl White said on the bank's latest earnings call that agentic AI credit card servicing is reducing average call handle time by 25%. He also said BMO's AI investments have delivered more than 10% of the value the bank expects toward a $1 billion fiscal 2030 target.",
+  "note": "The 25% is management's own figure from an earnings call, so it reads as the company's claim.",
+  "figure": {
+    "value": "25%",
+    "label": "reduction in average call handle time, per BMO"
+  },
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/earnings/2026/bmo-touts-agentic-card-servicing-as-income-climbs-10percent/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "CEO Darryl White said during the bank’s latest earnings call that BMO’s AI investments have already delivered more than 10% of the value it expects to generate toward a $1 billion fiscal 2030 target."
+    },
+    {
+      "source": 0,
+      "text": "agentic AI credit card servicing is reducing average call handle time by 25%, enabling our teams to resolve client needs faster"
+    },
+    {
+      "source": 0,
+      "text": "executives said BMO is using the technology to help employees serve customers faster, personalize financial products and manage routine interactions."
+    }
+  ]
+}

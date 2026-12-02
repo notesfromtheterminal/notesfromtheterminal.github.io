@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-03-ing-cto-ai-accelerating-attacks",
+  "publishedAt": "2026-12-03T03:05:00+07:00",
+  "section": "banking",
+  "tags": [
+    "rules"
+  ],
+  "star": false,
+  "company": "ING",
+  "headline": "ING's Daniele Tonella says frontier AI models are accelerating attackers",
+  "body": "ING chief technology officer Daniele Tonella told Bloomberg TV on Wednesday (Dec 2) that frontier AI models are accelerating the speed at which attackers can point at any institution. He said this is forcing any company, ING included, to change how it defends.",
+  "note": "If attackers move faster, the bank's response time matters as much as its defenses. For bank technology and risk teams, that puts speed on the same agenda as prevention.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/cybersecurity/2026/ing-warns-of-massive-acceleration-in-ai-attacks-on-banks/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "ING ’s chief technology officer says AI is forcing banks to overhaul their cyber defenses."
+    },
+    {
+      "source": 0,
+      "text": "Frontier artificial intelligence (AI) models are “accelerating massively the speed at which attackers can point at any institution,” Daniele Tonella told Bloomberg TV Wednesday (Dec 2)."
+    },
+    {
+      "source": 0,
+      "text": "“They are forcing any company, ING included, to change the way we defend.”"
+    }
+  ]
+}
