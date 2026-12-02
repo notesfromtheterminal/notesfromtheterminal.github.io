@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-03",
+  "commit": "2e4e0a2db153dc7a8cb977e0082235afbca3747e",
+  "verdict": "APPROVED",
+  "at": "2026-12-02T16:47:26.079Z",
+  "notes": "Fixed by the review run, then approved:\n1. Title. Note said: \"AI models are heading for the bank's own servers\". Sources say: Claude goes into \"their own data centers\" for \"enterprise customers\" and Ergo runs on \"an enterprise's own infrastructure\"; neither source says banks. New title: \"AI models are heading for enterprises' own servers\"."
+}
