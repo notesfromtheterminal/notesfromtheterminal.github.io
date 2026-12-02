@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-02-ncino-ai-capabilities-customers",
+  "publishedAt": "2026-12-02T12:05:00+07:00",
+  "section": "banking",
+  "tags": [],
+  "star": true,
+  "company": "nCino",
+  "headline": "nCino says 268 of its 550 loan origination customers have purchased AI capabilities",
+  "body": "nCino saw artificial intelligence adoption accelerate among its financial institution customers in the quarter ended Oct. 31, CEO Sean Desmond said. Among the 550 customers using one of nCino's loan origination solutions, 268 have purchased the company's AI capabilities, up from 113 a year earlier.",
+  "note": "The AI capabilities are bought alongside loan origination software, which sits close to credit decisions. The figures come from the company and cover only its own customer base.",
+  "sources": [{ "name": "PYMNTS", "url": "https://www.pymnts.com/earnings/2026/ncino-reports-surging-bank-demand-for-ai-tools-as-adoption-more-than-doubles/" }],
+  "evidence": [
+    { "source": 0, "text": "nCino saw artificial intelligence adoption accelerate among its financial institution customers during the quarter ended Oct. 31, CEO Sean Desmond said Tuesday (Dec. 1) during an earnings call ." },
+    { "source": 0, "text": "Among the 550 customers using one of nCino’s loan origination solutions, 268 have purchased the company’s AI capabilities, up from 113 a year earlier." },
+    { "source": 0, "text": "Desmond said the pace of adoption of AI capabilities “far exceeds the new technology adoption patterns we’ve historically experienced in our conservative, deliberate and risk-averse customers base.”" }
+  ]
+}

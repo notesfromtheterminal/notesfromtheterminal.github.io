@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-02-kernel-series-b-agent-browsers",
+  "publishedAt": "2026-12-02T12:05:00+07:00",
+  "section": "deals",
+  "tags": ["payments"],
+  "company": "Kernel",
+  "headline": "Kernel raised $60 million in Series B funding for browser infrastructure for AI agents",
+  "body": "Kernel raised $60 million in a Series B round to keep growing its browser infrastructure for AI agents, the company said in a press release. The round brought its total funding to $82 million and valued the company at $600 million, according to the release. Lightspeed Venture Partners led the round.",
+  "note": "Kernel's release says its browsers let agents make payments, and that integrations with Stripe, Adyen, Visa and Shopify let agents complete purchases. That is the company's own description, and it is the part to watch.",
+  "sources": [{ "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/kernel-raises-60-million-to-help-ai-agents-make-payments/" }],
+  "evidence": [
+    { "source": 0, "text": "Kernel raised $60 million in a Series B funding round to continue growing its browser infrastructure for artificial intelligence agents, the company said in a Tuesday (Dec. 1) press release ." },
+    { "source": 0, "text": "The round came a year after Kernel’s seed and Series A, brought the company’s total funding to $82 million and valued it at $600 million, according to the release." },
+    { "source": 0, "text": "Kernel’s latest funding round was led by Lightspeed Venture Partners ." },
+    { "source": 0, "text": "Kernel’s partnerships and integrations with Stripe , Adyen , Visa and Shopify allow it to give agents the ability to complete purchases securely, the release said." },
+    { "source": 0, "text": "Kernel’s cloud-based browsers enable agents to stay logged in across tasks and reliably reach sites with identity, work with every major agent harness and computer use model, and help agents make payments, the release said." }
+  ]
+}
