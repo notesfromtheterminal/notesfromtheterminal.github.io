@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-02-aws-claude-on-premises",
+  "publishedAt": "2026-12-02T22:10:00+07:00",
+  "section": "models",
+  "tags": ["banking"],
+  "company": "Anthropic",
+  "headline": "AWS and Anthropic will let enterprises run Claude in their own data centers",
+  "body": "Amazon Web Services and Anthropic announced at AWS re:Invent that enterprise customers will be able to run Claude in their own data centers for the first time. The offering will be available through AWS's AI Factories service and Bedrock, and a service called Claude Managed Agents for Amazon Bedrock will let enterprises run agents on Claude within their own AWS infrastructure.",
+  "note": "Regulated firms that keep sensitive workloads on their own premises could be the ones this widens access for.",
+  "sources": [{ "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" }],
+  "evidence": [
+    { "source": 0, "text": "Amazon Web Services and its close partner Anthropic announced Tuesday at the AWS re:Invent conference that enterprise customers will be able to run Claude in their own data centers for the first time." },
+    { "source": 0, "text": "The new on-premises offering will be available through AWS’s AI Factories service and its AI management service, Bedrock." },
+    { "source": 0, "text": "AWS and Anthropic are also announcing a service called Claude Managed Agents for Amazon Bedrock, which allows enterprises to run agents on Claude within their own AWS infrastructure." },
+    { "source": 0, "text": "By making Claude available through AI Factories, Anthropic puts the AI model where it couldn’t otherwise go as a closed, proprietary model: into the data centers of some of the largest, most regulated organizations." }
+  ]
+}
