@@ -2,7 +2,7 @@
   "date": "2026-12-04",
   "publishedAt": "2026-12-04T07:00:00+07:00",
   "title": "Faster work and faster attackers share one technology",
-  "dek": "One bank counts AI savings at the call center, and a bank CTO says the same AI speeds up attackers.",
+  "dek": "One bank reports shorter card call handle times from AI, and a bank CTO says frontier AI models are accelerating attackers.",
   "lead": "2026-12-03-ing-cto-ai-accelerating-attacks",
   "stories": [
     "2026-12-03-bmo-agentic-card-servicing-call-time",
@@ -12,7 +12,7 @@
   "body": [
     {
       "head": "AI gains are real on both sides",
-      "text": "Yesterday gave us two views of the same technology: BMO counting savings in its card servicing queue, and ING's Daniele Tonella describing attackers moving faster. We should read them together.",
+      "text": "Wednesday gave us two views of the same technology: BMO reporting shorter call handle times in card servicing, and ING's Daniele Tonella describing attackers moving faster. We should read them together.",
       "support": [
         "agentic AI credit card servicing is reducing average call handle time by 25%, enabling our teams to resolve client needs faster",
         "Frontier artificial intelligence (AI) models are “accelerating massively the speed at which attackers can point at any institution,” Daniele Tonella told Bloomberg TV Wednesday (Dec 2)."
@@ -20,7 +20,7 @@
     },
     {
       "head": "BMO measures the gain at the call center",
-      "text": "BMO's CEO Darryl White said agentic AI credit card servicing is reducing average call handle time by 25%, and that the bank's AI investments have already delivered more than 10% of the value it expects toward a $1 billion fiscal 2030 target. Those are figures a bank can put in front of its own teams.",
+      "text": "BMO's CEO Darryl White said agentic AI credit card servicing is reducing average call handle time by 25%, and that the bank's AI investments have already delivered more than 10% of the value it expects toward a $1 billion fiscal 2030 target.",
       "support": [
         "CEO Darryl White said during the bank’s latest earnings call that BMO’s AI investments have already delivered more than 10% of the value it expects to generate toward a $1 billion fiscal 2030 target.",
         "agentic AI credit card servicing is reducing average call handle time by 25%, enabling our teams to resolve client needs faster"
@@ -37,7 +37,7 @@
     },
     {
       "head": "Accountability is still being asked for",
-      "text": "FIS's Jim Johnson told Congress that \"the rules governing the payment rail should assign accountability\" for machine transactions, and Adyen urged Congress to make it easier to share scam warnings. Both are asks about shared rules while agents and attackers speed up.",
+      "text": "FIS's Jim Johnson told Congress that \"the rules governing the payment rail should assign accountability\" for machine transactions, and Adyen urged Congress to make it easier to share scam warnings.",
       "support": [
         "Rep. William Timmons , R-S.C. put those questions to Jim Johnson , co-president of banking solutions at FIS.",
         "“The rules governing the payment rail should assign accountability, though regulatory definitions may need targeted updates as machine transactions expand,” Johnson replied.",
