@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-03-gemini-4-live-audio-models",
+  "publishedAt": "2026-12-03T12:05:00+07:00",
+  "section": "models",
+  "tags": ["banking"],
+  "star": false,
+  "company": "Google",
+  "headline": "Google is launching Gemini 4 Live and Gemini 4 Live Translate audio models",
+  "body": "Google is launching two real-time audio models, Gemini 4 Live and Gemini 4 Live Translate, both faster than their predecessors. Google writes that Gemini 4 Live gets out a short first response in 0.39 seconds, more than three times faster than Gemini 3.8 Live. Developers can access both models through Google AI Studio and the Gemini Live API.",
+  "note": "The Decoder reports that audio pricing is unchanged from Gemini 3.8 Live, so for banks testing voice service tools the faster first response is the main change on the table.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/"
+    }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Google is launching two new real-time audio models, Gemini 4 Live and Gemini 4 Live Translate, both faster than their predecessors." },
+    { "source": 0, "text": "Google writes that Gemini 4 Live gets out a short first response in 0.39 seconds, more than three times faster than Gemini 3.8 Live." },
+    { "source": 0, "text": "Developers can access both models and more than 2,000 voices through Google AI Studio and the Gemini Live API ." },
+    { "source": 0, "text": "Audio pricing is unchanged, according to the Gemini API pricing page ." },
+    { "source": 0, "text": "Audio input for Gemini 4 Live costs $3 per million tokens and audio output costs $12 per million tokens, the same rates as Gemini 3.8 Live." }
+  ]
+}

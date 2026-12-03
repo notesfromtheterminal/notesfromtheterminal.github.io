@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-03-fis-adyen-house-hearing-ai-liability",
+  "publishedAt": "2026-12-03T12:05:00+07:00",
+  "section": "rules",
+  "tags": [
+    "payments"
+  ],
+  "star": false,
+  "company": "FIS",
+  "headline": "FIS says payment rules should assign accountability when an AI agent makes a purchase",
+  "body": "FIS's Jim Johnson told the House Financial Services Committee that \"the rules governing the payment rail should assign accountability\" when an AI agent makes a purchase the customer didn’t authorize. Adyen urged Congress to make it easier for social platforms, payment providers and banks to share scam warnings.",
+  "note": "FIS wants the payment rules to set liability, and Adyen wants scam signals shared before a payment goes through.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/legal/2026/fis-and-adyen-press-congress-on-ai-liability-and-scam-warnings/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "The exchanges at the House Financial Services Committee ’s Wednesday hearing on the future of financial services also covered how community banks use FinTech partners, what protections investors retain when securities are tokenized and what consumers pay when they use installment credit for everyday expenses."
+    },
+    {
+      "source": 0,
+      "text": "“The rules governing the payment rail should assign accountability, though regulatory definitions may need targeted updates as machine transactions expand,” Johnson replied."
+    },
+    {
+      "source": 0,
+      "text": "Rep. William Timmons , R-S.C. put those questions to Jim Johnson , co-president of banking solutions at FIS."
+    },
+    {
+      "source": 0,
+      "text": "Adyen urged Congress to make it easier for social platforms, payment providers and banks to share scam warnings."
+    },
+    {
+      "source": 0,
+      "text": "FIS told Congress to look to existing payment rules when an artificial intelligence (AI) agent makes a purchase the customer didn’t authorize."
+    },
+    {
+      "source": 0,
+      "text": "FIS wants the rules of the payment system an AI agent uses to govern liability when a purchase goes wrong."
+    },
+    {
+      "source": 0,
+      "text": "Adyen urged lawmakers to make it easier to stop a payment before it goes through by letting social media platforms, payment providers and banks share evidence of a scam."
+    }
+  ]
+}
