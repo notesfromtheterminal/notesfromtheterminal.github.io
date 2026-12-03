@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-04-insurance-marketplaces-open-to-ai-agents",
+  "publishedAt": "2026-12-04T03:05:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "company": "The Zebra",
+  "headline": "Insurance marketplaces open to consumers' own AI agents",
+  "body": "The Zebra, an insurance comparison marketplace, opened its pricing engine to third-party AI agents on Nov. 10. Insurify opened its marketplace of more than 120 carrier partners to personal AI agents on Oct. 28, five weeks after it blocked Meta's Muse. Daniel Herrington, The Zebra's chief AI officer, said some consumers are already buying policies through those agents.",
+  "note": "PYMNTS says this opens a potential sales channel outside insurers' own websites and apps.",
+  "sources": [{ "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/insurers-let-ai-agents-shop-for-coverage-on-their-own-terms/" }],
+  "evidence": [
+    { "source": 0, "text": "The Zebra , an insurance comparison marketplace, opened its pricing engine to third-party AI agents on Nov. 10." },
+    { "source": 0, "text": "Insurify opened its marketplace of more than 120 carrier partners to personal AI agents on Oct. 28, five weeks after it blocked Meta's Muse." },
+    { "source": 0, "text": "Some consumers are already buying policies through those agents, Daniel Herrington , the company’s chief AI officer, said ." },
+    { "source": 0, "text": "That creates a potential sales channel that runs outside their own websites and mobile apps." }
+  ]
+}

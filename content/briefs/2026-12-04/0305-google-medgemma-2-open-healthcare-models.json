@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-04-google-medgemma-2-open-healthcare-models",
+  "publishedAt": "2026-12-04T03:05:00+07:00",
+  "section": "models",
+  "company": "Google",
+  "headline": "Google releases MedGemma 2 open healthcare models, smaller one runs offline",
+  "body": "Google has released MedGemma 2, built on Gemma 4 and adding native medical tool calling and grounding, according to its developer page. The smaller E4B version works completely offline on smartphones, tablets or laptops, while the 26B version runs on servers or local computers.",
+  "note": "Google lists on-premises hospital servers and private cloud among the deployment targets. Where a model runs is a choice regulated firms will face too.",
+  "sources": [
+    {
+      "name": "Google for Developers",
+      "url": "https://developers.google.com/health-ai-developer-foundations/medgemma"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Built on Gemma 4 , MedGemma 2 adds native medical tool calling and grounding, and comes in two sizes tailored for servers and edge devices."
+    },
+    {
+      "source": 1,
+      "text": "Google has released MedGemma 2, a new open AI model for healthcare."
+    },
+    {
+      "source": 1,
+      "text": "The smaller MedGemma 2 E4B works completely offline on smartphones, tablets, or laptops."
+    },
+    {
+      "source": 1,
+      "text": "MedGemma 2 26B runs on servers or local computers and activates 4 billion parameters per query."
+    },
+    {
+      "source": 0,
+      "text": "Deployment targets span on-premises hospital servers, private cloud or Virtual Private Cloud (VPC) environments, mobile devices, and offline clinic workstations."
+    }
+  ]
+}
