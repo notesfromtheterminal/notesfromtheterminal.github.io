@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-04",
+  "publishedAt": "2026-12-04T07:00:00+07:00",
+  "title": "Faster work and faster attackers share one technology",
+  "dek": "One bank reports shorter card call handle times from AI, and a bank CTO says frontier AI models are accelerating attackers.",
+  "lead": "2026-12-03-ing-cto-ai-accelerating-attacks",
+  "stories": [
+    "2026-12-03-bmo-agentic-card-servicing-call-time",
+    "2026-12-03-nsa-cisa-ai-encryption-warning",
+    "2026-12-03-fis-adyen-house-hearing-ai-liability"
+  ],
+  "body": [
+    {
+      "head": "AI gains are real on both sides",
+      "text": "Wednesday gave us two views of the same technology: BMO reporting shorter call handle times in card servicing, and ING's Daniele Tonella describing attackers moving faster. We should read them together.",
+      "support": [
+        "agentic AI credit card servicing is reducing average call handle time by 25%, enabling our teams to resolve client needs faster",
+        "Frontier artificial intelligence (AI) models are “accelerating massively the speed at which attackers can point at any institution,” Daniele Tonella told Bloomberg TV Wednesday (Dec 2)."
+      ]
+    },
+    {
+      "head": "BMO measures the gain at the call center",
+      "text": "BMO's CEO Darryl White said agentic AI credit card servicing is reducing average call handle time by 25%, and that the bank's AI investments have already delivered more than 10% of the value it expects toward a $1 billion fiscal 2030 target.",
+      "support": [
+        "CEO Darryl White said during the bank’s latest earnings call that BMO’s AI investments have already delivered more than 10% of the value it expects to generate toward a $1 billion fiscal 2030 target.",
+        "agentic AI credit card servicing is reducing average call handle time by 25%, enabling our teams to resolve client needs faster"
+      ]
+    },
+    {
+      "head": "Attackers get the same acceleration",
+      "text": "Daniele Tonella told Bloomberg TV that frontier AI models are \"accelerating massively the speed at which attackers can point at any institution.\" Separately, the NSA, CISA and ONCD are warning that AI models pose new security risks to current encryption systems, and a joint statement says there is no immediate, widespread threat.",
+      "support": [
+        "Frontier artificial intelligence (AI) models are “accelerating massively the speed at which attackers can point at any institution,” Daniele Tonella told Bloomberg TV Wednesday (Dec 2).",
+        "The US agencies NSA, CISA, and ONCD are warning that AI models pose new security risks to current encryption systems.",
+        "A joint statement says there's no immediate, widespread threat, but the NSA is separately calling for an accelerated transition to post-quantum cryptography (PQC) for national security systems, noting that adversaries are already collecting encrypted data for later decryption."
+      ]
+    },
+    {
+      "head": "Accountability is still being asked for",
+      "text": "FIS's Jim Johnson told Congress that \"the rules governing the payment rail should assign accountability\" for machine transactions, and Adyen urged Congress to make it easier to share scam warnings.",
+      "support": [
+        "Rep. William Timmons , R-S.C. put those questions to Jim Johnson , co-president of banking solutions at FIS.",
+        "“The rules governing the payment rail should assign accountability, though regulatory definitions may need targeted updates as machine transactions expand,” Johnson replied.",
+        "Adyen urged Congress to make it easier for social platforms, payment providers and banks to share scam warnings."
+      ]
+    },
+    {
+      "head": "What we can watch",
+      "text": "If your team counts AI gains in handle time, it is worth asking where the matching line sits for defense. Who owns that line in your shop?",
+      "support": [
+        "agentic AI credit card servicing is reducing average call handle time by 25%, enabling our teams to resolve client needs faster"
+      ]
+    }
+  ]
+}
