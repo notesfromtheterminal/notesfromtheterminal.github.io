@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-04",
+  "commit": "654f91be3b39dbef12cebb56740cf71c2404ffc6",
+  "verdict": "APPROVED",
+  "at": "2026-12-03T16:46:29.060Z",
+  "notes": "Fixed by the review run, then approved:\n1. Dek: \"counts AI savings at the call center ... the same AI speeds up attackers\". Source: handle time down 25% (no savings stated); Tonella: \"accelerating massively the speed at which attackers can point\". New: \"reports shorter card call handle times from AI ... frontier AI models are accelerating attackers\".\n2. Section 1: \"Yesterday gave us ... BMO counting savings in its card servicing queue\". Both events were Wednesday (Dec 2), not yesterday relative to Dec 4; source gives handle time, not savings or a queue. New: \"Wednesday ... BMO reporting shorter call handle times in card servicing\".\n3. Section 2: cut \"Those are figures a bank can put in front of its own teams.\" (not in sources).\n4. Section 4: cut \"Both are asks about shared rules while agents and attackers speed up.\" (Johnson answered a question; Adyen's ask was about sharing scam warnings; neither source makes this claim)."
+}
