@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-03-nsa-cisa-ai-encryption-warning",
+  "publishedAt": "2026-12-03T22:10:00+07:00",
+  "section": "rules",
+  "tags": ["banking"],
+  "headline": "NSA, CISA and ONCD warn that AI models pose new risks to current encryption",
+  "body": "The US agencies NSA, CISA and ONCD warn that AI models pose new security risks to current encryption systems, according to The Decoder. A joint statement says there is no immediate, widespread threat, and Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle back the guidance.",
+  "note": "Banks hold long-lived encrypted records, so the NSA's point that adversaries are already collecting encrypted data is one for security teams to put on the post-quantum migration list.",
+  "sources": [{ "name": "The Decoder", "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/" }],
+  "evidence": [
+    { "source": 0, "text": "The US agencies NSA, CISA, and ONCD are warning that AI models pose new security risks to current encryption systems." },
+    { "source": 0, "text": "A joint statement says there's no immediate, widespread threat, but the NSA is separately calling for an accelerated transition to post-quantum cryptography (PQC) for national security systems, noting that adversaries are already collecting encrypted data for later decryption." },
+    { "source": 0, "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle explicitly back the guidance in a joint statement and pledge support for a rapid shift to the new PQC standards." }
+  ]
+}
