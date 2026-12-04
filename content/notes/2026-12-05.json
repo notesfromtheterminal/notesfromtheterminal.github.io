@@ -1,8 +1,8 @@
 {
   "date": "2026-12-05",
   "publishedAt": "2026-12-05T07:00:00+07:00",
-  "title": "Agents are getting access faster than permission",
-  "dek": "Insurers are opening their doors to consumers' AI agents, and a new survey shows how far customers will let those agents go.",
+  "title": "Agents get access, and customers set limits",
+  "dek": "Two insurance marketplaces have opened up to consumers' AI agents, and a new survey asks how far consumers will let agents go.",
   "lead": "2026-12-04-insurance-marketplaces-open-to-ai-agents",
   "stories": [
     "2026-12-04-pymnts-thredd-ai-credit-agents-survey",
@@ -36,8 +36,8 @@
       ]
     },
     {
-      "head": "The labs face a money test",
-      "text": "Meanwhile the companies building these models are under a different kind of scrutiny. The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, while Nasdaq said Anthropic will join the Nasdaq-100 as part of its annual December reconstitution.",
+      "head": "OpenAI misses a target, Anthropic joins an index",
+      "text": "The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, while Nasdaq said Anthropic will join the Nasdaq-100 as part of its annual December reconstitution.",
       "support": [
         "OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, the Wall Street Journal reported.",
         "Anthropic will join the Nasdaq-100 as part of the benchmark's annual December reconstitution, Nasdaq said."
