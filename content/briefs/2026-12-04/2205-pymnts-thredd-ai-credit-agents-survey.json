@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-04-pymnts-thredd-ai-credit-agents-survey",
+  "publishedAt": "2026-12-04T22:05:00+07:00",
+  "section": "banking",
+  "tags": [
+    "payments"
+  ],
+  "company": "PYMNTS Intelligence",
+  "headline": "Survey: 63% would let an AI agent compare credit offers, 49% would let it submit one",
+  "body": "A PYMNTS Intelligence survey of 2,304 U.S. consumers with Thredd found that 63% would allow an AI agent to search for and compare credit offers across lenders. Only 49% would permit an agent to complete and submit a credit application, even with their final approval. Among respondents willing to trust at least one provider of an AI credit agent, 68% selected their primary bank.",
+  "note": "The gap between comparing offers and submitting an application is where lenders building agents will have to earn permission, and the survey points to explanations of a recommendation as part of that.",
+  "figure": {
+    "value": "49%",
+    "label": "would let an agent submit a credit application"
+  },
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/banking/2026/79-percent-of-consumers-want-ai-credit-agents-to-explain-themselves/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "The PYMNTS Intelligence study, based on a survey of 2,304 U.S. consumers, found that 63% would allow an AI agent to search for and compare credit offers across lenders."
+    },
+    {
+      "source": 0,
+      "text": "But only 49% would permit an agent to complete and submit a credit application, even with their final approval."
+    },
+    {
+      "source": 0,
+      "text": "Among the PYMNTS Intelligence and Thredd respondents willing to trust at least one provider of an AI credit agent, 68% selected their primary bank."
+    },
+    {
+      "source": 0,
+      "text": "Nearly 8 in 10 consumers surveyed (79%) say it is very important or essential that an AI agent explain, in plain language, why it selected a particular financial offer or action."
+    }
+  ]
+}
