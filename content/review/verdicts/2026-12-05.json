@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-05",
+  "commit": "41528618e37ef014609e870f7bfeb2a9cca466ed",
+  "verdict": "APPROVED",
+  "at": "2026-12-04T16:46:20.795Z",
+  "notes": "Fixed by the review run, then approved:\n1. Title: \"Agents are getting access faster than permission\" (a speed comparison no source makes). Now: \"Agents get access, and customers set limits\" (PYMNTS: 63% would let an agent compare offers, only 49% submit).\n2. Dek: \"Insurers are opening their doors\" but The Zebra and Insurify are insurance marketplaces (source: \"an insurance comparison marketplace\"). Now: \"Two insurance marketplaces have opened up to consumers' AI agents, and a new survey asks how far consumers will let agents go.\"\n3. Body[3]: \"Meanwhile the companies building these models are under a different kind of scrutiny.\" Nasdaq index inclusion is not scrutiny and sources give no such framing or link. Cut the sentence; heading \"The labs face a money test\" now \"OpenAI misses a target, Anthropic joins an index\" (CNBC: \"nearly 20% below its internal fourth-quarter target\"; \"Anthropic will join the Nasdaq-100\")."
+}
