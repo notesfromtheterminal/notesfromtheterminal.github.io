@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-04-anthropic-to-join-nasdaq-100-index",
+  "publishedAt": "2026-12-04T12:10:00+07:00",
+  "section": "deals",
+  "tags": ["models"],
+  "company": "Anthropic",
+  "headline": "Nasdaq says Anthropic will join the Nasdaq-100 Index in December",
+  "body": "Nasdaq said Anthropic will join the Nasdaq-100 Index as part of its annual December reconstitution. The addition will take effect before the market opens on Monday, Dec. 21, and CNBC reports that inclusion could generate fresh buying demand from index funds and exchange-traded funds.",
+  "note": "Passive funds tracking the index may need to buy Anthropic shares once it joins, so the timing matters for index investors.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Anthropic will join the Nasdaq-100 as part of the benchmark's annual December reconstitution, Nasdaq said." },
+    { "source": 0, "text": "Anthropic's addition will take effect before the market opens on Monday, Dec. 21." },
+    { "source": 0, "text": "Inclusion in the benchmark, which has more than $800 billion in assets tracking it, could generate fresh buying demand from index funds and exchange-traded funds." }
+  ]
+}

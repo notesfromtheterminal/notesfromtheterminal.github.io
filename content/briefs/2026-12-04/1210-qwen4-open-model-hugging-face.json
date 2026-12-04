@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-04-qwen4-35b-a3b-open-model-hugging-face",
+  "publishedAt": "2026-12-04T12:10:00+07:00",
+  "section": "models",
+  "company": "Alibaba",
+  "headline": "Alibaba's Qwen4-35B-A3B is out on Hugging Face under Apache-2.0",
+  "body": "The Alibaba Qwen Team's Qwen4-35B-A3B is out on Hugging Face. It is a natively multimodal mixture-of-experts model with ~35B main parameters and ~3.8B active per token, and it supports native text, image, and video inputs with a 1M token context window. Hugging Face says it is comparable to the much larger Qwen 3.8 Flash Next, or better in some tasks.",
+  "note": "The license and day-0 support in common tools make it easy to test. A bank would still need its own tests before trusting it with real work.",
+  "sources": [
+    { "name": "Hugging Face", "url": "https://huggingface.co/blog/qwen4" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Qwen4-35B-A3B by the Alibaba Qwen Team is out on Hugging Face!" },
+    { "source": 0, "text": "It is a natively multimodal Mixture-of-Experts (MoE) model with ~35B main parameters and ~3.8B active parameters per token" },
+    { "source": 0, "text": "It supports native text, image, and video inputs, a 1M token context window" },
+    { "source": 0, "text": "and is licensed under Apache-2.0" },
+    { "source": 0, "text": "For example, it is comparable to the much larger Qwen 3.8 Flash Next, or even better in some tasks." },
+    { "source": 0, "text": "Qwen4-35B-A3B ships with day-0 support in transformers, llama.cpp, vLLM, SGLang, Inference Providers, and Inference Endpoints." }
+  ]
+}
