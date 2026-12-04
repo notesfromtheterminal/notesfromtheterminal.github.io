@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-05-gates-expects-ai-agent-attacks-headlines",
+  "publishedAt": "2026-12-05T03:06:00+07:00",
+  "section": "banking",
+  "headline": "Gates expects AI agent attacks to make headlines every week",
+  "body": "In an interview with The Economist, Bill Gates sees successful attacks by AI agents as inevitable and expects them to make headlines every week. In the meantime, he says, banks, hospitals, and critical infrastructure will face attacks they can't always stop.",
+  "note": "Gates puts the fix five or six years away, and banks' current defenses carry the gap in the meantime.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/"
+    }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Bill Gates expects AI to replace insecure human-written code within five or six years." },
+    { "source": 0, "text": "In the meantime, he says, banks, hospitals, and critical infrastructure will face attacks they can't always stop." },
+    { "source": 0, "text": "In an interview with The Economist, Gates predicts that AI-generated code will eventually help restore stability to cybersecurity, but his concern is what happens before then." },
+    { "source": 0, "text": "He sees successful attacks by AI agents as inevitable and expects them to make headlines every week, in part because attackers can use cryptocurrency to collect ransoms without revealing who they are." }
+  ]
+}

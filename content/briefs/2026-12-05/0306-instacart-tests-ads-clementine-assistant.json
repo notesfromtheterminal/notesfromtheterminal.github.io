@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-05-instacart-tests-ads-clementine-assistant",
+  "publishedAt": "2026-12-05T03:06:00+07:00",
+  "section": "payments",
+  "company": "Instacart",
+  "headline": "Instacart is testing ads in Clementine, its AI shopping assistant",
+  "body": "Instacart is starting with Sponsored Products, a form of advertising the company has offered on its marketplace for years, and expects to add other formats in the future. Since its rollout was completed, Clementine’s sessions with messages have grown by four times and its daily sessions with orders have grown five times, according to the Thursday update.",
+  "note": "Sponsored Products may appear alongside Clementine’s responses, the point where the assistant builds a cart. Ads placed there move brand promotion closer to the purchase.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/instacart-tests-ads-in-ai-shopping-assistant-clementine/"
+    }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Instacart is testing ads in its artificial intelligence (AI)-powered shopping assistant, Clementine , for the first time, the company said in a Thursday (Dec. 3) update ." },
+    { "source": 0, "text": "Instacart is starting with Sponsored Products , a form of advertising the company has offered on the Instacart Marketplace for years, and the company expects to add other formats in the future, according to the update." },
+    { "source": 0, "text": "Sponsored Products may appear alongside Clementine’s responses, together with the recommendations the consumers already receives." },
+    { "source": 0, "text": "Clementine can build a cart based on customer messages such as “I need a week of budget-friendly kid lunches” and can generate personalized responses based on Instacart’s data, the company said at the time." },
+    { "source": 0, "text": "Since its rollout was completed, Clementine’s sessions with messages have grown by four times and its daily sessions with orders have grown five times, according to the Thursday update." }
+  ]
+}
