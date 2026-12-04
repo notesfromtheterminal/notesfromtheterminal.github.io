@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-05",
+  "publishedAt": "2026-12-05T07:00:00+07:00",
+  "title": "Agents are getting access faster than permission",
+  "dek": "Insurers are opening their doors to consumers' AI agents, and a new survey shows how far customers will let those agents go.",
+  "lead": "2026-12-04-insurance-marketplaces-open-to-ai-agents",
+  "stories": [
+    "2026-12-04-pymnts-thredd-ai-credit-agents-survey",
+    "2026-12-04-openai-revenue-behind-q4-target",
+    "2026-12-04-anthropic-to-join-nasdaq-100-index"
+  ],
+  "body": [
+    {
+      "head": "Insurers open the door to agents",
+      "text": "Two insurance marketplaces have now let consumers' own AI agents in: The Zebra opened its pricing engine to third-party agents on Nov. 10, and Insurify opened its marketplace of more than 120 carrier partners on Oct. 28, five weeks after it blocked Meta's Muse. The Zebra's chief AI officer, Daniel Herrington, said some consumers are already buying policies through those agents.",
+      "support": [
+        "The Zebra , an insurance comparison marketplace, opened its pricing engine to third-party AI agents on Nov. 10.",
+        "Insurify opened its marketplace of more than 120 carrier partners to personal AI agents on Oct. 28, five weeks after it blocked Meta's Muse.",
+        "Some consumers are already buying policies through those agents, Daniel Herrington , the company’s chief AI officer, said ."
+      ]
+    },
+    {
+      "head": "Customers hold back at the application",
+      "text": "Lending shows where customers draw the line, and a PYMNTS Intelligence survey of 2,304 U.S. consumers puts numbers on it: 63% would allow an AI agent to search for and compare credit offers across lenders, while only 49% would permit an agent to complete and submit a credit application, even with their final approval.",
+      "support": [
+        "The PYMNTS Intelligence study, based on a survey of 2,304 U.S. consumers, found that 63% would allow an AI agent to search for and compare credit offers across lenders.",
+        "But only 49% would permit an agent to complete and submit a credit application, even with their final approval."
+      ]
+    },
+    {
+      "head": "Banks start with the trust",
+      "text": "Among respondents willing to trust at least one provider of an AI credit agent, 68% selected their primary bank, and nearly 8 in 10 consumers surveyed (79%) say it is very important or essential that an agent explain, in plain language, why it selected a particular offer or action.",
+      "support": [
+        "Among the PYMNTS Intelligence and Thredd respondents willing to trust at least one provider of an AI credit agent, 68% selected their primary bank.",
+        "Nearly 8 in 10 consumers surveyed (79%) say it is very important or essential that an AI agent explain, in plain language, why it selected a particular financial offer or action."
+      ]
+    },
+    {
+      "head": "The labs face a money test",
+      "text": "Meanwhile the companies building these models are under a different kind of scrutiny. The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, while Nasdaq said Anthropic will join the Nasdaq-100 as part of its annual December reconstitution.",
+      "support": [
+        "OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter target, the Wall Street Journal reported.",
+        "Anthropic will join the Nasdaq-100 as part of the benchmark's annual December reconstitution, Nasdaq said."
+      ]
+    },
+    {
+      "head": "What to watch next",
+      "text": "If you work in lending or insurance, the question for the next quarter is which step of your own customer journey an agent can reach today, and which step your customers still want to keep for themselves."
+    }
+  ]
+}
