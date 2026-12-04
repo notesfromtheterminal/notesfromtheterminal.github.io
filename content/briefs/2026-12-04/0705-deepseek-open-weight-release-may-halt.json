@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-04-deepseek-open-weight-release-may-halt",
+  "publishedAt": "2026-12-04T07:05:00+07:00",
+  "section": "models",
+  "company": "DeepSeek",
+  "headline": "DeepSeek says it may halt open-weight release of frontier models",
+  "body": "DeepSeek said in a report on its website that it may halt the open-weight release of frontier AI models. The company said the surge in frontier model capabilities has heightened the risks, including the use of AI to facilitate cyberattacks and a loss of control, and that an open-weight release \"may not proceed\" unless its red-line analysis concludes with an internally documented margin of safety.",
+  "note": "DeepSeek's report lists local governance of data among its reasons for releasing model weights, and ties any future release to a documented safety margin. For firms that hold data in-house, that trade-off is the part to track.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/deepseek-may-halt-open-weight-release-of-frontier-models-over-cyber-risks/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "DeepSeek may halt the open-weight release of frontier artificial intelligence models, the company said in a report posted on its website."
+    },
+    {
+      "source": 0,
+      "text": "“Open-weight release may not proceed unless the red-line analysis concludes with an internally documented margin of safety,” DeepSeek said in its report, “ DeepSeek AI Systemic Risk Management Policy Summary .”"
+    },
+    {
+      "source": 0,
+      "text": "The surge in the capabilities of frontier models has heightened the risks associated with the use of AI to facilitate cyberattacks, chemical or biological attacks, harmful manipulation of people’s behavior or beliefs, and a loss of control in which humans can no longer guide or shut down models, DeepSeek said in the report."
+    },
+    {
+      "source": 0,
+      "text": "DeepSeek remains committed to the open-weight approach because this approach supports academic research, economic innovation, transparency, local governance of data and customizable defenses, the company said."
+    }
+  ]
+}
