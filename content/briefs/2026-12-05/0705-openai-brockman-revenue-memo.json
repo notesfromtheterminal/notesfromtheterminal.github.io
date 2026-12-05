@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-05-openai-brockman-revenue-memo",
+  "publishedAt": "2026-12-05T07:05:00+07:00",
+  "section": "models",
+  "tags": [
+    "deals"
+  ],
+  "company": "OpenAI",
+  "headline": "OpenAI's Greg Brockman says top-line revenue will be its most important metric",
+  "body": "OpenAI President Greg Brockman told employees in a memo that top-line revenue will be the company's most important business metric, CNBC reported. He said OpenAI will emphasize \"time-discounted revenue,\" not weekly active users, as the \"north star\" of its business.",
+  "note": "The memo was written the same day a Wall Street Journal report said OpenAI's revenue fell short of internal targets. Shares of chipmakers and neoclouds fell on Friday after that report.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Brockman wrote in a memo to employees Thursday morning, which was viewed by CNBC."
+    },
+    {
+      "source": 0,
+      "text": "Our most important business metric will be top-line revenue, which also is driven by efficiency — the more compute efficient we are, the more we can put compute to revenue-generating purposes."
+    },
+    {
+      "source": 0,
+      "text": "Brockman said OpenAI will work to emphasize \"time-discounted revenue,\" not WAUs, as the \"north star\" of its business going forward."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI President Greg Brockman told staffers to prepare for the \"increasing scrutiny\" that will come with being a public company, urging them to optimize for model capabilities that \"help people do work they'd pay for.\""
+    },
+    {
+      "source": 0,
+      "text": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year"
+    },
+    {
+      "source": 0,
+      "text": "Shares of chipmakers and neoclouds fell sharply on Friday after The Wall Street Journa l reported late Thursday that OpenAI was falling short of its internal revenue targets for the fourth quarter."
+    },
+    {
+      "source": 0,
+      "text": "ChatGPT now supports more than 1.2 billion weekly active users, or WAUs, but the vast majority of those people use the platform's free tier."
+    }
+  ],
+  "wire": [
+    "81d1e29f2013"
+  ]
+}

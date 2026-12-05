@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-05-openai-apollo-evaluators-restricted",
+  "publishedAt": "2026-12-05T07:05:00+07:00",
+  "section": "models",
+  "tags": [
+    "rules"
+  ],
+  "company": "OpenAI",
+  "headline": "Apollo Research says OpenAI is restricting its independent evaluators",
+  "body": "Apollo Research, an independent evaluator chosen by OpenAI, said the lab is not living up to its promises of access during the pilot program. Meinke said on social media that OpenAI \"has interpreted the full scope of our assessment to be one part of one model's training.\" OpenAI's head of research, Mark Chen, called that a \"mischaracterization.\"",
+  "note": "Nightingale's researchers say in a memo that the access is less than OpenAI promised, which bears on how much outside testing can show about a model.",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "OpenAI is restricting its independent evaluators, Apollo Research exec says"
+    },
+    {
+      "source": 0,
+      "text": "An independent evaluator chosen by OpenAI to test the safety of its models last month said the frontier lab is not living up to its promises of access during the pilot program."
+    },
+    {
+      "source": 0,
+      "text": "Alex Meinke, the head of research at Apollo Research, said on social media that \"OpenAI has interpreted the full scope of our assessment to be one part of one model's training.\""
+    },
+    {
+      "source": 0,
+      "text": "Mark Chen, OpenAI's head of research, said in a post that Meinke's statement was \"mischaracterization of the initial access we were intending on giving Apollo and we are disappointed at this attempt to influence decision making while discussions are still on-going.\""
+    },
+    {
+      "source": 0,
+      "text": "Nightingale , a non-profit AI safety group, disagreed. In a memo, the lab's researchers write \"this access is less than what OpenAI promised in their announcement, and that announcement already did not live up to Altman's promise of 'employee-like' access."
+    }
+  ]
+}
