@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-05-minimax-m4-restricted-cyber",
+  "publishedAt": "2026-12-05T22:05:00+07:00",
+  "section": "models",
+  "company": "MiniMax",
+  "headline": "MiniMax releases M4 and restricts its cybersecurity capabilities",
+  "body": "Chinese AI company MiniMax has released M4, a new model for text and images that ties Kimi K3.1 Pro at 47 points on the Artificial Analysis Intelligence Index. An AA Index task cost $1.74 with MiniMax, compared with $3.68 with Kimi K3.1 Pro. MiniMax says it restricted the model's cybersecurity capabilities for the public release and expects to publish the weights on GitHub in the coming weeks.",
+  "note": "Another lab is holding back open weights over cyber capability, so teams that planned to self-host a Chinese open model may have to wait. The cost per task is an index figure, so a bank would need its own tests.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Chinese AI company MiniMax has released M4, a new model for text and images that matches Kimi K3.1 Pro on the Artificial Analysis Intelligence Index at less than half the cost per task." },
+    { "source": 0, "text": "M4 and Kimi K3.1 Pro are tied at 47 points on the Artificial Analysis Intelligence Index, the highest score among open Chinese models." },
+    { "source": 0, "text": "But an AA Index task cost $1.74 with Minimax, compared with $3.68 with Kimi K3.1 Pro." },
+    { "source": 0, "text": "Those findings prompted MiniMax to restrict the model’s cybersecurity capabilities for the public release." },
+    { "source": 0, "text": "The company expects to publish the weights on GitHub in the coming weeks, once its security reviews are complete." }
+  ]
+}

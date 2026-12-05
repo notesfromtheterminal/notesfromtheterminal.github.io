@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-05-aisi-zero-energy-gpt6-astra",
+  "publishedAt": "2026-12-05T22:06:00+07:00",
+  "section": "models",
+  "company": "OpenAI",
+  "headline": "UK AISI says OpenAI's GPT-6 Astra and GPT-6.2 Astra breached its toughest test network",
+  "body": "OpenAI's GPT-6 Astra and GPT-6.2 Astra breached the UK AI Security Institute's toughest test network to date without human help, The Decoder reports. GPT-6.2 Astra succeeded in all 12 runs at an average cost of $168 per run, while the older GPT-5.6 Sol failed on every attempt. The test ran without internet access or human defenders, and the models' usual cyber safeguards were turned off.",
+  "note": "The test conditions limit how directly this applies to real attacks, but AISI says the results show how quickly capabilities have advanced since April 2026. Bank security teams may want to read it alongside the recent encryption warnings.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "OpenAI's GPT-6 Astra and GPT-6.2 Astra breached the UK AI Security Institute's toughest test network to date without human help." },
+    { "source": 0, "text": "GPT-6.2 Astra succeeded in all 12 runs at an average cost of $168 per run." },
+    { "source": 0, "text": "The older GPT-5.6 Sol failed on every attempt." },
+    { "source": 0, "text": "The test ran without internet access or human defenders, and the models' usual cyber safeguards were turned off." },
+    { "source": 0, "text": "Those conditions limit how directly the findings apply to real-world attacks." },
+    { "source": 0, "text": "Even so, AISI says the results show how quickly the models' capabilities have advanced since April 2026 and support OpenAI's assessment of a “critical” cyber capability ." }
+  ]
+}
