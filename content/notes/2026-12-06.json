@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "publishedAt": "2026-12-06T07:00:00+07:00",
-  "title": "Labs hold back models while attacks near",
+  "title": "A hard test network falls as MiniMax limits its model",
   "dek": "UK testers say two OpenAI models breached a hard network, and MiniMax is restricting its model's cybersecurity capabilities.",
   "lead": "2026-12-05-aisi-zero-energy-gpt6-astra",
   "stories": [
@@ -28,7 +28,7 @@
       ]
     },
     {
-      "head": "Another lab restricts its model",
+      "head": "MiniMax restricts its model",
       "text": "MiniMax restricted the model's cybersecurity capabilities for the public release, and the company expects to publish the weights on GitHub in the coming weeks, once its security reviews are complete.",
       "support": [
         "Those findings prompted MiniMax to restrict the model’s cybersecurity capabilities for the public release.",
