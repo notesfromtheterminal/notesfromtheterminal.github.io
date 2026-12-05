@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-06-chinese-developers-gemini-4-distillation",
+  "publishedAt": "2026-12-06T03:15:00+07:00",
+  "section": "models",
+  "headline": "Chinese developers try to copy new Gemini models by distillation, according to The Information",
+  "company": "Google",
+  "body": "According to The Information, Chinese AI developers are increasingly trying to copy the capabilities of the Gemini 4 Carbon and Gemini 4 Neon models through distillation. Developers are turning to Google after Anthropic and OpenAI stepped up efforts to block distillation targeting Claude and GPT-6 Astra.",
+  "note": "For banks and fintechs, the report points to a vendor risk. Google says it will block enterprise accounts when it finds evidence of distillation.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Chinese AI developers are increasingly trying to copy the capabilities of Google's Gemini 4 Carbon and Gemini 4 Neon models through distillation, according to The Information."
+    },
+    {
+      "source": 0,
+      "text": "Developers are turning to Google after Anthropic and OpenAI stepped up efforts to block distillation targeting Claude and GPT-6 Astra."
+    },
+    {
+      "source": 0,
+      "text": "A Google spokesperson said Deepmind actively monitors for distillation attempts and will block even enterprise accounts when it finds evidence of such activity."
+    }
+  ]
+}
