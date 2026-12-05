@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-06",
+  "publishedAt": "2026-12-06T07:00:00+07:00",
+  "title": "Labs hold back models while attacks near",
+  "dek": "UK testers say two OpenAI models breached a hard network, and MiniMax is restricting its model's cybersecurity capabilities.",
+  "lead": "2026-12-05-aisi-zero-energy-gpt6-astra",
+  "stories": [
+    "2026-12-05-minimax-m4-restricted-cyber",
+    "2026-12-05-gates-expects-ai-agent-attacks-headlines"
+  ],
+  "body": [
+    {
+      "head": "A hard test network falls",
+      "text": "OpenAI's GPT-6 Astra and GPT-6.2 Astra breached the UK AI Security Institute's toughest test network to date without human help, and GPT-6.2 Astra succeeded in all 12 runs at an average cost of $168 per run, while the older GPT-5.6 Sol failed on every attempt.",
+      "support": [
+        "OpenAI's GPT-6 Astra and GPT-6.2 Astra breached the UK AI Security Institute's toughest test network to date without human help.",
+        "GPT-6.2 Astra succeeded in all 12 runs at an average cost of $168 per run.",
+        "The older GPT-5.6 Sol failed on every attempt."
+      ]
+    },
+    {
+      "head": "The test had limits",
+      "text": "The test ran without internet access or human defenders, and the models' usual cyber safeguards were turned off, which limits how directly it applies to real attacks. Even so, AISI says the results show how quickly the models' capabilities have advanced since April 2026.",
+      "support": [
+        "The test ran without internet access or human defenders, and the models' usual cyber safeguards were turned off.",
+        "Those conditions limit how directly the findings apply to real-world attacks.",
+        "Even so, AISI says the results show how quickly the models' capabilities have advanced since April 2026 and support OpenAI's assessment of a “critical” cyber capability ."
+      ]
+    },
+    {
+      "head": "Another lab restricts its model",
+      "text": "MiniMax restricted the model's cybersecurity capabilities for the public release, and the company expects to publish the weights on GitHub in the coming weeks, once its security reviews are complete.",
+      "support": [
+        "Those findings prompted MiniMax to restrict the model’s cybersecurity capabilities for the public release.",
+        "The company expects to publish the weights on GitHub in the coming weeks, once its security reviews are complete."
+      ]
+    },
+    {
+      "head": "Gates expects weekly headlines",
+      "text": "In an interview with The Economist, Gates sees successful attacks by AI agents as inevitable and expects them to make headlines every week. In the meantime, he says, banks, hospitals, and critical infrastructure will face attacks they can't always stop.",
+      "support": [
+        "He sees successful attacks by AI agents as inevitable and expects them to make headlines every week, in part because attackers can use cryptocurrency to collect ransoms without revealing who they are.",
+        "In the meantime, he says, banks, hospitals, and critical infrastructure will face attacks they can't always stop.",
+        "In an interview with The Economist, Gates predicts that AI-generated code will eventually help restore stability to cybersecurity, but his concern is what happens before then."
+      ]
+    },
+    {
+      "head": "What to ask your security team",
+      "text": "If you work at a bank or a lender, a useful question this week is how your own defenses would hold up against an agent that works for hours without a human, and who in your firm owns that answer."
+    }
+  ]
+}
