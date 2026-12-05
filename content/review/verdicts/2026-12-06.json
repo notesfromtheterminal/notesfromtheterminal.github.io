@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-06",
+  "commit": "7372e3032ab4e2bb5ea1964ba03a90139b3d251c",
+  "verdict": "APPROVED",
+  "at": "2026-12-05T16:46:05.972Z",
+  "notes": "Fixed by the review run, then approved:\n1. Title: \"Labs hold back models while attacks near\" (plural labs holding back models; the sections show only MiniMax restricting a model, and the OpenAI models were tested, not held back). Now: \"A hard test network falls as MiniMax limits its model\".\n2. Heading \"Another lab restricts its model\" (nothing earlier in the note has a lab restricting a model). Now: \"MiniMax restricts its model\"."
+}
