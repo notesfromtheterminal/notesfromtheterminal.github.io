@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-07",
+  "publishedAt": "2026-12-07T07:00:00+07:00",
+  "title": "Who checks the claims AI labs make about themselves",
+  "dek": "A claimed proof, a disputed evaluation and a revenue memo each come from OpenAI, while the OECD points to AI-related debt.",
+  "lead": "2026-12-06-openai-poincare-4d-claimed-disproof",
+  "stories": [
+    "2026-12-05-openai-apollo-evaluators-restricted",
+    "2026-12-05-openai-brockman-revenue-memo",
+    "2026-12-06-oecd-ai-debt-market-correction"
+  ],
+  "body": [
+    {
+      "head": "A claim waiting for review",
+      "text": "OpenAI says its AI model disproves the smooth four-dimensional Poincaré conjecture, a long-standing open problem in topology, and presents its case in six manuscripts dated Dec. 4. Independent review is still pending, though mathematician Paul Wedrich tells Nature that one of the team's two arguments appears to have been verified in Lean, a proof assistant.",
+      "support": [
+        "OpenAI says its AI model disproves the smooth four-dimensional Poincaré conjecture, a long-standing open problem in topology.",
+        "The company presents its case in six manuscripts dated Dec. 4 , including a preprint on alphaXiv .",
+        "Independent review is still pending.",
+        "Hamburg-based mathematician Paul Wedrich tells Nature that one of the team's two arguments appears to have been verified in Lean , a proof assistant."
+      ]
+    },
+    {
+      "head": "Outside testers and their access",
+      "text": "Apollo Research, an independent evaluator chosen by OpenAI, said the lab is not living up to its promises of access during the pilot program, and OpenAI's head of research, Mark Chen, said the statement was a \"mischaracterization of the initial access we were intending on giving Apollo\".",
+      "support": [
+        "An independent evaluator chosen by OpenAI to test the safety of its models last month said the frontier lab is not living up to its promises of access during the pilot program.",
+        "Mark Chen, OpenAI's head of research, said in a post that Meinke's statement was \"mischaracterization of the initial access we were intending on giving Apollo and we are disappointed at this attempt to influence decision making while discussions are still on-going.\""
+      ]
+    },
+    {
+      "head": "Revenue as the north star",
+      "text": "OpenAI President Greg Brockman told employees in a memo, which CNBC viewed, that top-line revenue will be the company's most important business metric. He said OpenAI will work to emphasize \"time-discounted revenue\" as the \"north star\" of its business.",
+      "support": [
+        "Brockman wrote in a memo to employees Thursday morning, which was viewed by CNBC.",
+        "Our most important business metric will be top-line revenue, which also is driven by efficiency — the more compute efficient we are, the more we can put compute to revenue-generating purposes.",
+        "Brockman said OpenAI will work to emphasize \"time-discounted revenue,\" not WAUs, as the \"north star\" of its business going forward.",
+        "OpenAI President Greg Brockman told staffers to prepare for the \"increasing scrutiny\" that will come with being a public company, urging them to optimize for model capabilities that \"help people do work they'd pay for.\""
+      ]
+    },
+    {
+      "head": "The OECD looks at the debt",
+      "text": "The OECD says mounting AI-related debts and complex financing arrangements could amplify a market correction and raise the risk of spillovers to the broader financial system.",
+      "support": [
+        "The OECD added that mounting AI-related debts and increasing use of complex financing arrangements could amplify a potential market correction — and raise the risk of spillovers to the broader financial system."
+      ]
+    },
+    {
+      "head": "What we can ask for",
+      "text": "If we work with these models in a bank or an insurer, a practical question for the week is which of the claims we rely on have been checked by someone outside the lab, and what access that reviewer actually had."
+    }
+  ]
+}
