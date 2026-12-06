@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-07",
+  "commit": "4e97eebc324717828b7a36dd25f10ded2280ab87",
+  "verdict": "APPROVED",
+  "at": "2026-12-06T16:46:26.245Z",
+  "notes": "Fixed by the review run, then approved:\n1. Dek: note said \"each ask us to take a lab's word\"; sources show a claim, an access dispute and a memo, none asking for trust. New: \"each come from OpenAI\".\n2. Section 2: note said Chen \"called that a mischaracterization\"; source: Chen said \"Meinke's statement was 'mischaracterization of the initial access we were intending on giving Apollo'\". New: quotes the source's words.\n3. Section 3: \"metric, which CNBC viewed\" attached to the metric; source: \"memo ... which was viewed by CNBC\". Moved the clause to the memo.\n4. Section 4: \"At the same time\" cut; OECD report is Dec 4 and the Brockman memo was Thursday, sources do not support simultaneity."
+}
