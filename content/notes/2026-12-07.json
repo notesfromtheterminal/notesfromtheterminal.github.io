@@ -2,7 +2,7 @@
   "date": "2026-12-07",
   "publishedAt": "2026-12-07T07:00:00+07:00",
   "title": "Who checks the claims AI labs make about themselves",
-  "dek": "A claimed proof, a disputed evaluation and a revenue memo each ask us to take a lab's word, while the OECD points to AI-related debt.",
+  "dek": "A claimed proof, a disputed evaluation and a revenue memo each come from OpenAI, while the OECD points to AI-related debt.",
   "lead": "2026-12-06-openai-poincare-4d-claimed-disproof",
   "stories": [
     "2026-12-05-openai-apollo-evaluators-restricted",
@@ -22,7 +22,7 @@
     },
     {
       "head": "Outside testers and their access",
-      "text": "Apollo Research, an independent evaluator chosen by OpenAI, said the lab is not living up to its promises of access during the pilot program, and OpenAI's head of research, Mark Chen, called that a \"mischaracterization\".",
+      "text": "Apollo Research, an independent evaluator chosen by OpenAI, said the lab is not living up to its promises of access during the pilot program, and OpenAI's head of research, Mark Chen, said the statement was a \"mischaracterization of the initial access we were intending on giving Apollo\".",
       "support": [
         "An independent evaluator chosen by OpenAI to test the safety of its models last month said the frontier lab is not living up to its promises of access during the pilot program.",
         "Mark Chen, OpenAI's head of research, said in a post that Meinke's statement was \"mischaracterization of the initial access we were intending on giving Apollo and we are disappointed at this attempt to influence decision making while discussions are still on-going.\""
@@ -30,7 +30,7 @@
     },
     {
       "head": "Revenue as the north star",
-      "text": "OpenAI President Greg Brockman told employees in a memo that top-line revenue will be the company's most important business metric, which CNBC viewed. He said OpenAI will work to emphasize \"time-discounted revenue\" as the \"north star\" of its business.",
+      "text": "OpenAI President Greg Brockman told employees in a memo, which CNBC viewed, that top-line revenue will be the company's most important business metric. He said OpenAI will work to emphasize \"time-discounted revenue\" as the \"north star\" of its business.",
       "support": [
         "Brockman wrote in a memo to employees Thursday morning, which was viewed by CNBC.",
         "Our most important business metric will be top-line revenue, which also is driven by efficiency — the more compute efficient we are, the more we can put compute to revenue-generating purposes.",
@@ -40,7 +40,7 @@
     },
     {
       "head": "The OECD looks at the debt",
-      "text": "At the same time the OECD says mounting AI-related debts and complex financing arrangements could amplify a market correction and raise the risk of spillovers to the broader financial system.",
+      "text": "The OECD says mounting AI-related debts and complex financing arrangements could amplify a market correction and raise the risk of spillovers to the broader financial system.",
       "support": [
         "The OECD added that mounting AI-related debts and increasing use of complex financing arrangements could amplify a potential market correction — and raise the risk of spillovers to the broader financial system."
       ]
