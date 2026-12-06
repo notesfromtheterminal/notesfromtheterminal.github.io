@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-07-nydfs-consumer-ai-agents-rfi",
+  "publishedAt": "2026-12-07T03:10:00+07:00",
+  "section": "rules",
+  "tags": ["banking", "payments"],
+  "headline": "New York regulator seeks comment on consumer-facing AI agents",
+  "body": "The New York Department of Financial Services put out a request for information on consumer-facing AI agents on Thursday, December 3. The department is seeking information on use cases and benefits, data use, agent controls, cybersecurity risks, and more. Acting Superintendent Kaitlin Asrow said, \"Agentic AI is changing how consumers interact with financial institutions.\" Comments are due by Feb. 16, 2027.",
+  "note": "For banks and fintechs building consumer agents, the request points at agent controls and cybersecurity, two areas where a regulator may expect clear answers. Responses may shape future New York policy.",
+  "sources": [
+    { "name": "ABA Banking Journal", "url": "https://bankingjournal.aba.com/2026/12/new-york-seeks-comment-on-financial-services-ai-agents-plans-future-policy/" },
+    { "name": "American Banker", "url": "https://www.americanbanker.com/payments/news/nydfs-digs-deeper-on-agentic-ai-in-financial-services" }
+  ],
+  "wire": ["b2b13cb02834"],
+  "evidence": [
+    { "source": 0, "text": "The New York State Department of Financial Services yesterday issued a request for information on artificial intelligence agents used by financial service providers, saying the feedback will inform future regulation on the technology." },
+    { "source": 0, "text": "The public feedback is intended to build on that research, with the department seeking information on use cases and benefits, data use, agent controls, cybersecurity risks, and more." },
+    { "source": 0, "text": "“Agentic AI is changing how consumers interact with financial institutions,” said Acting Superintendent Kaitlin Asrow." },
+    { "source": 0, "text": "Comments are due by Feb. 16, 2027." },
+    { "source": 1, "text": "The New York Department of Financial Services on Thursday put out a request for information on the current state of consumer-facing AI agents that are being deployed by financial services companies, AI developers and other fintechs." },
+    { "source": 1, "text": "Published December 3, 2026 3:48 PM EST" },
+    { "source": 1, "text": "New York’s top regulator is zeroing in on consumer-facing AI agents even as the market continues to develop." }
+  ]
+}
