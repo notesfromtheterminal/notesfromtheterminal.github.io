@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-06-oecd-ai-debt-market-correction",
+  "publishedAt": "2026-12-06T17:10:00+07:00",
+  "section": "rules",
+  "tags": ["banking"],
+  "headline": "OECD says AI-related debt could amplify a market correction",
+  "body": "The OECD says mounting AI-related debts and complex financing arrangements could amplify a market correction and raise the risk of spillovers to the broader financial system. Its simulations show that persistently high energy prices, an additional correction in global equity prices and higher risk premiums could lower global growth by around 0.7 percentage points in 2027.",
+  "note": "For bank risk teams, AI-related borrowing is the exposure to watch, and the OECD names it as a possible route for spillovers.",
+  "sources": [{ "name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html" }],
+  "evidence": [
+    { "source": 0, "text": "The OECD added that mounting AI-related debts and increasing use of complex financing arrangements could amplify a potential market correction — and raise the risk of spillovers to the broader financial system." },
+    { "source": 0, "text": "\"Simulations show that persistently high energy prices combined with an additional correction in global equity prices and higher risk premiums could lower global growth by around 0.7 percentage points in 2027 and 0.6 percentage points in 2028,\" it said in a news release alongside the report." },
+    { "source": 0, "text": "The OECD warned that higher energy prices, inflation, sovereign debt risks and a potential market correction could compound, leaving governments and the broader economy less able to absorb another shock." }
+  ]
+}
