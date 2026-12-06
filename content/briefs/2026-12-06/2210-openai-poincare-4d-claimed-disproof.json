@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-06-openai-poincare-4d-claimed-disproof",
+  "publishedAt": "2026-12-06T22:10:00+07:00",
+  "section": "models",
+  "company": "OpenAI",
+  "headline": "OpenAI says its model disproves the smooth four-dimensional Poincaré conjecture",
+  "body": "OpenAI says its AI model disproves the smooth four-dimensional Poincaré conjecture, a long-standing open problem in topology, and presents its case in six manuscripts dated Dec. 4. Independent review is still pending, though mathematician Paul Wedrich tells Nature that one of the team's two arguments appears to have been verified in Lean, a proof assistant.",
+  "note": "The claim is still under review and has not been settled. Banks and insurers that rely on model reasoning will want to watch how the verification plays out.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "OpenAI says its AI model disproves the smooth four-dimensional Poincaré conjecture, a long-standing open problem in topology." },
+    { "source": 0, "text": "The company presents its case in six manuscripts dated Dec. 4 , including a preprint on alphaXiv ." },
+    { "source": 0, "text": "Independent review is still pending." },
+    { "source": 0, "text": "Hamburg-based mathematician Paul Wedrich tells Nature that one of the team's two arguments appears to have been verified in Lean , a proof assistant." }
+  ]
+}
