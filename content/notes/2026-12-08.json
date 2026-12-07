@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-08",
+  "publishedAt": "2026-12-08T07:00:00+07:00",
+  "title": "AI credit risk now includes licences and uptime",
+  "dek": "Lenders, regulators and a bank's own outage all point to the plumbing around AI, which risk teams can check today.",
+  "lead": "2026-12-07-us-chip-licence-rules-asia-data-centre-loans",
+  "stories": [
+    "2026-12-06-oecd-ai-debt-market-correction",
+    "2026-12-07-nydfs-consumer-ai-agents-rfi",
+    "2026-12-07-standard-chartered-restores-mobile-banking"
+  ],
+  "body": [
+    {
+      "head": "Licences join the credit check",
+      "text": "Lenders including Citigroup, Natixis and United Overseas Bank are now asking Zankore whether its chips can be legally shipped to and used in Indonesia, said two of the people, and loan syndication has stalled. The same people said lenders may lean towards cancelling a signed but undrawn loan facility if a neocloud borrower fails to secure a licence. For those of us who underwrite infrastructure, a licence question now sits next to the usual questions about cash flow.",
+      "support": [
+        "The new rules, for example, have prompted questions from lenders to Indonesian neocloud platform Zankore, which signed an up to US$3.1 billion senior term ​loan facility in September to fund ‌Nvidia-powered GPU and cloud-computing infrastructure.",
+        "Lenders including Citigroup, Natixis and United Overseas Bank are now asking Zankore whether the chips can be legally shipped to and used in Indonesia, including for the remote provision of computing power, said two of the people.",
+        "Loan syndication has stalled and Zankore, which is being jointly developed by Indosat Ooredoo Hutchison, Nokia and Nvidia, has yet to draw on the facility, they added.",
+        "Lenders may lean towards cancelling a signed but undrawn loan facility if a neocloud borrower fails to secure a licence, said two of the people."
+      ]
+    },
+    {
+      "head": "The debt pile keeps growing",
+      "text": "Separate data from Dealogic shows borrowers in Asia Pacific raised US$36.9 billion for data centres from the start of the year to Dec 2, up 45% from 2025, while the OECD added that mounting AI-related debts and increasing use of complex financing arrangements could amplify a potential market correction. One figure comes from the deal desk and one from a policy body, and both describe the same pool of borrowing.",
+      "support": [
+        "Separate data from Dealogic shows borrowers in Asia Pacific raised US$36.9 billion for data centres from the start of the year to Dec 2, the highest annual total since 2021 and up 45% from 2025.",
+        "The OECD added that mounting AI-related debts and increasing use of complex financing arrangements could amplify a potential market correction — and raise the risk of spillovers to the broader financial system."
+      ]
+    },
+    {
+      "head": "Regulators ask about agents",
+      "text": "The New York State Department of Financial Services issued a request for information on artificial intelligence agents used by financial service providers, seeking information on use cases and benefits, data use, agent controls, cybersecurity risks, and more. Acting Superintendent Kaitlin Asrow said, \"Agentic AI is changing how consumers interact with financial institutions.\" Comments are due by Feb. 16, 2027, which gives teams building agents a date to plan around.",
+      "support": [
+        "The New York State Department of Financial Services yesterday issued a request for information on artificial intelligence agents used by financial service providers, saying the feedback will inform future regulation on the technology.",
+        "The public feedback is intended to build on that research, with the department seeking information on use cases and benefits, data use, agent controls, cybersecurity risks, and more.",
+        "“Agentic AI is changing how consumers interact with financial institutions,” said Acting Superintendent Kaitlin Asrow.",
+        "Comments are due by Feb. 16, 2027."
+      ]
+    },
+    {
+      "head": "Fallbacks matter when apps go down",
+      "text": "Standard Chartered said it had restored mobile banking in markets including Singapore and Hong Kong after temporarily suspending internet and mobile banking services in a number of markets as a precaution while it added security measures, and it added that customers could still reach services through contact centres, automated banking services and branches. It did not provide details on the security measures. The channels that sit behind the app are part of the control set too.",
+      "support": [
+        "Standard Chartered said on Sunday it had restored mobile banking in markets including Singapore and Hong Kong after temporarily suspending internet and mobile banking services in a number of markets as a precaution while it added security measures.",
+        "It added that customers could still access services through the bank’s contact centres, automated banking services and branches.",
+        "Standard Chartered did not provide details on the security measures that prompted the suspension."
+      ]
+    },
+    {
+      "head": "What to check this week",
+      "text": "Ask where your own book touches AI infrastructure lending, whether licence status is written into the file, and which fallback channels your customers would use if the app went dark tomorrow."
+    }
+  ]
+}
