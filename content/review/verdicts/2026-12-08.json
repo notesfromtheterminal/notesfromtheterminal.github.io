@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-08",
+  "commit": "b439cb047cb2513284982d153b469922742cbd32",
+  "verdict": "APPROVED",
+  "at": "2026-12-07T16:58:47.776Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 1: note said \"For those of us who underwrite infrastructure, a licence question now sits next to the usual questions about cash flow.\" Sources say nothing of the author underwriting or of usual cash-flow questions (invented experience, unsupported). Cut the sentence.\n2. Section 2: note said \"One figure comes from the deal desk and one from a policy body, and both describe the same pool of borrowing.\" Dealogic counts Asia Pacific data centre borrowing; the OECD speaks of AI-related debts generally, so \"same pool\" is not in the sources. Cut the sentence.\n3. Dek: note said \"a bank's own outage\". Source: Standard Chartered \"temporarily suspending internet and mobile banking services ... as a precaution while it added security measures\". New: \"a bank's own service suspension\".\n4. Section 4 heading: \"Fallbacks matter when apps go down\" became \"Fallbacks matter when apps are suspended\", matching the source's precautionary suspension."
+}
