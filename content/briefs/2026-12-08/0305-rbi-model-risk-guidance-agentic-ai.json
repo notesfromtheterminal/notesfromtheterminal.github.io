@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-08-rbi-model-risk-guidance-agentic-ai",
+  "publishedAt": "2026-12-08T03:05:00+07:00",
+  "section": "rules",
+  "tags": [
+    "banking"
+  ],
+  "company": "Reserve Bank of India",
+  "headline": "RBI issued final model risk rules with sharper oversight for agentic AI",
+  "body": "The Reserve Bank of India (RBI) issued its final model risk guidance on 3 December, with rules for generative and agentic AI. Foreign banks may rely on group-wide policies if those are at least as stringent as the RBI's own requirements, and the RBI confirmed that lenders relying on third-party models remain fully responsible for outcomes.",
+  "note": "Accountability sits with the board and local management, even when a foreign bank uses group-wide policies.",
+  "sources": [
+    {
+      "name": "Swarajya",
+      "url": "https://swarajyamag.com/business/rbi-allows-foreign-banks-to-use-global-risk-management-frameworks-introduces-stricter-rules-for-generative-and-agentic-ai"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "The Reserve Bank of India (RBI) on Thursday (3 December) issued finalised sweeping model risk management rules for the country's banking sector, granting foreign lenders significant operational relief while introducing sharper oversight requirements for generative and agentic artificial intelligence systems."
+    },
+    {
+      "source": 0,
+      "text": "The final Guidance on Regulatory Principles for Model Risk Management, 2026, published on 3 December, restructures how covered banks and non-banking financial companies in India must govern the AI tools they deploy — from traditional credit scoring models to fully autonomous agentic systems capable of acting independently."
+    },
+    {
+      "source": 0,
+      "text": "Under the revised framework, foreign banks operating in India may rely on their centralised, group-wide AI governance policies rather than building entirely separate frameworks for their Indian operations."
+    },
+    {
+      "source": 0,
+      "text": "The concession, which had been formally sought by foreign banks in their representations to the central bank, comes with a clear condition: those global policies must be at least as stringent as the RBI's own requirements, and local management remains accountable for all models deployed within India."
+    },
+    {
+      "source": 0,
+      "text": "The RBI confirmed that lenders relying on third-party models remain fully responsible for outcomes , and institutions must maintain kill switches, regular human review of model outputs, and measures to prevent staff from developing blind reliance on automated decisions."
+    },
+    {
+      "source": 0,
+      "text": "Accountability has been firmly placed at board level."
+    }
+  ],
+  "wire": [
+    "ca82010a7a41",
+    "dc2feaa0c3a7"
+  ]
+}
