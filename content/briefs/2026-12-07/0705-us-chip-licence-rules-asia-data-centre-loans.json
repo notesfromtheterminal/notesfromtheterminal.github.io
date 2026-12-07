@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-07-us-chip-licence-rules-asia-data-centre-loans",
+  "publishedAt": "2026-12-07T07:05:00+07:00",
+  "section": "sea",
+  "tags": ["banking"],
+  "star": true,
+  "headline": "US chip licence rules lead to delays on AI data centre loans in Asia",
+  "body": "Lenders including Citigroup, Natixis and United Overseas Bank are asking Indonesian neocloud platform Zankore whether its chips can legally be used in Indonesia, according to people with knowledge of the matter. Syndication of its up to US$3.1 billion loan has stalled, and Zankore has yet to draw on the facility. Separate Dealogic data show Asia Pacific borrowers raised US$36.9 billion for data centres from the start of the year to Dec 2, up 45% from 2025.",
+  "note": "For lenders, a US export licence is becoming part of the credit check on AI infrastructure. Lenders may lean towards cancelling a signed but undrawn facility if a borrower fails to secure a licence.",
+  "sources": [
+    { "name": "Reuters (via Free Malaysia Today)", "url": "https://www.freemalaysiatoday.com/category/world/2026/12/04/us-chip-curbs-spur-closer-scrutiny-of-asia-s-ai-data-centre-financing" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Washington’s new chip export controls have led to more scrutiny of borrowers and delays to loan syndication plans as banks weigh the possibility that some AI infrastructure firms in Asia may not get the licences they need, people with knowledge of the matter said." },
+    { "source": 0, "text": "The new rules, for example, have prompted questions from lenders to Indonesian neocloud platform Zankore, which signed an up to US$3.1 billion senior term ​loan facility in September to fund ‌Nvidia-powered GPU and cloud-computing infrastructure." },
+    { "source": 0, "text": "Lenders including Citigroup, Natixis and United Overseas Bank are now asking Zankore whether the chips can be legally shipped to and used in Indonesia, including for the remote provision of computing power, said two of the people." },
+    { "source": 0, "text": "Loan syndication has stalled and Zankore, which is being jointly developed by Indosat Ooredoo Hutchison, Nokia and Nvidia, has yet to draw on the facility, they added." },
+    { "source": 0, "text": "Separate data from Dealogic shows borrowers in Asia Pacific raised US$36.9 billion for data centres from the start of the year to Dec 2, the highest annual total since 2021 and up 45% from 2025." },
+    { "source": 0, "text": "Lenders may lean towards cancelling a signed but undrawn loan facility if a neocloud borrower fails to secure a licence, said two of the people." },
+    { "source": 0, "text": "Nvidia has also offered financial guarantees, residual-value support and compute-rental commitments to help some AI labs and cloud and neocloud customers finance data centres and chip purchases." }
+  ]
+}

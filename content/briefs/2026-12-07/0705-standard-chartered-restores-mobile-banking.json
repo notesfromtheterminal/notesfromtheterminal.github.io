@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-07-standard-chartered-restores-mobile-banking",
+  "publishedAt": "2026-12-07T07:05:00+07:00",
+  "section": "banking",
+  "tags": ["sea"],
+  "headline": "Standard Chartered restored mobile banking after suspending it as a precaution",
+  "body": "Standard Chartered said on Sunday it had restored mobile banking in markets including Singapore and Hong Kong after temporarily suspending internet and mobile banking services in a number of markets as a precaution. Bloomberg News, which was the first to report the outages, said they affected customers across Asia and Africa. The bank did not provide details on the security measures that prompted the suspension.",
+  "note": "The outage shows how much retail banking runs through digital channels. Customers could still access services through contact centres, automated banking and branches, so those fallbacks matter when the apps go down.",
+  "company": "Standard Chartered",
+  "sources": [
+    { "name": "Reuters (via BusinessDay)", "url": "https://www.businessday.co.za/world/international-companies/2026-12-06-standard-chartered-suspends-digital-banking-in-asia-and-africa/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Standard Chartered said on Sunday it had restored mobile banking in markets including Singapore and Hong Kong after temporarily suspending internet and mobile banking services in a number of markets as a precaution while it added security measures." },
+    { "source": 0, "text": "Bloomberg News, which was the first to report the outages, said they affected customers across Asia and Africa, citing notices posted on the bank’s websites in markets including Hong Kong, India, Pakistan, Singapore, Kenya, Nigeria and Botswana." },
+    { "source": 0, "text": "Standard Chartered did not provide details on the security measures that prompted the suspension." },
+    { "source": 0, "text": "It added that customers could still access services through the bank’s contact centres, automated banking services and branches." }
+  ]
+}
