@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-08-microsoft-smith-ai-safety-legislation",
+  "publishedAt": "2026-12-08T22:10:00+07:00",
+  "section": "rules",
+  "tags": ["banking"],
+  "star": true,
+  "company": "Microsoft",
+  "headline": "Microsoft's Brad Smith asks Congress to pass AI safety legislation in the first half of 2027",
+  "body": "Microsoft's Brad Smith, the company's president and vice chair, proposed that Congress pass artificial intelligence safety legislation in the first half of 2027. Smith wrote that \"AI is slipping beyond our control\". He told CNBC that models that can break encryption safeguards need to be held back, and wrote that regulators can insist that cloud providers adhere to know-your-customer rules, as banks do, while serving the most powerful models.",
+  "note": "Smith tied the encryption risk to bank accounts in his CNBC interview, and the know-your-customer idea would borrow a control banks already run.",
+  "sources": [{ "name": "CNBC", "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html" }],
+  "evidence": [
+    { "source": 0, "text": "Microsoft's Brad Smith, the company's president and vice chair, proposed that Congress pass artificial intelligence safety legislation in the first half of 2027." },
+    { "source": 0, "text": "\"AI is slipping beyond our control,\" Smith wrote, citing rogue AI agents and rising data breaches and outages." },
+    { "source": 0, "text": "Speaking to CNBC's \"Squawk Box\" on Tuesday, Smith said models that can break encryption safeguards need to be held back." },
+    { "source": 0, "text": "\"If people can break it, then the first thing we put at risk is everybody's bank accounts, the security of our water system, our electrical grid.\"" },
+    { "source": 0, "text": "Regulators can take a step forward by insisting that cloud providers adhere to know-your-customer rules, as banks do, while serving the most powerful models, Smith wrote." }
+  ]
+}
