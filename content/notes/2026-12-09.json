@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-09",
+  "publishedAt": "2026-12-09T07:00:00+07:00",
+  "title": "When an AI agent acts, accountability is the open question",
+  "dek": "Regulators in India and New York, a card issuer and Microsoft each touch on who is responsible when an AI agent acts.",
+  "lead": "2026-12-08-rbi-model-risk-guidance-agentic-ai",
+  "stories": [
+    "2026-12-07-nydfs-consumer-ai-agents-rfi",
+    "2026-12-08-jpmorgan-chase-cards-in-ai-agents",
+    "2026-12-08-microsoft-smith-ai-safety-legislation"
+  ],
+  "body": [
+    {
+      "head": "India puts accountability on the lender",
+      "text": "The Reserve Bank of India (RBI, India's central bank) issued its final model risk guidance, and it confirmed that lenders relying on third-party models remain fully responsible for outcomes. It also asks for kill switches (a way to stop a model quickly) and regular human review of model outputs.",
+      "support": [
+        "The RBI confirmed that lenders relying on third-party models remain fully responsible for outcomes , and institutions must maintain kill switches, regular human review of model outputs, and measures to prevent staff from developing blind reliance on automated decisions."
+      ]
+    },
+    {
+      "head": "New York is asking before writing rules",
+      "text": "The New York State Department of Financial Services has issued a request for information on AI agents used by financial service providers, saying the feedback will inform future regulation. Acting Superintendent Kaitlin Asrow said, \"Agentic AI is changing how consumers interact with financial institutions.\"",
+      "support": [
+        "The New York State Department of Financial Services yesterday issued a request for information on artificial intelligence agents used by financial service providers, saying the feedback will inform future regulation on the technology.",
+        "“Agentic AI is changing how consumers interact with financial institutions,” said Acting Superintendent Kaitlin Asrow."
+      ]
+    },
+    {
+      "head": "Issuers want a hand on the controls",
+      "text": "JPMorganChase is in talks with leading tech firms to integrate its cards with their AI agents, The Information reported, citing an unnamed source. According to the report, direct integrations would give the bank more control over cardholder identity verification and transaction authorization, and greater transparency around disputed charges.",
+      "support": [
+        "JPMorganChase is in talks with leading tech firms to integrate its cards with their artificial intelligence agents, The Information reported Monday (Dec. 7), citing an unnamed source.",
+        "Direct integrations like these would give JPMorganChase more control over cardholder identity verification and transaction authorization, and greater transparency around disputed charges and card reward programs, when an AI agent uses a Chase card, per the report."
+      ]
+    },
+    {
+      "head": "Microsoft asks Congress for limits",
+      "text": "Microsoft's Brad Smith proposed that Congress pass AI safety legislation in the first half of 2027, and Smith told CNBC that models that can break encryption safeguards need to be held back. Smith also wrote that regulators can insist that cloud providers adhere to know-your-customer rules, as banks do, while serving the most powerful models.",
+      "support": [
+        "Microsoft's Brad Smith, the company's president and vice chair, proposed that Congress pass artificial intelligence safety legislation in the first half of 2027.",
+        "Speaking to CNBC's \"Squawk Box\" on Tuesday, Smith said models that can break encryption safeguards need to be held back.",
+        "Regulators can take a step forward by insisting that cloud providers adhere to know-your-customer rules, as banks do, while serving the most powerful models, Smith wrote."
+      ]
+    },
+    {
+      "head": "What we can check this week",
+      "text": "Put these side by side and we get several different places where responsibility could sit. If we work in risk or compliance, a useful exercise is to list every agent or third-party model we touch and write down who is accountable for its outcomes today."
+    }
+  ]
+}
