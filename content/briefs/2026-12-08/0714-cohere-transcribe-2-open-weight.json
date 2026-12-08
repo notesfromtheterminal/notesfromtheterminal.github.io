@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-08-cohere-transcribe-2-open-weight",
+  "publishedAt": "2026-12-08T07:14:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "Cohere",
+  "headline": "Cohere has released open-weight Transcribe 2 speech models",
+  "body": "**Cohere** has released Transcribe 2 and Transcribe 2 Nano, two open-weight speech recognition models. According to Cohere, the 2-billion-parameter Transcribe 2 ranks first among open models on Hugging Face's Open ASR Leaderboard, in both English and multilingual tracks.",
+  "note": "Open-weight speech models give teams that run voice channels another option, since the weights are published under the Apache 2.0 license.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Cohere has released Transcribe 2 and Transcribe 2 Nano, two open-weight models for automatic speech recognition (ASR)."
+    },
+    {
+      "source": 0,
+      "text": "According to Cohere , the 2-billion-parameter Transcribe 2 ranks first among open models on Hugging Face's Open ASR Leaderboard in both the English and multilingual tracks, with a word error rate of 4.39 percent on the English datasets."
+    },
+    {
+      "source": 0,
+      "text": "The weights are available on Hugging Face under the Apache 2.0 license, and the models can also be accessed through the Cohere API, Cohere's Model Vault, and dictation apps such as Superwhisper and Handy."
+    }
+  ]
+}

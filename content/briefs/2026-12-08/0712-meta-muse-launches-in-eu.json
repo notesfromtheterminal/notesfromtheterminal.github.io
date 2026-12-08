@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-08-meta-muse-launches-in-eu",
+  "publishedAt": "2026-12-08T07:12:00+07:00",
+  "section": "models",
+  "tags": [
+    "payments"
+  ],
+  "company": "Meta",
+  "headline": "Meta launches its Muse personal AI agent in the EU",
+  "body": "**Meta** says its personal AI agent, Muse, is now available in the European Union to anyone aged 18 and over, on iOS, Android and muse.ai. The launch came about two weeks after Muse expanded to the United Kingdom, and Meta plans to bring it to its AI glasses within months.",
+  "note": "The local connector partners are the part payments and retail teams will watch, since Meta launched Muse with them alongside the global apps.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/meta-launches-muse-and-local-connectors-in-eu/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Meta ’s personal artificial intelligence (AI) agent, Muse , is now available in the European Union (EU), the company said in a Monday (Dec. 7) press release ."
+    },
+    {
+      "source": 0,
+      "text": "As of Monday, Muse is available to anyone aged 18 and over in the EU on iOS, Android and muse.ai ."
+    },
+    {
+      "source": 0,
+      "text": "Meta plans to expand Muse to the company’s AI glasses within months, according to the release."
+    },
+    {
+      "source": 0,
+      "text": "The launch in the EU came about two weeks after Muse was expanded to the United Kingdom."
+    },
+    {
+      "source": 0,
+      "text": "In the EU, Muse launches with popular global connectors alongside local connector partners across markets, bringing together the apps people use around the world with the brands and retailers they rely on closer to home,"
+    }
+  ]
+}

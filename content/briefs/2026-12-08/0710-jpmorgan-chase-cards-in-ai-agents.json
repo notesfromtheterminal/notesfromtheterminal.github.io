@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-08-jpmorgan-chase-cards-in-ai-agents",
+  "publishedAt": "2026-12-08T07:10:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "company": "JPMorganChase",
+  "headline": "JPMorganChase in talks to put its cards into AI agents, report says",
+  "body": "**JPMorganChase** is in talks with leading tech firms to integrate its cards with their AI agents, The Information reported, citing an unnamed source. The potential integrations would let agents make purchases on behalf of Chase cardholders.",
+  "note": "For card issuers, the point is control: the report says direct links would give the bank more say over cardholder identity checks and transaction authorization when an agent pays.",
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/jpmorganchase-talks-with-tech-firms-to-embed-chase-cards-in-ai-agents/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "JPMorganChase is in talks with leading tech firms to integrate its cards with their artificial intelligence agents, The Information reported Monday (Dec. 7), citing an unnamed source." },
+    { "source": 0, "text": "The potential integrations would allow agents to use Chase cards to make purchases on behalf of Chase cardholders, according to the report." },
+    { "source": 0, "text": "Direct integrations like these would give JPMorganChase more control over cardholder identity verification and transaction authorization, and greater transparency around disputed charges and card reward programs, when an AI agent uses a Chase card, per the report." }
+  ]
+}
