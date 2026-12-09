@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-10",
+  "commit": "4f1f1f284e86d6a844d588020b83d54a02b98544",
+  "verdict": "APPROVED",
+  "at": "2026-12-09T16:46:16.244Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 2 body: note repeated itself (\"Even verified professionals are inside this fence, and Anthropic itself warns the changes might block some non-violative work.\"); the source says the block \"will even extend to users in Anthropic's Cyber Verification Program\" and warned of \"some non-violative work\". Cut the repeat sentence.\n2. Section 2 heading: \"Labs are fencing off one skill\" named several labs, source covers only Anthropic. New: \"Anthropic is fencing off one skill\".\n3. Dek and section 3 heading: \"bank chiefs attend\" / \"are in the security room\" stated attendance as fact; source says Dimon and Solomon were \"set to attend\". New: \"were set to attend\" / \"were set for the security room\"."
+}
