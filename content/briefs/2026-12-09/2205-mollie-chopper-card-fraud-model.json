@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-09-mollie-chopper-card-fraud-model",
+  "publishedAt": "2026-12-09T22:05:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "company": "Mollie",
+  "headline": "Mollie unveils Chopper, an AI model it says catches 27% more card fraud",
+  "body": "Netherlands-based Mollie unveiled Chopper, an AI foundation model developed with NVIDIA. Measured against optimised industry-standard tabular models, Chopper identified 27% more fraudulent card transactions at the same false-positive rate. Mollie is now preparing Chopper for production.",
+  "note": "Chopper reads up to 512 consecutive payments at a merchant's checkout, which is the sequence view that card-testing botnets are built to slip past. The 27% is Mollie's own comparison, and the model is not yet live.",
+  "figure": { "value": "27%", "label": "more card fraud caught, per Mollie" },
+  "sources": [
+    { "name": "The Paypers", "url": "https://thepaypers.com/fraud-and-fincrime/news/mollie-and-nvidia-unveil-chopper-an-ai-model-for-card-fraud" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Netherlands-based Mollie has unveiled Chopper, an AI foundation model developed in collaboration with NVIDIA that catches 27% more card fraud than tabular systems." },
+    { "source": 0, "text": "Measured against optimised industry-standard tabular models, Chopper identified 27% more fraudulent card transactions at the same false-positive rate, so the gain did not lead to more declines for legitimate buyers." },
+    { "source": 0, "text": "Conventional fraud systems typically score each payment on its own, while Chopper analyses live sequences of up to 512 consecutive payments at a merchant's checkout." },
+    { "source": 0, "text": "The approach is aimed at automated, botnet-driven card-testing attacks, in which hundreds of stolen card numbers are run through a checkout within seconds using micro-transactions of EUR 1 or EUR 2." },
+    { "source": 0, "text": "Mollie is now preparing Chopper for production and is integrating it into its core risk engine." }
+  ]
+}

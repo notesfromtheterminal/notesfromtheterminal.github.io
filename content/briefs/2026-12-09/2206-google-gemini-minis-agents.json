@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-09-google-gemini-minis-agents",
+  "publishedAt": "2026-12-09T22:06:00+07:00",
+  "section": "models",
+  "company": "Google",
+  "headline": "Google rolls out Gemini agent globally and adds 'minis' AI co-workers",
+  "body": "Google on Wednesday began a global rollout of its Gemini agent and introduced \"minis\", AI co-workers with their own corporate email addresses, calendars and access to company software. They work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside Gemini, CNBC reports.",
+  "note": "Google says companies decide what information a mini can access, the control question banks and insurers will ask first about any agent with its own email address.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Google on Wednesday began a global rollout of its Gemini agent and introduced virtual co-workers with their own corporate email addresses, calendars, and access to company software." },
+    { "source": 0, "text": "The \"minis\" agents work across Microsoft 365 and Slack, and Google will support AI models from OpenAI and Anthropic alongside its own Gemini models." },
+    { "source": 0, "text": "Google's team agents get their own corporate email addresses, calendars, and Google Drive accounts, with companies determining what information they can access." }
+  ]
+}
