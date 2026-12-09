@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-09-dimon-solomon-white-house-ai-security-roundtable",
+  "publishedAt": "2026-12-09T17:05:00+07:00",
+  "section": "rules",
+  "tags": ["banking"],
+  "company": "JPMorgan Chase",
+  "headline": "Dimon and Solomon among executives set to attend White House AI security roundtable",
+  "body": "JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are among executives set to attend a White House roundtable on AI and critical-infrastructure security on Wednesday, CNBC reported. The meeting is intended to deepen coordination between government and private-sector leaders responsible for critical infrastructure. Rebeca Romero Rainey, president and CEO of the Independent Community Bankers of America, is also expected to attend.",
+  "note": "Having bank CEOs at the table suggests the largest lenders are part of the government's AI security discussion.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are among executives set to attend a White House roundtable on artificial intelligence and critical-infrastructure security Wednesday" },
+    { "source": 0, "text": "The meeting is intended to deepen coordination between the government and private-sector leaders responsible for critical infrastructure, as well as to identify ways to strengthen protections for essential U.S. systems, the official said." },
+    { "source": 0, "text": "Also expected to attend are Ben Flatgard, chairman of the Alliance for Critical Infrastructure, and Rebeca Romero Rainey, president and CEO of the Independent Community Bankers of America." }
+  ],
+  "wire": ["a3acd88b17a8"]
+}
