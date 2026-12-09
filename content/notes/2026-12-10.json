@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "publishedAt": "2026-12-10T07:00:00+07:00",
   "title": "Who gets access is the question for AI at work",
-  "dek": "Google gives AI agents their own email addresses, Anthropic restricts one skill, and bank chiefs attend a White House security roundtable.",
+  "dek": "Google gives AI agents their own email addresses, Anthropic restricts one skill, and bank chiefs were set to attend a White House security roundtable.",
   "lead": "2026-12-09-google-gemini-minis-agents",
   "stories": [
     "2026-12-09-anthropic-restricts-claude-cryptography-attacks",
@@ -20,8 +20,8 @@
       ]
     },
     {
-      "head": "Labs are fencing off one skill",
-      "text": "Anthropic said it expanded its cyber safeguards to stop its Claude models from advancing methods to break widely used cryptography. The block will extend even to users in Anthropic's Cyber Verification Program, the verified security professionals who get liberal access, and Anthropic warned it might block some non-violative work too. Even verified professionals are inside this fence, and Anthropic itself warns the changes might block some non-violative work.",
+      "head": "Anthropic is fencing off one skill",
+      "text": "Anthropic said it expanded its cyber safeguards to stop its Claude models from advancing methods to break widely used cryptography. The block will extend even to users in Anthropic's Cyber Verification Program, the verified security professionals who get liberal access, and Anthropic warned it might block some non-violative work too.",
       "support": [
         "Anthropic on Tuesday said it expanded its cyber safeguards to prevent its Claude artificial intelligence models from advancing methods to \"break widely used cryptography deployed in real-world systems.\"",
         "The block will even extend to users in Anthropic’s Cyber Verification Program — the elite group of verified security professionals that are allowed liberal access to Anthropic’s models for the purposes of security research.",
@@ -29,7 +29,7 @@
       ]
     },
     {
-      "head": "Bank chiefs are in the security room",
+      "head": "Bank chiefs were set for the security room",
       "text": "On Wednesday JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon were set to attend a White House roundtable on artificial intelligence and critical-infrastructure security. An official said the meeting is intended to deepen coordination between government and private-sector leaders responsible for critical infrastructure.",
       "support": [
         "JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are among executives set to attend a White House roundtable on artificial intelligence and critical-infrastructure security Wednesday",
