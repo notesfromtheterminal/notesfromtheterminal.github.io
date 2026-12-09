@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-10",
+  "publishedAt": "2026-12-10T07:00:00+07:00",
+  "title": "Who gets access is the question for AI at work",
+  "dek": "Google gives AI agents their own email addresses, Anthropic restricts one skill, and bank chiefs attend a White House security roundtable.",
+  "lead": "2026-12-09-google-gemini-minis-agents",
+  "stories": [
+    "2026-12-09-anthropic-restricts-claude-cryptography-attacks",
+    "2026-12-09-dimon-solomon-white-house-ai-security-roundtable",
+    "2026-12-09-mollie-chopper-card-fraud-model"
+  ],
+  "body": [
+    {
+      "head": "Agents now get their own accounts",
+      "text": "Google began a global rollout of its Gemini agent and introduced virtual co-workers, called minis, with their own corporate email addresses, calendars and access to company software. The minis work across Microsoft 365 and Slack, and companies determine what information they can access. For those of us in finance, the practical question is the one we ask about any new colleague: what are they allowed to see?",
+      "support": [
+        "Google on Wednesday began a global rollout of its Gemini agent and introduced virtual co-workers with their own corporate email addresses, calendars, and access to company software.",
+        "The \"minis\" agents work across Microsoft 365 and Slack, and Google will support AI models from OpenAI and Anthropic alongside its own Gemini models.",
+        "Google's team agents get their own corporate email addresses, calendars, and Google Drive accounts, with companies determining what information they can access."
+      ]
+    },
+    {
+      "head": "Labs are fencing off one skill",
+      "text": "Anthropic said it expanded its cyber safeguards to stop its Claude models from advancing methods to break widely used cryptography. The block will extend even to users in Anthropic's Cyber Verification Program, the verified security professionals who get liberal access, and Anthropic warned it might block some non-violative work too. Even verified professionals are inside this fence, and Anthropic itself says some legitimate work may be caught.",
+      "support": [
+        "Anthropic on Tuesday said it expanded its cyber safeguards to prevent its Claude artificial intelligence models from advancing methods to \"break widely used cryptography deployed in real-world systems.\"",
+        "The block will even extend to users in Anthropic’s Cyber Verification Program — the elite group of verified security professionals that are allowed liberal access to Anthropic’s models for the purposes of security research.",
+        "Anthropic also warned that the changes might block “some non-violative work” — including certain kinds of mathematical research that overlaps with cryptography — but that the company would continue working to make sure that this happened less frequently."
+      ]
+    },
+    {
+      "head": "Bank chiefs are in the security room",
+      "text": "On Wednesday JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon were set to attend a White House roundtable on artificial intelligence and critical-infrastructure security. An official said the meeting is intended to deepen coordination between government and private-sector leaders responsible for critical infrastructure.",
+      "support": [
+        "JPMorgan Chase CEO Jamie Dimon and Goldman Sachs CEO David Solomon are among executives set to attend a White House roundtable on artificial intelligence and critical-infrastructure security Wednesday",
+        "The meeting is intended to deepen coordination between the government and private-sector leaders responsible for critical infrastructure, as well as to identify ways to strengthen protections for essential U.S. systems, the official said."
+      ]
+    },
+    {
+      "head": "Fraud teams get a wider lens",
+      "text": "On the defensive side, Mollie unveiled Chopper, a model developed with NVIDIA that analyses live sequences of up to 512 consecutive payments at a merchant's checkout. Mollie says that against optimised industry-standard tabular models it identified 27% more fraudulent card transactions at the same false-positive rate, though it is still preparing the model for production.",
+      "support": [
+        "Conventional fraud systems typically score each payment on its own, while Chopper analyses live sequences of up to 512 consecutive payments at a merchant's checkout.",
+        "Measured against optimised industry-standard tabular models, Chopper identified 27% more fraudulent card transactions at the same false-positive rate, so the gain did not lead to more declines for legitimate buyers.",
+        "Mollie is now preparing Chopper for production and is integrating it into its core risk engine."
+      ]
+    },
+    {
+      "head": "What to check this week",
+      "text": "If an agent in our own firm had its own mailbox and calendar tomorrow, who would decide what it can open, and who would see what it did? That is a good question to put to the team that owns access reviews."
+    }
+  ]
+}
