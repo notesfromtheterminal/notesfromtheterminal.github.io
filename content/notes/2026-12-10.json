@@ -21,7 +21,7 @@
     },
     {
       "head": "Labs are fencing off one skill",
-      "text": "Anthropic said it expanded its cyber safeguards to stop its Claude models from advancing methods to break widely used cryptography. The block will extend even to users in Anthropic's Cyber Verification Program, the verified security professionals who get liberal access, and Anthropic warned it might block some non-violative work too. Even verified professionals are inside this fence, and Anthropic itself says some legitimate work may be caught.",
+      "text": "Anthropic said it expanded its cyber safeguards to stop its Claude models from advancing methods to break widely used cryptography. The block will extend even to users in Anthropic's Cyber Verification Program, the verified security professionals who get liberal access, and Anthropic warned it might block some non-violative work too. Even verified professionals are inside this fence, and Anthropic itself warns the changes might block some non-violative work.",
       "support": [
         "Anthropic on Tuesday said it expanded its cyber safeguards to prevent its Claude artificial intelligence models from advancing methods to \"break widely used cryptography deployed in real-world systems.\"",
         "The block will even extend to users in Anthropic’s Cyber Verification Program — the elite group of verified security professionals that are allowed liberal access to Anthropic’s models for the purposes of security research.",
