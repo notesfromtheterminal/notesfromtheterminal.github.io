@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-09-anthropic-restricts-claude-cryptography-attacks",
+  "publishedAt": "2026-12-09T07:10:00+07:00",
+  "section": "models",
+  "tags": ["rules"],
+  "star": true,
+  "company": "Anthropic",
+  "headline": "Anthropic will restrict Claude from breaking widely used cryptography",
+  "body": "Anthropic said it expanded its cyber safeguards to stop Claude models from advancing methods to \"break widely used cryptography deployed in real-world systems.\" The safeguards are live in Claude Opus 5.5, Fable 5.2 and Mythos 5.2 and apply to all users, including its Cyber Verification Program. Anthropic warned they might block \"some non-violative work,\" such as some mathematical research that overlaps with cryptography.",
+  "note": "The restriction follows a joint statement with OpenAI on December 5 about weaknesses found in cryptography. Security teams that use Claude for research on standard algorithms may run into this block, while fixing outdated cipher suites stays allowed.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html" },
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Anthropic said that it will restrict the use of its Claude AI models to “break widely used cryptography deployed in real-world systems.”" },
+    { "source": 0, "text": "Anthropic on Tuesday said it expanded its cyber safeguards to prevent its Claude artificial intelligence models from advancing methods to \"break widely used cryptography deployed in real-world systems.\"" },
+    { "source": 0, "text": "Anthropic said its expanded safeguards are live across its Claude Opus 5.5, Fable 5.2 and Mythos 5.2 models." },
+    { "source": 0, "text": "The update follows a rare joint statement from Anthropic and its chief rival, OpenAI , on Saturday, where both companies said their models had found weaknesses in some of the cryptography that protects the internet." },
+    { "source": 0, "text": "Anthropic said users should still be able to fix outdated cipher suites and update code to follow existing best practices." },
+    { "source": 1, "text": "The company said Tuesday that the new guardrails are in effect in Mythos 5.2, Opus 5.5, and Fable 5.2, and will apply to all users." },
+    { "source": 1, "text": "The block will even extend to users in Anthropic’s Cyber Verification Program — the elite group of verified security professionals that are allowed liberal access to Anthropic’s models for the purposes of security research." },
+    { "source": 1, "text": "Anthropic also warned that the changes might block “some non-violative work” — including certain kinds of mathematical research that overlaps with cryptography — but that the company would continue working to make sure that this happened less frequently." },
+    { "source": 1, "text": "On December 5th, Anthropic and OpenAI released a joint statement in which they explained that cryptography research conducted with their models had recently set off alarm bells at federal agencies." }
+  ]
+}

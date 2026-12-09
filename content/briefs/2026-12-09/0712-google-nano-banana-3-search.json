@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-09-google-nano-banana-3-search-rollout",
+  "publishedAt": "2026-12-09T07:12:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "Google",
+  "headline": "Google rolls out Nano Banana 3 image model globally in Search",
+  "body": "Google said Nano Banana 3, its best image model yet, is rolling out globally in Google Search. Nano Banana 3 brings big improvements in instruction following, character consistency and real-world knowledge, plus support for transparent backgrounds. Image creation and editing is available to signed-in users 18 or older.",
+  "note": "The post describes a consumer feature inside Search and does not mention financial services use. For finance teams it matters mainly as another sign of how fast image editing is spreading into everyday products.",
+  "sources": [
+    { "name": "Google", "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Starting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search." },
+    { "source": 0, "text": "It also brings big improvements across instruction following, character consistency, and real-world knowledge, as well as support for transparent backgrounds — making it easier than ever to get the exact image you want, right in Search." },
+    { "source": 0, "text": "Image creation and editing in Search is available to signed-in users 18 or older, in all supported AI Mode locations and languages ." }
+  ]
+}
