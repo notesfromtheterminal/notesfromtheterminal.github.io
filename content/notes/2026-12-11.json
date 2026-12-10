@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-11",
+  "publishedAt": "2026-12-11T07:00:00+07:00",
+  "title": "Who is accountable when AI acts for us",
+  "dek": "California is asking who carries an AI agent's losses, a leaked EU draft puts a human at the end of firing decisions, and Microsoft calls trust the biggest question.",
+  "lead": "2026-12-10-california-ai-agent-liability-banks",
+  "stories": [
+    "2026-12-10-eu-draft-ban-ai-firing-workers",
+    "2026-12-10-microsoft-ai-collection-unit-cost"
+  ],
+  "body": [
+    {
+      "head": "Losses from agents are being questioned",
+      "text": "California's consumer protection bureau is looking into whether the largest US banks are unfairly seeking to hold customers responsible for losses tied to AI agents that users connected, according to the head of the agency. The example on the table is Wells Fargo, which revised its online access agreement last month to say that customers who give an agent access are \"solely responsible\" for what it does.",
+      "support": [
+        "NEW YORK, Dec 7 (Reuters) - California's consumer ⁠protection bureau is looking into whether the largest US banks are unfairly seeking to hold customers responsible for missing funds and other losses tied to AI agents connected ⁠by users, the head of the agency said.",
+        "Last month, Wells Fargo revised its online access agreement, adding that customers who give an AI agent access to ⁠their account are \"solely responsible\" for anything ​the agent does."
+      ]
+    },
+    {
+      "head": "Regulation E sets a $500 line",
+      "text": "For comparison, US Regulation E, which governs electronic bank transfers, in most cases caps customer liability for unauthorized transactions at $500. The banks did not comment on the potential application of Regulation E to AI agents' activities.",
+      "support": [
+        "US Regulation E, which governs electronic bank transfers, in most cases caps customer ​liability for unauthorized transactions at $500."
+      ]
+    },
+    {
+      "head": "Europe wants a human at the end",
+      "text": "Meanwhile in Europe, a leaked draft of the Commission's Quality Jobs Act, set to be presented on Dec. 15, reportedly includes preventing AI from firing workers (CNBC could not verify the leak). The EU's employment commissioner told the Financial Times that at the end of a firing process there should always be a human.",
+      "support": [
+        "A draft of the European Commission's Quality Jobs Act, set to be presented on Dec. 15, included proposals to ban unethical use of AI at work, including preventing it from firing workers, and plans to enable workers to contest AI-driven performance reviews, according to a leak obtained by Euronews.",
+        "CNBC was not able to independently verify the report.",
+        "\"At the end of this firing process should always be a human,\" the EU's employment commissioner Roxana Minzatu told the Financial Times on Thursday."
+      ]
+    },
+    {
+      "head": "Trust sits behind the efficiency numbers",
+      "text": "At Microsoft, more than 1,000 collectors use AI to predict late payments, and unit cost per dollar collected has dropped 33%, though Microsoft noted these metrics are internal, directional and subject to change. A Microsoft director called trust the biggest question in any AI rollout, and a useful habit for us is to ask in every deployment who signs off and who answers when the tool is wrong.",
+      "support": [
+        "More than 1,000 Microsoft collectors use AI to predict late payments, anticipate invoice disputes and prioritize accounts across more than $300 billion annual collections operation.",
+        "Unit cost per dollar collected has dropped 33%, and the team resolved 260,000 customer inquiries within its service targets.",
+        "Microsoft noted in the June post that these metrics are internal, directional and subject to change.",
+        "She called trust the biggest question in any AI rollout."
+      ]
+    }
+  ]
+}
