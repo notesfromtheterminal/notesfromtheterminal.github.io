@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-11-rogo-raises-400-million-series-e",
+  "publishedAt": "2026-12-11T03:10:00+07:00",
+  "section": "deals",
+  "tags": [
+    "banking"
+  ],
+  "company": "Rogo",
+  "headline": "Rogo raised $400 million in a Series E funding round",
+  "body": "Rogo said in a press release that it raised $400 million in a Series E round, about eight months after a $160 million Series D. The round valued Rogo at $3.75 billion, according to the release, and the company says it serves more than 500 financial institutions.",
+  "note": "PYMNTS reported in October that Rogo is among the AI companies competing for investment banks' technology budgets.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/rogo-raises-400-million-to-expand-ai-operating-system-for-investment-banks/"
+    }
+  ],
+  "wire": [
+    "1e3deef6c1c6"
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Rogo raised $400 million in a Series E funding round to continue expanding its artificial intelligence (AI) operating system for financial services, the company said in a Thursday (Dec. 10) press release ."
+    },
+    {
+      "source": 0,
+      "text": "The round valued Rogo at $3.75 billion, according to the release."
+    },
+    {
+      "source": 0,
+      "text": "It came about eight months after a Series D round in which Rogo raised $160 million."
+    },
+    {
+      "source": 0,
+      "text": "Rogo serves more than 500 financial institutions, including seven of the eight largest global investment banks, and the company’s annual recurring revenue (ARR) has grown about sixfold since January to top $100 million, according to the Thursday press release."
+    },
+    {
+      "source": 0,
+      "text": "PYMNTS reported in October that Rogo is among the next-generation AI companies, including startups and established providers, that are competing for a share of the technology budgets of investment banks , asset managers and other financial institutions."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-11-us-bank-ai-agents-purchases-deposits",
+  "publishedAt": "2026-12-11T03:10:00+07:00",
+  "section": "banking",
+  "tags": [
+    "payments"
+  ],
+  "company": "U.S. Bank",
+  "headline": "U.S. Bank sees customers test AI agents for purchases, deposits still minimal",
+  "body": "PYMNTS reports that U.S. Bank is seeing customers experiment with having AI agents make purchases but not move deposits. Kedia said the bank has seen \"very modest volumes\" of agentic traffic, with more than three-quarters on the credit card side. On the deposit side, agent activity has been \"really minimal\", Kedia said.",
+  "note": "The deposit side is the part to watch: Kedia said the work needed before an agent can move deposits is quite complicated still.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/banking/2026/u-s-bank-finds-ai-agents-shopping-but-not-moving-deposits/"
+    }
+  ],
+  "wire": [
+    "6c5baf1fd898"
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "U.S. Bank is seeing customers experiment with having artificial intelligence (AI) agents make purchases but not have those agents move deposits, U.S. Bancorp Chairman and CEO Gunjan Kedia said Wednesday (Dec. 9)."
+    },
+    {
+      "source": 0,
+      "text": "Over the six months that U.S. Bank has had this capability, it has seen “very modest volumes” of agentic traffic, Kedia said."
+    },
+    {
+      "source": 0,
+      "text": "More than three-quarters of the traffic has been on the credit card side, with agents making small-ticket transactions, Kedia said."
+    },
+    {
+      "source": 0,
+      "text": "On the deposit side, agent activity has been “really minimal,” and limited to deposit lookups and balance lookups through approved aggregators, Kedia said."
+    },
+    {
+      "source": 0,
+      "text": "So, the number of things that need to be figured out in terms of liability control, safety, security, identity, authentications before an agent can move it is quite complicated still."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-11-google-gemini-transcribe-speech-to-text",
+  "publishedAt": "2026-12-11T03:10:00+07:00",
+  "section": "models",
+  "company": "Google DeepMind",
+  "headline": "Google is launching two Gemini Transcribe speech-to-text models",
+  "body": "Google DeepMind is launching Gemini Transcribe Live 1 for real-time streaming and Gemini Transcribe 1 for pre-recorded audio up to eight hours long, both in Google AI Studio and the Gemini API. Google says on Artificial Analysis that Gemini Transcribe Live 1 reaches a 2.6% streaming WER, #3 overall.",
+  "note": "For bank call centers, the noisy phone-line claim is the one to test first.",
+  "sources": [
+    { "name": "Google DeepMind", "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/" }
+  ],
+  "wire": ["ea02deb5ce0d"],
+  "evidence": [
+    { "source": 0, "text": "We're launching Gemini Transcribe Live 1 and Gemini Transcribe 1, our latest speech-to-text models built for real-time streaming and long-form batch audio." },
+    { "source": 0, "text": "Gemini Transcribe 1 processes pre-recorded audio up to eight hours long with timestamps and multi-speaker separation." },
+    { "source": 0, "text": "Developers and businesses can start building with both models today through Google AI Studio and the Gemini API." },
+    { "source": 0, "text": "On Artificial Analysis , Gemini Transcribe Live 1 reaches a 2.6% streaming WER (#3 overall) and Gemini Transcribe 1 achieves 2.2% on non-streaming WER, down from 2.6%." },
+    { "source": 0, "text": "Gemini Transcribe Live 1 can keep up with rapid voice-agent turn-taking on noisy phone lines without cutting speakers off early." }
+  ]
+}
