@@ -1,0 +1,52 @@
+{
+  "id": "2026-12-10-microsoft-ai-collection-unit-cost",
+  "publishedAt": "2026-12-10T12:06:00+07:00",
+  "section": "payments",
+  "tags": [
+    "banking"
+  ],
+  "company": "Microsoft",
+  "headline": "PYMNTS reports Microsoft's unit cost per dollar collected fell 33%",
+  "body": "Microsoft's Global Treasury division collects more than $300 billion a year from customers. More than 1,000 collectors use AI to predict late payments and anticipate invoice disputes. PYMNTS reports the unit cost per dollar collected fell 33%, and Microsoft noted that these metrics are internal, directional and subject to change.",
+  "note": "Brustad, a director in Microsoft's Global Treasury and Financial Services division, advised mapping the process before choosing the technology, and called trust the biggest question in any AI rollout.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/b2b-payments/2026/microsofts-ai-cuts-collection-costs-by-a-third/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "More than 1,000 Microsoft collectors use AI to predict late payments, anticipate invoice disputes and prioritize accounts across more than $300 billion annual collections operation."
+    },
+    {
+      "source": 0,
+      "text": "Microsoft’s Global Treasury division collects more than $300 billion a year from customers."
+    },
+    {
+      "source": 0,
+      "text": "Payment matching accuracy rose from 40% to 90%, while the unit cost per dollar collected fell 33% and 98% of payments are applied within 48 hours."
+    },
+    {
+      "source": 0,
+      "text": "Unit cost per dollar collected has dropped 33%, and the team resolved 260,000 customer inquiries within its service targets."
+    },
+    {
+      "source": 0,
+      "text": "Microsoft noted in the June post that these metrics are internal, directional and subject to change."
+    },
+    {
+      "source": 0,
+      "text": "“We didn’t have a single view of how much a customer owed us,” Kathy Brustad , a director in Microsoft’s Global Treasury and Financial Services division, said in a Microsoft Inside Track post on cash collection , which was published in June."
+    },
+    {
+      "source": 0,
+      "text": "Brustad’s advice was to map the process before choosing the technology."
+    },
+    {
+      "source": 0,
+      "text": "She called trust the biggest question in any AI rollout."
+    }
+  ]
+}

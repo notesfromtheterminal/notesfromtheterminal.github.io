@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-10-jpmorgan-ai-market-lab-foundation-models",
+  "publishedAt": "2026-12-10T12:07:00+07:00",
+  "section": "banking",
+  "tags": [
+    "deals"
+  ],
+  "company": "JPMorgan Chase",
+  "headline": "JPMorgan Chase is setting up an AI lab for foundation models in financial markets",
+  "body": "JPMorgan Chase is setting up an AI Market Lab that will build foundation models designed to find predictive patterns across asset classes.",
+  "note": "For bank teams, the stated aim is predictive patterns across asset classes, a markets use case more than a lending one.",
+  "sources": [
+    {
+      "name": "Finextra",
+      "url": "https://www.finextra.com/newsarticle/48880/jpmorgan-creates-ai-lab-to-develop-foundation-models-for-financial-markets"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "JPMorgan creates AI lab to develop foundation models for financial markets"
+    },
+    {
+      "source": 0,
+      "text": "JPMorgan Chase is setting up an AI Market Lab that will build foundation models designed to find predictive patterns across asset classes."
+    }
+  ]
+}
