@@ -1,0 +1,28 @@
+{
+  "id": "2026-12-10-eu-draft-ban-ai-firing-workers",
+  "publishedAt": "2026-12-10T22:06:00+07:00",
+  "section": "rules",
+  "headline": "Draft EU Quality Jobs Act would stop AI firing workers, according to a leak",
+  "body": "A draft of the European Commission's Quality Jobs Act, set to be presented on Dec. 15, included proposals to ban unethical use of AI at work, including preventing it from firing workers, according to a leak obtained by Euronews. CNBC was not able to independently verify the report. EU employment commissioner Roxana Minzatu told the Financial Times that \"At the end of this firing process should always be a human.\"",
+  "note": "Any lender or insurer that uses AI tools in HR decisions may want to watch the Dec. 15 presentation, since this is a draft and the final text could differ.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "A draft of the European Commission's Quality Jobs Act, set to be presented on Dec. 15, included proposals to ban unethical use of AI at work, including preventing it from firing workers, and plans to enable workers to contest AI-driven performance reviews, according to a leak obtained by Euronews."
+    },
+    {
+      "source": 0,
+      "text": "CNBC was not able to independently verify the report."
+    },
+    {
+      "source": 0,
+      "text": "\"At the end of this firing process should always be a human,\" the EU's employment commissioner Roxana Minzatu told the Financial Times on Thursday."
+    }
+  ]
+}
