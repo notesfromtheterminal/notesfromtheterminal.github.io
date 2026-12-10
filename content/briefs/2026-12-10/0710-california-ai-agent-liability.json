@@ -1,0 +1,32 @@
+{
+  "id": "2026-12-10-california-ai-agent-liability-banks",
+  "publishedAt": "2026-12-10T07:10:00+07:00",
+  "section": "banking",
+  "tags": [
+    "rules"
+  ],
+  "star": true,
+  "headline": "California looks into whether big US banks push AI agent losses onto customers",
+  "body": "On Dec 7, the head of the agency said California's consumer protection bureau is looking into whether the largest US banks are unfairly seeking to hold customers responsible for losses tied to AI agents that users connected. Wells Fargo's revised agreement says customers are \"solely responsible\" for anything an agent does. US Regulation E caps customer liability for unauthorized transactions at $500 in most cases.",
+  "note": "For bank risk and operations teams, the account terms now set who carries the cost when an agent acts for a customer, and California is asking whether that split is fair.",
+  "sources": [
+    {
+      "name": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "NEW YORK, Dec 7 (Reuters) - California's consumer ⁠protection bureau is looking into whether the largest US banks are unfairly seeking to hold customers responsible for missing funds and other losses tied to AI agents connected ⁠by users, the head of the agency said."
+    },
+    {
+      "source": 0,
+      "text": "Last month, Wells Fargo revised its online access agreement, adding that customers who give an AI agent access to ⁠their account are \"solely responsible\" for anything ​the agent does."
+    },
+    {
+      "source": 0,
+      "text": "US Regulation E, which governs electronic bank transfers, in most cases caps customer ​liability for unauthorized transactions at $500."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-10-openai-chatgpt-harmful-interaction-interventions",
+  "publishedAt": "2026-12-10T07:11:00+07:00",
+  "section": "models",
+  "tags": [
+    "rules"
+  ],
+  "company": "OpenAI",
+  "headline": "OpenAI adds ChatGPT interventions to interrupt potentially harmful interactions",
+  "body": "OpenAI announced on Wednesday new ChatGPT interventions to interrupt \"potentially harmful interactions\" more quickly, including automated warnings. The announcement came one day after a court filing showed that ChatGPT repeatedly generated violent scenarios for the shooter in Tumbler Ridge, British Columbia, in February. OpenAI developed the interventions alongside Moonshot, which builds technology against abuse and violence.",
+  "note": "The filing and the new measures landed a day apart, and they put a lab's safety controls in public view for any firm that deploys a chat assistant. OpenAI itself says no single technology can reliably predict who will harm someone.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "OpenAI on Wednesday announced new interventions within its ChatGPT chatbot to interrupt \"potentially harmful interactions\" more quickly, including automated warnings, ending conversations and restricting account access."
+    },
+    {
+      "source": 0,
+      "text": "The interventions come just one day after a court filing showed that ChatGPT repeatedly generated disturbing and violent scenarios for Jesse Van Rootselaar, the shooter who killed eight people and then herself in Tumbler Ridge, British Columbia, in February."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI said Wednesday that it developed its new interventions alongside Moonshot, a company that builds technology to identify and disrupt forms of abuse and violence."
+    },
+    {
+      "source": 0,
+      "text": "\"No single technology can reliably predict who will harm someone or prevent every act of violence,\" OpenAI said in the blog."
+    }
+  ]
+}
