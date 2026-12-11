@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-12",
+  "commit": "5a779c0b2591fd349271434525fc5cbc0d440556",
+  "verdict": "APPROVED",
+  "at": "2026-12-11T16:47:56.165Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 2: \"On the bank's own account, liability, safety, security, identity and authentication all still need to be worked out\" / source: \"liability control, safety, security, identity, authentications before an agent can move it is quite complicated still\" / now \"At U.S. Bank, liability control, safety, security, identity and authentications still need to be figured out\".\n2. Section 2: \"Across the border in Malaysia\" (the U.S. and Malaysia share no border) / now \"In Malaysia\".\n3. Section 5: \"questions about who carries a loss are open\" (source says liability control, not who bears losses) / now \"questions about liability control and security are open\".\n4. Section 4: \"At the same time, Rogo raised\" (U.S. Bank remarks Dec 9, Rogo release Dec 10; no timing link in sources) / cut the phrase.\n5. Section 4 heading \"Vendors keep raising money\" (one vendor in sources) / now \"Rogo raises $400 million\"."
+}
