@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-12-openai-gpt-6-3-astra-flagship",
+  "publishedAt": "2026-12-12T03:08:00+07:00",
+  "section": "models",
+  "headline": "OpenAI is introducing GPT-6.3 Astra as its new flagship model",
+  "body": "OpenAI says GPT-6.3 Astra is its new flagship model for the hardest work. On Terminal-Bench 4.1, OpenAI says the model scores higher than Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable's cost per task.",
+  "note": "For banks, the cost per task sits next to the score, so the price of agent work is part of the comparison.",
+  "sources": [
+    { "name": "OpenAI", "url": "https://openai.com/index/introducing-gpt-6-3-astra" }
+  ],
+  "wire": ["794fe3a92423"],
+  "evidence": [
+    { "source": 0, "text": "Introducing GPT‑6.3 Astra | OpenAI" },
+    { "source": 0, "text": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work." },
+    { "source": 0, "text": "On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task." }
+  ]
+}

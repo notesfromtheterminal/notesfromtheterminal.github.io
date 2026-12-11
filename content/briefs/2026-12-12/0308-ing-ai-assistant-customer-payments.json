@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-12-ing-ai-assistant-customer-payments",
+  "publishedAt": "2026-12-12T03:08:00+07:00",
+  "section": "banking",
+  "tags": ["payments"],
+  "company": "ING",
+  "headline": "ING plans to launch an AI assistant to carry out customer payments",
+  "body": "ING is set to roll out an AI assistant in its home market, the Netherlands, that will carry out transactions such as payments for customers, Pinar Abay told Bloomberg. Abay said the product will launch in the first quarter.",
+  "note": "For a retail bank, the new part is a bank that will do transactions for customers, as Abay said.",
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/ing-plans-q1-launch-for-ai-assistant-that-executes-customer-payments/" }
+  ],
+  "wire": ["4c3e28adfec5"],
+  "evidence": [
+    { "source": 0, "text": "ING is set to roll out in its home market of the Netherlands an artificial intelligence assistant that will carry out transactions such as payments for customers, Pinar Abay , head of retail, market leaders, and challengers and growth markets, told Bloomberg in a report published Friday (Dec. 11)." },
+    { "source": 0, "text": "“Our conversational bank will do transactions for you — so you will say, for instance, ‘I want to make a payment. I want to do this,’ and it will go and do it for you,” Abay said in the report, adding that the product will launch in the first quarter." }
+  ]
+}
