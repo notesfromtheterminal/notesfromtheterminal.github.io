@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-12",
+  "publishedAt": "2026-12-12T07:00:00+07:00",
+  "title": "Agent use is small and the open questions remain",
+  "dek": "U.S. Bank sees small agent volumes, Malaysia's bank associations warn customers about sharing credentials with AI, and the ECB counts bank use of generative AI.",
+  "lead": "2026-12-11-us-bank-ai-agents-purchases-deposits",
+  "stories": [
+    "2026-12-11-malaysia-bank-associations-ai-credentials-warning",
+    "2026-12-11-ecb-elderson-triple-challenge-ai-banks",
+    "2026-12-11-rogo-raises-400-million-series-e"
+  ],
+  "body": [
+    {
+      "head": "Agent traffic is small and cautious",
+      "text": "U.S. Bank is seeing customers experiment with AI agents making purchases, and CEO Gunjan Kedia described \"very modest volumes\" over the six months the capability has been live. More than three-quarters of that traffic has been on the credit card side, with small-ticket transactions, while deposit activity has been \"really minimal\" and limited to lookups.",
+      "support": [
+        "U.S. Bank is seeing customers experiment with having artificial intelligence (AI) agents make purchases but not have those agents move deposits, U.S. Bancorp Chairman and CEO Gunjan Kedia said Wednesday (Dec. 9).",
+        "Over the six months that U.S. Bank has had this capability, it has seen “very modest volumes” of agentic traffic, Kedia said.",
+        "More than three-quarters of the traffic has been on the credit card side, with agents making small-ticket transactions, Kedia said.",
+        "On the deposit side, agent activity has been “really minimal,” and limited to deposit lookups and balance lookups through approved aggregators, Kedia said."
+      ]
+    },
+    {
+      "head": "Open questions before money moves",
+      "text": "On the bank's own account, liability, safety, security, identity and authentication all still need to be worked out before an agent can move deposits. Across the border in Malaysia, the Association of Banks in Malaysia and the Association of Islamic Banking and Financial Institutions Malaysia advised customers against sharing banking credentials with AI agents, chatbots, browser extensions or apps.",
+      "support": [
+        "So, the number of things that need to be figured out in terms of liability control, safety, security, identity, authentications before an agent can move it is quite complicated still.",
+        "In a joint statement, the Association of Banks in Malaysia (ABM) and the Association of Islamic Banking and Financial Institutions Malaysia (AIBIM) reminded customers to remain vigilant when banking online.",
+        "With the growing use of AI applications, customers are also advised against sharing banking credentials or bank information with AI agents, chatbots, browser extensions or apps."
+      ]
+    },
+    {
+      "head": "Supervisors are counting adoption",
+      "text": "ECB board member Frank Elderson said in Aosta that 85% of banks under ECB supervision use generative AI, up from 45% in 2024. He added that direct financing of data centres accounts for just 1.2% of banks' corporate credit exposures, though it may represent a significant share of new lending for some individual banks.",
+      "support": [
+        "Opening remarks by Frank Elderson, Member of the Executive Board of the ECB and Vice-Chair of the Supervisory Board of the ECB, at the Grand Continent Summit",
+        "Aosta, 9 December 2026",
+        "85% of banks under our supervision use generative AI, up from 45% in 2024.",
+        "While direct financing of data centres accounts for just 1.2% of banks’ corporate credit exposures, it may represent a significant share of new lending for some individual banks."
+      ]
+    },
+    {
+      "head": "Vendors keep raising money",
+      "text": "At the same time, Rogo raised $400 million in a Series E round to expand its AI operating system for financial services, and the round valued the company at $3.75 billion, according to its release. According to the Thursday press release, Rogo serves more than 500 financial institutions and its annual recurring revenue has grown about sixfold since January to top $100 million.",
+      "support": [
+        "Rogo raised $400 million in a Series E funding round to continue expanding its artificial intelligence (AI) operating system for financial services, the company said in a Thursday (Dec. 10) press release .",
+        "The round valued Rogo at $3.75 billion, according to the release.",
+        "Rogo serves more than 500 financial institutions, including seven of the eight largest global investment banks, and the company’s annual recurring revenue (ARR) has grown about sixfold since January to top $100 million, according to the Thursday press release."
+      ]
+    },
+    {
+      "head": "What to watch in our own shops",
+      "text": "We can read these four stories side by side: usage inside banks is wide, agent payments are still small, and the questions about who carries a loss are open. A useful habit for anyone in credit, risk or operations is to ask where an agent could touch an account in your own process, and who would answer for it."
+    }
+  ]
+}
