@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-11-anthropic-model-7-automated-research-risk",
+  "publishedAt": "2026-12-11T22:10:00+07:00",
+  "section": "models",
+  "company": "Anthropic",
+  "headline": "Anthropic raises automated AI research risk to \"uncertain\" after an internal model crossed a threshold",
+  "body": "In an updated risk report, Anthropic says its internal Model 7 has crossed its warning threshold for automated AI research, and it raised the rating from \"low\" to \"uncertain\". The Decoder reports that Anthropic has delayed pretraining for its next flagship model until January.",
+  "note": "Anthropic says no developer of leading AI models has safeguards strong enough against the best-equipped attackers, a point for firms relying on frontier models to weigh.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "In an updated risk report , Anthropic says its internal Model 7 has crossed that threshold based on observed progress."
+    },
+    {
+      "source": 0,
+      "text": "As a result, the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\""
+    },
+    {
+      "source": 0,
+      "text": "As CEO Dario Amodei recently wrote in an essay , Anthropic has delayed pretraining for its next flagship model until January to better protect model weights and improve alignment."
+    },
+    {
+      "source": 0,
+      "text": "Anthropic says it has strengthened its defenses but that no developer of leading AI models has safeguards strong enough to stop the most sophisticated, best-equipped attackers from stealing model weights or other critical assets."
+    }
+  ]
+}
