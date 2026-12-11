@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-11-ecb-elderson-triple-challenge-ai-banks",
+  "publishedAt": "2026-12-11T17:04:00+07:00",
+  "section": "rules",
+  "tags": [
+    "banking"
+  ],
+  "company": "European Central Bank",
+  "headline": "ECB's Elderson says AI is a \"triple challenge\" for banks in Europe",
+  "body": "On December 9, ECB Supervisory Board Vice-Chair Frank Elderson said AI presents banks in Europe with a \"triple challenge\": it is reshaping their competitive landscape, affecting both sides of their balance sheets and amplifying the operational shocks they face. He said 85% of banks under ECB supervision use generative AI, up from 45% in 2024.",
+  "note": "The greatest AI-related risk may sit with borrowers being disrupted by AI.",
+  "figure": {
+    "value": "85%",
+    "label": "banks under ECB supervision using generative AI, up from 45% in 2024"
+  },
+  "sources": [
+    {
+      "name": "ECB Banking Supervision",
+      "url": "https://www.bankingsupervision.europa.eu/press/speeches/date/2026/html/ssm.sp261209~f9285d8a10.en.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Opening remarks by Frank Elderson, Member of the Executive Board of the ECB and Vice-Chair of the Supervisory Board of the ECB, at the Grand Continent Summit"
+    },
+    {
+      "source": 0,
+      "text": "Aosta, 9 December 2026"
+    },
+    {
+      "source": 0,
+      "text": "For banks in Europe, AI presents a triple challenge: it is reshaping their competitive landscape, affecting both sides of their balance sheets and amplifying the operational shocks they face."
+    },
+    {
+      "source": 0,
+      "text": "85% of banks under our supervision use generative AI, up from 45% in 2024."
+    },
+    {
+      "source": 0,
+      "text": "While direct financing of data centres accounts for just 1.2% of banks’ corporate credit exposures, it may represent a significant share of new lending for some individual banks."
+    },
+    {
+      "source": 0,
+      "text": "There is another dimension that may deserve even more attention: the greatest AI-related credit risk for European banks in the future may not lie in financing the AI ecosystem, it may lie in the companies being disrupted by it."
+    },
+    {
+      "source": 0,
+      "text": "But technological disruption could rapidly erode the competitiveness of these borrowers, particularly if they struggle to adopt AI as quickly as their international competitors."
+    }
+  ],
+  "wire": [
+    "7b836cb1def3"
+  ]
+}
