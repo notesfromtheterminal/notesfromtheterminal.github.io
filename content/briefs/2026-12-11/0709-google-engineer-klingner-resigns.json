@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-11-google-engineer-klingner-resigns",
+  "publishedAt": "2026-12-11T07:09:00+07:00",
+  "section": "models",
+  "company": "Google",
+  "headline": "Google engineer Jeff Klingner resigned over AI weapons and development pace",
+  "body": "Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns. He said the company “broke its promise not to develop AI for autonomous weapons” and that he is “alarmed at the reckless pace of AI development at Google and other frontier labs.” TechCrunch has reached out to Google for comment.",
+  "note": "A named engineer leaving Google over its weapons stance and AI pace is a different kind of signal from the wider lab departures this year.",
+  "sources": [
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Jeff Klingner, a Google engineer for 14 years, publicly resigned on Thursday over AI safety concerns." },
+    { "source": 0, "text": "Specifically, Klingner said his resignation was “because the company broke its promise not to develop AI for autonomous weapons” and because he is “alarmed at the reckless pace of AI development at Google and other frontier labs.”" },
+    { "source": 0, "text": "Klingner joins a growing list of AI lab workers who have departed this year over concerns that companies are pushing the boundaries of safe behavior and racing toward a world where humans are no longer in control of AI." },
+    { "source": 0, "text": "TechCrunch has reached out to Google for comment." }
+  ]
+}

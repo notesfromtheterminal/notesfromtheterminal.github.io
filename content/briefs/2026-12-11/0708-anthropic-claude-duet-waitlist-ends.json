@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-11-anthropic-claude-duet-waitlist-ends",
+  "publishedAt": "2026-12-11T07:08:00+07:00",
+  "section": "models",
+  "company": "Anthropic",
+  "headline": "Anthropic ends the Claude Duet research preview and its waitlist",
+  "body": "Anthropic has ended the research preview of Claude Duet and dropped the waitlist. The app runs on Claude Opus 5.5 and is available in more than 150 countries on iOS, Android, Mac and the web. It is not yet available in the European Economic Area, the UK or Switzerland, and Anthropic says those regions are next, with no timeline.",
+  "note": "For finance teams, the approval step matters most: Duet is supposed to ask before riskier steps such as a payment.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Anthropic has ended the research preview of Claude Duet and dropped the waitlist." },
+    { "source": 0, "text": "The standalone app runs on Claude Opus 5.5 and includes its own cloud browser." },
+    { "source": 0, "text": "It’s now available in more than 150 countries on iOS, Android, Mac, and the web." },
+    { "source": 0, "text": "Claude Duet isn’t available yet in the European Economic Area (EEA), the UK, or Switzerland." },
+    { "source": 0, "text": "Anthropic says those regions are next, though it hasn’t given a timeline." },
+    { "source": 0, "text": "Duet is still supposed to ask for explicit approval before taking riskier steps, such as making a payment or deleting something." }
+  ]
+}
