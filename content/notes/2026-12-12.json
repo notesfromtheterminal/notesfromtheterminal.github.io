@@ -22,7 +22,7 @@
     },
     {
       "head": "Open questions before money moves",
-      "text": "On the bank's own account, liability, safety, security, identity and authentication all still need to be worked out before an agent can move deposits. Across the border in Malaysia, the Association of Banks in Malaysia and the Association of Islamic Banking and Financial Institutions Malaysia advised customers against sharing banking credentials with AI agents, chatbots, browser extensions or apps.",
+      "text": "At U.S. Bank, liability control, safety, security, identity and authentications still need to be figured out before an agent can move deposits. In Malaysia, the Association of Banks in Malaysia and the Association of Islamic Banking and Financial Institutions Malaysia advised customers against sharing banking credentials with AI agents, chatbots, browser extensions or apps.",
       "support": [
         "So, the number of things that need to be figured out in terms of liability control, safety, security, identity, authentications before an agent can move it is quite complicated still.",
         "In a joint statement, the Association of Banks in Malaysia (ABM) and the Association of Islamic Banking and Financial Institutions Malaysia (AIBIM) reminded customers to remain vigilant when banking online.",
@@ -40,8 +40,8 @@
       ]
     },
     {
-      "head": "Vendors keep raising money",
-      "text": "At the same time, Rogo raised $400 million in a Series E round to expand its AI operating system for financial services, and the round valued the company at $3.75 billion, according to its release. According to the Thursday press release, Rogo serves more than 500 financial institutions and its annual recurring revenue has grown about sixfold since January to top $100 million.",
+      "head": "Rogo raises $400 million",
+      "text": "Rogo raised $400 million in a Series E round to expand its AI operating system for financial services, and the round valued the company at $3.75 billion, according to its release. According to the Thursday press release, Rogo serves more than 500 financial institutions and its annual recurring revenue has grown about sixfold since January to top $100 million.",
       "support": [
         "Rogo raised $400 million in a Series E funding round to continue expanding its artificial intelligence (AI) operating system for financial services, the company said in a Thursday (Dec. 10) press release .",
         "The round valued Rogo at $3.75 billion, according to the release.",
@@ -50,7 +50,7 @@
     },
     {
       "head": "What to watch in our own shops",
-      "text": "We can read these four stories side by side: usage inside banks is wide, agent payments are still small, and the questions about who carries a loss are open. A useful habit for anyone in credit, risk or operations is to ask where an agent could touch an account in your own process, and who would answer for it."
+      "text": "We can read these four stories side by side: usage inside banks is wide, agent payments are still small, and the questions about liability control and security are open. A useful habit for anyone in credit, risk or operations is to ask where an agent could touch an account in your own process, and who would answer for it."
     }
   ]
 }
