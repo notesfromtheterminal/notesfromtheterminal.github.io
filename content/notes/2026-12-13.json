@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-13",
+  "publishedAt": "2026-12-13T07:00:00+07:00",
+  "title": "Agents move closer to customer money as AI debt forecasts rise",
+  "dek": "ING and TrueLayer are putting agents closer to customer money, while KBRA and a WSJ report put numbers on AI debt and one lab's missed targets.",
+  "lead": "2026-12-12-ing-ai-assistant-customer-payments",
+  "stories": [
+    "2026-12-12-truelayer-for-agents-claude",
+    "2026-12-12-kbra-ai-debt-2027-outlook",
+    "2026-12-12-openai-misses-november-targets-wsj"
+  ],
+  "body": [
+    {
+      "head": "Agents move closer to payments",
+      "text": "ING is set to roll out an AI assistant in the Netherlands that will carry out transactions such as payments, and Pinar Abay, its head of retail, said the product will launch in the first quarter. Abay said the conversational bank will do transactions for you: a customer says they want to make a payment, and it will go and do it.",
+      "support": [
+        "ING is set to roll out in its home market of the Netherlands an artificial intelligence assistant that will carry out transactions such as payments for customers, Pinar Abay , head of retail, market leaders, and challengers and growth markets, told Bloomberg in a report published Friday (Dec. 11).",
+        "“Our conversational bank will do transactions for you — so you will say, for instance, ‘I want to make a payment. I want to do this,’ and it will go and do it for you,” Abay said in the report, adding that the product will launch in the first quarter."
+      ]
+    },
+    {
+      "head": "Customers set the access",
+      "text": "TrueLayer for Agents lets UK consumers link their transaction data to Claude through FCA-regulated Open Banking, and customers approve access in their banking app and can withdraw it at any time. It is free for consumers and has been available since 10 December 2026 for Claude Desktop on macOS and Windows.",
+      "support": [
+        "UK-based Pay by Bank network TrueLayer has introduced TrueLayer for Agents, a tool that lets consumers with an account at a major UK bank link their transaction data to Claude through FCA-regulated Open Banking.",
+        "The service is available from 10 December 2026 for Claude Desktop on macOS and Windows and is free for consumers.",
+        "They approve access in their banking app and can withdraw it at any time."
+      ]
+    },
+    {
+      "head": "The funding bill is large",
+      "text": "KBRA forecasts approximately $550 billion in global AI-related debt issuance in 2027, totaling $1.9 trillion over three years, and says circular financing arrangements and shared counterparty exposures increase the potential for correlated losses.",
+      "support": [
+        "KBRA forecasts approximately $550 billion in global AI-related debt issuance in 2027, rising to $650 billion in 2028 and $700 billion in 2029, totaling $1.9 trillion over three years.",
+        "Circular financing arrangements and shared counterparty exposures across the AI ecosystem increase the potential for correlated losses."
+      ]
+    },
+    {
+      "head": "One lab's numbers wobble",
+      "text": "Figures reviewed by The Wall Street Journal show that OpenAI missed nearly all its quarterly targets in November, coming in 42 percent short in its enterprise business, while OpenAI remains optimistic about an IPO in the first half of 2027, Business Insider reports. These are second-hand reports, and we should read them that way.",
+      "support": [
+        "Figures reviewed by The Wall Street Journal show that OpenAI missed nearly all its quarterly targets in November, coming in 42 percent short in its enterprise business.",
+        "Even so, OpenAI remains optimistic about an IPO in the first half of 2027, Business Insider reports, citing a company executive."
+      ]
+    },
+    {
+      "head": "What to watch",
+      "text": "If you work in a bank, a useful question is who sits behind the model your customers' agents will use, and how the access they grant is recorded. Which of these assistants will your own customers reach for first?"
+    }
+  ]
+}
