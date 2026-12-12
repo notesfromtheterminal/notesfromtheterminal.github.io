@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-12-truelayer-for-agents-claude",
+  "publishedAt": "2026-12-12T17:05:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "company": "TrueLayer",
+  "headline": "TrueLayer lets UK consumers link their bank data to Claude",
+  "body": "UK-based Pay by Bank network TrueLayer has introduced TrueLayer for Agents, which lets consumers link their transaction data to Claude through FCA-regulated Open Banking. The service is free for consumers and is available from 10 December 2026 for Claude Desktop on macOS and Windows, The Paypers says.",
+  "note": "For banks, this is a consent route for AI agents, and TrueLayer has argued that blocking agents altogether is not a workable strategy.",
+  "sources": [
+    { "name": "The Paypers", "url": "https://thepaypers.com/fintech/news/truelayer-launches-open-banking-connection-to-claude-for-uk-consumers" },
+    { "name": "Open Banking Expo", "url": "https://www.openbankingexpo.com/news/truelayer-brings-open-banking-to-ai-agents-in-europe-for-the-first-time/" }
+  ],
+  "wire": ["39dfdbac298e"],
+  "evidence": [
+    { "source": 0, "text": "UK-based Pay by Bank network TrueLayer has introduced TrueLayer for Agents, a tool that lets consumers with an account at a major UK bank link their transaction data to Claude through FCA-regulated Open Banking." },
+    { "source": 0, "text": "The service is available from 10 December 2026 for Claude Desktop on macOS and Windows and is free for consumers." },
+    { "source": 0, "text": "TrueLayer for Agents lets customers decide what an agent can see." },
+    { "source": 0, "text": "They approve access in their banking app and can withdraw it at any time." },
+    { "source": 0, "text": "The model relies on the UK's Open Banking framework, which requires banks to give FCA-regulated providers secure access to account data with the customer's consent." },
+    { "source": 0, "text": "It has also argued that blocking agents altogether is not a workable strategy, because consumers will keep using AI for help with their money." }
+  ]
+}
