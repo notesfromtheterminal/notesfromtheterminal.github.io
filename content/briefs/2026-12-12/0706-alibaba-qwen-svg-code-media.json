@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-12-alibaba-qwen-svg-code-media",
+  "publishedAt": "2026-12-12T07:06:00+07:00",
+  "section": "models",
+  "star": false,
+  "company": "Alibaba",
+  "headline": "Alibaba's Qwen-SVG generates images, animation and sound as code",
+  "body": "Alibaba's Qwen-SVG generates images, animation, subtitles and sound as code, in a single file that plays in a browser. Its report offers no performance comparisons or details on model size or training data.",
+  "note": "Without performance comparisons, the model is hard to measure against other models for now.",
+  "sources": [{ "name": "The Decoder", "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/" }],
+  "evidence": [
+    { "source": 0, "text": "Alibaba's Qwen-SVG generates images, animation, subtitles, and sound as code in a single file that plays directly in a browser." },
+    { "source": 0, "text": "Alibaba has demonstrated animated scenes and vectorized photos, but its report offers no performance comparisons or details on model size or training data." },
+    { "source": 0, "text": "The team says previous SVG approaches were largely limited to simple icons." }
+  ]
+}

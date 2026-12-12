@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-12-kbra-ai-debt-2027-outlook",
+  "publishedAt": "2026-12-12T07:06:00+07:00",
+  "section": "deals",
+  "tags": ["banking"],
+  "star": true,
+  "company": "KBRA",
+  "headline": "KBRA expects $1.9 trillion of AI-related debt issuance through 2029",
+  "body": "KBRA forecasts approximately $550 billion in global AI-related debt issuance in 2027, rising to $650 billion in 2028 and $700 billion in 2029. Its 2027 outlook puts the total at $1.9 trillion over three years.",
+  "note": "KBRA says credit outcomes will increasingly depend on the ability of projects and corporate counterparties to translate that demand into sustainable cash flows.",
+  "figure": { "value": "$1.9T", "label": "AI-related debt issuance forecast, 2027 to 2029" },
+  "sources": [{ "name": "KBRA", "url": "https://www.kbra.com/publications/SVJrWgCY" }],
+  "evidence": [
+    { "source": 0, "text": "KBRA releases its 2027 outlook for the artificial intelligence (AI) ecosystem, examining the evolution of financing activity, KBRA's rating activity, and key credit considerations across four interconnected components: data centers, chips and compute equipment, power infrastructure, and corporate credit." },
+    { "source": 0, "text": "KBRA forecasts approximately $550 billion in global AI-related debt issuance in 2027, rising to $650 billion in 2028 and $700 billion in 2029, totaling $1.9 trillion over three years." },
+    { "source": 0, "text": "While demand for AI infrastructure remains strong, credit outcomes will increasingly depend on the ability of projects and corporate counterparties to translate that demand into sustainable cash flows, manage expanding financial commitments, and navigate interconnected credit exposures." },
+    { "source": 0, "text": "Circular financing arrangements and shared counterparty exposures across the AI ecosystem increase the potential for correlated losses." }
+  ]
+}
