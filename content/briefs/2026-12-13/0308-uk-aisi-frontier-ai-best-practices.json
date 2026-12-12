@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-13-uk-aisi-frontier-ai-best-practices",
+  "publishedAt": "2026-12-13T03:08:00+07:00",
+  "section": "rules",
+  "tags": ["models"],
+  "headline": "UK AI Security Institute publishing first frontier AI best practices for discussion",
+  "body": "The UK's AI Security Institute (AISI) is publishing the first versions of three technical best practices for frontier AI development. The three areas are monitoring of high-risk internal deployments, transparency on AI R&D automation and risk documentation for high-stakes activities. AISI says they are documents for discussion, rather than final products, and that following them would not certify a developer as safe.",
+  "note": "The drafts ask developers to make clear claims that can be tested. For banks and insurers buying frontier models, that is a yardstick for what a lab should be able to show, while AISI calls the texts documents for discussion.",
+  "sources": [
+    { "name": "AISI", "url": "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Today, the AI Security Institute (AISI) is publishing the first versions of three technical best practices for frontier AI development." },
+    { "source": 0, "text": "They set out best practice in three areas: monitoring of high-risk internal deployments, transparency on AI R&D automation and risk documentation for high-stakes activities." },
+    { "source": 0, "text": "We are developing them in consultation with frontier AI developers, government partners and independent experts, and are publishing them as documents for discussion, rather than final products." },
+    { "source": 0, "text": "Following these technical best practices would not on its own be enough to manage the risks from frontier AI development and would not certify a developer as safe." },
+    { "source": 0, "text": "The AI Security Institute is a research organisation within the UK Government Cabinet Office." },
+    { "source": 0, "text": "Make clear claims that can be tested." },
+    { "source": 0, "text": "Justify those claims with evidence and have them independently verified." }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-13-cimb-niaga-octo-pay-aws-kiro",
+  "publishedAt": "2026-12-13T03:06:00+07:00",
+  "section": "sea",
+  "tags": ["banking"],
+  "star": true,
+  "company": "CIMB Niaga",
+  "headline": "CIMB Niaga moving OCTO Pay to AWS, with Kiro used in refactoring",
+  "body": "On December 9, a critical phase of CIMB Niaga's cloud modernization was completed, moving OCTO Pay, its e-wallet, core services of OCTO App and its middleware to AWS. AWS says CIMB Niaga used Kiro, its AI engineering agent, to assist in refactoring about 70% of the migration code, and that Kiro reduced refactoring effort by about 30%. In OCTO Pay's first full week on AWS, the wallet handled nearly 49 million requests with zero recorded errors.",
+  "note": "The 70% and 30% figures come from AWS's release, so they are AWS's account. For banks weighing AI coding agents on migrations, the detail to watch is the review trail, and the release says every change was reviewed and tested by the bank's engineers.",
+  "sources": [
+    { "name": "AWS press release", "url": "https://press.aboutamazon.com/aws/2026/12/cimb-niaga-migrates-its-octo-app-to-aws-with-kiro-bringing-faster-services-to-its-customers" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "JAKARTA, INDONESIA – December 9, 2026 – PT Bank CIMB Niaga Tbk (CIMB Niaga), Indonesia's second-largest private bank, today announced it has completed a critical phase of its cloud modernization by moving OCTO Pay, its e-wallet; core services of OCTO App, its main mobile app; and its middleware system to Amazon Web Services (AWS)." },
+    { "source": 0, "text": "CIMB Niaga used Kiro, AWS's AI engineering agent, to assist in refactoring about 70% of the OCTO App migration code, with every change reviewed and tested by the bank's engineers." },
+    { "source": 0, "text": "Using Kiro reduced refactoring effort by about 30%, giving the team more time for testing to keep services running smoothly." },
+    { "source": 0, "text": "In its first full week on AWS, OCTO Pay's wallet service handled nearly 49 million requests with zero recorded errors." }
+  ]
+}
