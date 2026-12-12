@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-13",
+  "commit": "90b4744dff2cf39295e1b0d3814edd7f3b33ac5e",
+  "verdict": "APPROVED",
+  "at": "2026-12-12T16:48:03.450Z",
+  "notes": "Fixed by the review run, then approved:\n1. Title: note said \"Banks open the door to agents as AI funding is tested\". Sources: TrueLayer is a Pay by Bank network, not a bank; nothing says funding is \"tested\". New: \"Agents move closer to customer money as AI debt forecasts rise\" (KBRA: \"rising to $650 billion in 2028 and $700 billion in 2029\").\n2. Dek: note said KBRA and a WSJ report \"put numbers on what funds the labs behind them\". KBRA forecasts AI-related debt issuance across data centers, chips, power and corporate credit; WSJ figures are about missed targets, not funding. New: \"put numbers on AI debt and one lab's missed targets.\"\n3. ING section: note said \"It is a conversational bank, where a customer says... and the assistant does it\" (present tense, unlaunched). Source: \"Our conversational bank will do transactions for you ... it will go and do it for you,\" Abay said. New: \"Abay said the conversational bank will do transactions for you: a customer says they want to make a payment, and it will go and do it.\"\n4. KBRA section: cut \"Meanwhile\", a connector the note's sources do not support for this story."
+}
