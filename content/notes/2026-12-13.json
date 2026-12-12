@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "publishedAt": "2026-12-13T07:00:00+07:00",
-  "title": "Banks open the door to agents as AI funding is tested",
-  "dek": "ING and TrueLayer are putting agents closer to customer money, while KBRA and a WSJ report put numbers on what funds the labs behind them.",
+  "title": "Agents move closer to customer money as AI debt forecasts rise",
+  "dek": "ING and TrueLayer are putting agents closer to customer money, while KBRA and a WSJ report put numbers on AI debt and one lab's missed targets.",
   "lead": "2026-12-12-ing-ai-assistant-customer-payments",
   "stories": [
     "2026-12-12-truelayer-for-agents-claude",
@@ -12,7 +12,7 @@
   "body": [
     {
       "head": "Agents move closer to payments",
-      "text": "ING is set to roll out an AI assistant in the Netherlands that will carry out transactions such as payments, and Pinar Abay, its head of retail, said the product will launch in the first quarter. It is a conversational bank, where a customer says they want to make a payment and the assistant does it.",
+      "text": "ING is set to roll out an AI assistant in the Netherlands that will carry out transactions such as payments, and Pinar Abay, its head of retail, said the product will launch in the first quarter. Abay said the conversational bank will do transactions for you: a customer says they want to make a payment, and it will go and do it.",
       "support": [
         "ING is set to roll out in its home market of the Netherlands an artificial intelligence assistant that will carry out transactions such as payments for customers, Pinar Abay , head of retail, market leaders, and challengers and growth markets, told Bloomberg in a report published Friday (Dec. 11).",
         "“Our conversational bank will do transactions for you — so you will say, for instance, ‘I want to make a payment. I want to do this,’ and it will go and do it for you,” Abay said in the report, adding that the product will launch in the first quarter."
@@ -29,7 +29,7 @@
     },
     {
       "head": "The funding bill is large",
-      "text": "Meanwhile KBRA forecasts approximately $550 billion in global AI-related debt issuance in 2027, totaling $1.9 trillion over three years, and says circular financing arrangements and shared counterparty exposures increase the potential for correlated losses.",
+      "text": "KBRA forecasts approximately $550 billion in global AI-related debt issuance in 2027, totaling $1.9 trillion over three years, and says circular financing arrangements and shared counterparty exposures increase the potential for correlated losses.",
       "support": [
         "KBRA forecasts approximately $550 billion in global AI-related debt issuance in 2027, rising to $650 billion in 2028 and $700 billion in 2029, totaling $1.9 trillion over three years.",
         "Circular financing arrangements and shared counterparty exposures across the AI ecosystem increase the potential for correlated losses."
