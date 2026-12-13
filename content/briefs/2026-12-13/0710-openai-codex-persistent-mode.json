@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-13-openai-codex-persistent-mode",
+  "publishedAt": "2026-12-13T07:10:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "OpenAI",
+  "headline": "OpenAI's Codex gets Persistent Mode for multistep tasks",
+  "body": "OpenAI's documentation details Persistent Mode, which lets Codex work toward a goal on its own for extended periods. The feature is off by default, and OpenAI warns that some tasks can use significantly more tokens. In the comparison clips, Codex worked for about 25 minutes in Persistent Mode, compared with seven minutes in Ultra Mode.",
+  "note": "For finance teams that give coding agents long projects, token use is the cost to track.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "OpenAI's documentation details Persistent Mode, introduced in Codex with GPT-6.3 Astra."
+    },
+    {
+      "source": 0,
+      "text": "It is designed to let Codex work independently on multistep tasks over extended periods without repeated prompts."
+    },
+    {
+      "source": 0,
+      "text": "Persistent Mode, introduced with the new Astra 6.3 model , is designed to let Codex work toward a goal on its own for extended periods."
+    },
+    {
+      "source": 0,
+      "text": "The feature is off by default."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI warns that some tasks can use significantly more tokens."
+    },
+    {
+      "source": 0,
+      "text": "Two comparison clips show how Codex handled the same request: animate a proof involving the Navier-Stokes equations."
+    },
+    {
+      "source": 0,
+      "text": "Codex worked for about 25 minutes in Persistent Mode, compared with seven minutes in Ultra Mode."
+    },
+    {
+      "source": 0,
+      "text": "Between checks, Codex pauses in the \"Resting\" state, which OpenAI says uses no model tokens."
+    }
+  ],
+  "wire": [
+    "5e56ee6e69a2"
+  ]
+}
