@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-14-dimon-ai-security-patch-errors",
+  "publishedAt": "2026-12-14T03:10:00+07:00",
+  "section": "banking",
+  "star": false,
+  "company": "JPMorgan Chase",
+  "headline": "Dimon says a software upgrade had failed at JPMorgan",
+  "body": "Fortune reported on December 9 that JPMorgan Chase CEO Jamie Dimon said at the Reagan National Defense Forum that a software upgrade had failed, with the bank making a mistake in how it implemented the change. The bank reported service disruptions in November. Dimon also said most of us are making changes in systems at 10 times the pace as before, and that, all things being equal, \"you're going to make 10 times more errors\".",
+  "note": "Dimon's point is that the pace of changes to systems carries a risk of its own, in his account.",
+  "sources": [
+    { "name": "Fortune", "url": "https://fortune.com/2026/12/09/jamie-dimon-jpmorgan-outage-mistake-ai-rush-10-errors/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "December 9, 2026, 12:56 PM ET" },
+    { "source": 0, "text": "JPMorgan Chase CEO Jamie Dimon has warned all year that the AI boom is making cyber risk worse." },
+    { "source": 0, "text": "“Right now most of us are making changes in systems at 10 times the pace as before, and therefore, all things being equal, you’re going to make 10 times more errors,” he said at the Reagan National Defense Forum in California on Saturday." },
+    { "source": 0, "text": "And in November, JPMorgan reported service disruptions." },
+    { "source": 0, "text": "Dimon said at the Reagan forum that a software upgrade had failed, with the bank making a mistake in how it implemented the change." }
+  ]
+}
