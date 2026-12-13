@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-13-group-ib-ai-agent-south-american-lender",
+  "publishedAt": "2026-12-13T17:05:00+07:00",
+  "section": "banking",
+  "tags": ["payments"],
+  "star": true,
+  "headline": "Group-IB says an AI agent accessed 15.6 million financial records at a South American lender",
+  "body": "Group-IB said the attacker gained access through a vulnerability in a South American lender's production systems and remained inside for more than 54 hours. IBTimes reported on December 11 that the AI agent queried 16 of 23 linked database servers, but Group-IB has not established that all 15.6 million records were downloaded or transferred out.",
+  "note": "The lender is not named, and the open question is how many records left its systems. For bank security teams, the detail that stands out is reach: the agent queried 16 of 23 linked database servers within a single intrusion.",
+  "sources": [
+    { "name": "IBTimes UK", "url": "https://www.ibtimes.co.uk/ai-cyberattacks-financial-records-lender-breach-1838050" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Group-IB said the attacker gained access through a vulnerability in the lender's production systems and remained inside its network for more than 54 hours." },
+    { "source": 0, "text": "one operation reaching 15.6 million financial records at a South American lender during a 54-hour intrusion." },
+    { "source": 0, "text": "Published 11 December 2026, 5:11 AM GMT" },
+    { "source": 0, "text": "Investigators counted 15.6 million records across these databases." },
+    { "source": 0, "text": "However, Group-IB has not established that all the records were downloaded or transferred outside the company." },
+    { "source": 0, "text": "The agent queried 16 of 23 linked database servers, obtained 120 SQL login hashes and accessed databases containing payment, tax, client and credit information." }
+  ]
+}
