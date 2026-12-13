@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-14",
+  "publishedAt": "2026-12-14T07:00:00+07:00",
+  "title": "How far can one agent reach inside a bank?",
+  "dek": "A reported agent intrusion, a bank migration with every change reviewed, and a UK institute's draft practices all turn on reach and review.",
+  "lead": "2026-12-13-group-ib-ai-agent-south-american-lender",
+  "stories": [
+    "2026-12-13-cimb-niaga-octo-pay-aws-kiro",
+    "2026-12-13-uk-aisi-frontier-ai-best-practices"
+  ],
+  "body": [
+    {
+      "head": "An agent with long reach",
+      "text": "Group-IB said the attacker gained access through a vulnerability in a South American lender's production systems and remained inside its network for more than 54 hours. The agent queried 16 of 23 linked database servers, and investigators counted 15.6 million records across these databases, although Group-IB has not established that all the records were downloaded or transferred outside the company.",
+      "support": [
+        "one operation reaching 15.6 million financial records at a South American lender during a 54-hour intrusion.",
+        "Group-IB said the attacker gained access through a vulnerability in the lender's production systems and remained inside its network for more than 54 hours.",
+        "The agent queried 16 of 23 linked database servers, obtained 120 SQL login hashes and accessed databases containing payment, tax, client and credit information.",
+        "Investigators counted 15.6 million records across these databases.",
+        "However, Group-IB has not established that all the records were downloaded or transferred outside the company."
+      ]
+    },
+    {
+      "head": "Agents with a review trail",
+      "text": "On the other side, CIMB Niaga, Indonesia's second-largest private bank, completed a critical phase of its cloud modernization on December 9, and AWS's release says Kiro, its AI engineering agent, assisted in refactoring about 70% of the OCTO App migration code, with every change reviewed and tested by the bank's engineers. In its first full week on AWS, the OCTO Pay wallet service handled nearly 49 million requests with zero recorded errors.",
+      "support": [
+        "JAKARTA, INDONESIA – December 9, 2026 – PT Bank CIMB Niaga Tbk (CIMB Niaga), Indonesia's second-largest private bank, today announced it has completed a critical phase of its cloud modernization by moving OCTO Pay, its e-wallet; core services of OCTO App, its main mobile app; and its middleware system to Amazon Web Services (AWS).",
+        "CIMB Niaga used Kiro, AWS's AI engineering agent, to assist in refactoring about 70% of the OCTO App migration code, with every change reviewed and tested by the bank's engineers.",
+        "In its first full week on AWS, OCTO Pay's wallet service handled nearly 49 million requests with zero recorded errors."
+      ]
+    },
+    {
+      "head": "What the UK institute asks for",
+      "text": "The UK's AI Security Institute is publishing the first versions of three technical best practices for frontier AI development, covering monitoring of high-risk internal deployments, transparency on AI R&D automation and risk documentation for high-stakes activities. It calls them documents for discussion and says following them would not on its own certify a developer as safe, and one of its asks is to make clear claims that can be tested.",
+      "support": [
+        "Today, the AI Security Institute (AISI) is publishing the first versions of three technical best practices for frontier AI development.",
+        "They set out best practice in three areas: monitoring of high-risk internal deployments, transparency on AI R&D automation and risk documentation for high-stakes activities.",
+        "We are developing them in consultation with frontier AI developers, government partners and independent experts, and are publishing them as documents for discussion, rather than final products.",
+        "Following these technical best practices would not on its own be enough to manage the risks from frontier AI development and would not certify a developer as safe.",
+        "Make clear claims that can be tested."
+      ]
+    },
+    {
+      "head": "Two questions for this week",
+      "text": "Put the three stories side by side and the same pair of questions sits under each one: how far can a single agent reach once it is inside, and who reviews what it did afterwards? We can ask both of our own teams for every agent that sits near customer systems, and write down the answers while the draft practices are still open for discussion."
+    }
+  ]
+}
