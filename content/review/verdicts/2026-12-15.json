@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-15",
+  "commit": "552ce7754ee6998c82fcce5b2ac291901559a9b8",
+  "verdict": "APPROVED",
+  "at": "2026-12-14T16:47:53.168Z",
+  "notes": "Fixed by the review run, then approved:\n1. Dek: note said \"all point at how much oversight keeps up\"; none of the sources say that, the survey is about what users want from Anthropic. New: \"and the question of who checks.\"\n2. Section \"What Claude users ask for\": note said \"At the same time, Anthropic asked...\"; the sources are dated Dec 9 (Fortune), Dec 11 (IBTimes), Dec 13 (TechCrunch), so \"at the same time\" is unsupported. Cut it: \"Anthropic asked 490,074 Claude and Claude Code users...\""
+}
