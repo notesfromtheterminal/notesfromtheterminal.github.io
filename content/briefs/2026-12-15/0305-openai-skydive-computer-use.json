@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-15-openai-skydive-computer-use",
+  "publishedAt": "2026-12-15T03:05:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "OpenAI",
+  "headline": "OpenAI rolls out Skydive, which turns words into computer actions on macOS",
+  "body": "OpenAI says Skydive turns words into actions on a computer, at speeds over 10× faster than ChatGPT's existing computer use capabilities. It is rolling out today in the ChatGPT desktop app for macOS to Pro users outside the European Economic Area, Switzerland and the United Kingdom, and to Business Premium users globally.",
+  "note": "The speed figures come from OpenAI's own tests. The company also says Skydive asks for review before sending a message or permanently deleting files, which is the part finance teams will want to check first.",
+  "sources": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Skydive is a new interface for your computer that turns words into actions."
+    },
+    {
+      "source": 0,
+      "text": "Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster ⁠ than ChatGPT’s existing computer use capabilities ."
+    },
+    {
+      "source": 0,
+      "text": "We’re rolling out Skydive today in the ChatGPT desktop app on macOS to all Pro users outside of the European Economic Area, Switzerland, and the United Kingdom, and to all Business Premium users globally."
+    },
+    {
+      "source": 0,
+      "text": "To measure action speed, we tested how quickly the model can see new information and click based on what it sees."
+    },
+    {
+      "source": 0,
+      "text": "It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files."
+    },
+    {
+      "source": 1,
+      "text": "Skydive, which launches today, is a feature in the desktop ChatGPT app that allows you to control your computer by speaking to OpenAI’s models, which in theory can perform digital tasks at a far higher speed than you can."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-15-deepseek-v4-1-flash-1214-agents",
+  "publishedAt": "2026-12-15T03:06:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "DeepSeek",
+  "headline": "DeepSeek releases a V4.1-Flash update that calls several tools at once",
+  "body": "DeepSeek says the updated model can call several tools at once instead of one after another, which should cut down on intermediate steps and wait times. The Decoder reports that DeepSeek acknowledges the model still trails comparable proprietary models. Both the repository and the weights are released under the MIT license.",
+  "note": "The speed gain is worth testing, but DeepSeek itself says the model still trails comparable proprietary models.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Deepseek has released an update to its open-weight V4.1-Flash model."
+    },
+    {
+      "source": 0,
+      "text": "Deepseek says the model can call several tools at once instead of one after another, which should cut down on intermediate steps and wait times."
+    },
+    {
+      "source": 0,
+      "text": "but acknowledges that it still trails comparable proprietary models."
+    },
+    {
+      "source": 0,
+      "text": "Both the repository and the weights are released under the MIT license"
+    }
+  ]
+}
