@@ -2,7 +2,7 @@
   "date": "2026-12-15",
   "publishedAt": "2026-12-15T07:00:00+07:00",
   "title": "Faster changes, wider reach, and who checks",
-  "dek": "Dimon on the pace of system changes, a reported agent intrusion and a survey of Claude users all point at how much oversight keeps up.",
+  "dek": "Dimon on the pace of system changes, a reported agent intrusion and a survey of Claude users, and the question of who checks.",
   "lead": "2026-12-14-dimon-ai-security-patch-errors",
   "stories": [
     "2026-12-13-group-ib-ai-agent-south-american-lender",
@@ -30,7 +30,7 @@
     },
     {
       "head": "What Claude users ask for",
-      "text": "At the same time, Anthropic asked 490,074 Claude and Claude Code users what they want from the company, and the most popular response was to develop AI more safely (32% of respondents). Anthropic acknowledged that its users are not a representative sample of the public, and the sample is people on its own platforms.",
+      "text": "Anthropic asked 490,074 Claude and Claude Code users what they want from the company, and the most popular response was to develop AI more safely (32% of respondents). Anthropic acknowledged that its users are not a representative sample of the public, and the sample is people on its own platforms.",
       "support": [
         "Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
         "As for what those people said they wanted, Anthropic said that when asked “what they want from Anthropic, including what they think we should change,” the most popular response was to develop AI more safely (32% of respondents), followed by improving access to AI (27%).",
