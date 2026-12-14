@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-14-south-korea-ai-for-all",
+  "publishedAt": "2026-12-14T22:10:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "headline": "South Korea is launching a free, government-backed AI service",
+  "body": "South Korea's science ministry unveiled \"AI for All\" alongside SK Telecom, KT, and Kakao, according to Reuters. The service runs exclusively on homegrown models. The government plans to spend about $189 million in 2027, mostly on computing resources such as GPUs.",
+  "note": "Science Minister Bae Kyung-hoon said the service performs nearly 90 percent as well as paid foreign services but did not say how he measured it. A public test from December 15 to 30 aims to gather feedback on accuracy, bias, and safety.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "South Korea is launching a free, government-backed AI service as an alternative to foreign offerings like ChatGPT."
+    },
+    {
+      "source": 0,
+      "text": "The science ministry unveiled \"AI for All\" alongside SK Telecom, KT, and Kakao, according to Reuters ."
+    },
+    {
+      "source": 0,
+      "text": "The service runs exclusively on homegrown models and launches Tuesday through apps and websites, with some access by phone, by text message, through messaging apps, and on TVs."
+    },
+    {
+      "source": 0,
+      "text": "The government plans to spend about $189 million in 2027, mostly on computing resources such as GPUs."
+    },
+    {
+      "source": 0,
+      "text": "A public test running from December 15 to 30 aims to gather feedback on accuracy, bias, and safety."
+    },
+    {
+      "source": 0,
+      "text": "Bae said the service performs nearly 90 percent as well as paid foreign services but didn't say how he measured it."
+    }
+  ]
+}
