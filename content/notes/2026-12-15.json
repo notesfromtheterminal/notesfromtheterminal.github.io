@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-15",
+  "publishedAt": "2026-12-15T07:00:00+07:00",
+  "title": "Faster changes, wider reach, and who checks",
+  "dek": "Dimon on the pace of system changes, a reported agent intrusion and a survey of Claude users, and the question of who checks.",
+  "lead": "2026-12-14-dimon-ai-security-patch-errors",
+  "stories": [
+    "2026-12-13-group-ib-ai-agent-south-american-lender",
+    "2026-12-14-anthropic-claude-users-safer-ai-survey"
+  ],
+  "body": [
+    {
+      "head": "Pace is its own risk",
+      "text": "Dimon said at the Reagan forum that a software upgrade had failed, with the bank making a mistake in how it implemented the change. He also said \"most of us are making changes in systems at 10 times the pace as before\".",
+      "support": [
+        "Dimon said at the Reagan forum that a software upgrade had failed, with the bank making a mistake in how it implemented the change.",
+        "“Right now most of us are making changes in systems at 10 times the pace as before, and therefore, all things being equal, you’re going to make 10 times more errors,” he said at the Reagan National Defense Forum in California on Saturday."
+      ]
+    },
+    {
+      "head": "An agent inside a lender",
+      "text": "Group-IB said the attacker gained access to a South American lender through a vulnerability in its production systems and remained inside its network for more than 54 hours. The agent queried 16 of 23 linked database servers, and investigators counted 15.6 million records across these databases, although Group-IB has not established that all the records were downloaded or transferred outside the company.",
+      "support": [
+        "one operation reaching 15.6 million financial records at a South American lender during a 54-hour intrusion.",
+        "Group-IB said the attacker gained access through a vulnerability in the lender's production systems and remained inside its network for more than 54 hours.",
+        "The agent queried 16 of 23 linked database servers, obtained 120 SQL login hashes and accessed databases containing payment, tax, client and credit information.",
+        "Investigators counted 15.6 million records across these databases.",
+        "However, Group-IB has not established that all the records were downloaded or transferred outside the company."
+      ]
+    },
+    {
+      "head": "What Claude users ask for",
+      "text": "Anthropic asked 490,074 Claude and Claude Code users what they want from the company, and the most popular response was to develop AI more safely (32% of respondents). Anthropic acknowledged that its users are not a representative sample of the public, and the sample is people on its own platforms.",
+      "support": [
+        "Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "As for what those people said they wanted, Anthropic said that when asked “what they want from Anthropic, including what they think we should change,” the most popular response was to develop AI more safely (32% of respondents), followed by improving access to AI (27%).",
+        "“We ran the study on Claude and Claude Code, so we could only draw from people on our platforms, who aren’t a representative sample of the public,” the company acknowledged."
+      ]
+    },
+    {
+      "head": "Something to ask this week",
+      "text": "We can put one question to our own teams for each agent or system change that sits near customer data: who looks at it before it goes live, and who looks at it afterwards? Writing the answers down costs little and gives us a record to point to."
+    }
+  ],
+  "suggestion": "A line on how your own clients talk about change reviews at their banks would fit at the end of the last section."
+}
