@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-14-anthropic-claude-users-safer-ai-survey",
+  "publishedAt": "2026-12-14T07:12:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "Anthropic",
+  "headline": "Claude users' most popular response: develop AI more safely",
+  "body": "Anthropic says the most popular response from 490,074 Claude and Claude Code users was to develop AI more safely, at 32% of respondents. Of the 215,038 people who raised AI dependence without being asked about it directly, 62 percent said they had already seen signs of overreliance.",
+  "note": "A survey of people already on Claude says more about early adopters than about customers in general. Anthropic itself notes the sample is not representative, so the 32% is a read on Claude's own users.",
+  "figure": {
+    "value": "32%",
+    "label": "of respondents wanted Anthropic to develop AI more safely"
+  },
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Anthropic just released the results of a survey in which the company asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+    },
+    {
+      "source": 0,
+      "text": "As for what those people said they wanted, Anthropic said that when asked “what they want from Anthropic, including what they think we should change,” the most popular response was to develop AI more safely (32% of respondents), followed by improving access to AI (27%)."
+    },
+    {
+      "source": 0,
+      "text": "“We ran the study on Claude and Claude Code, so we could only draw from people on our platforms, who aren’t a representative sample of the public,” the company acknowledged."
+    },
+    {
+      "source": 1,
+      "text": "In an Anthropic survey of 490,074 Claude users in 180 countries, 215,038 participants raised the issue of AI dependence without being asked about it directly."
+    },
+    {
+      "source": 1,
+      "text": "Of that group, 62 percent said they'd already seen signs of overreliance: 30 percent saw it only in themselves, 22 percent only in others, and 10 percent in both."
+    }
+  ]
+}
