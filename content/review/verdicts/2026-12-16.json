@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-16",
+  "commit": "89f77667519dd5320e46aa64e12f196fadfe1038",
+  "verdict": "APPROVED",
+  "at": "2026-12-15T16:48:07.735Z",
+  "notes": "Fixed by the review run, then approved:\n1. Dek: note said the four each \"touched the same two decisions: what an AI agent can reach, and which actions wait for a human\". The CMA story (TechCrunch) is about Meta being told to allow other companies' AI agents on WhatsApp, not about reach or human confirmation. New: \"Google, OpenAI and the RBI each address which AI agent actions need human confirmation, and the UK's CMA has told Meta to let other companies' agents onto WhatsApp.\"\n2. Section 3: note said \"the dispute is a reminder that the channel an agent reaches customers on is open to scrutiny too\", which no source says. Cut. Quote now credited as the source has it: \"A Meta spokesperson said there is \"no reason for the CMA to intervene\".\""
+}
