@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-16",
+  "publishedAt": "2026-12-16T07:00:00+07:00",
+  "title": "Who lets the agent in, and who confirms what it does",
+  "dek": "Google, OpenAI and the RBI each address which AI agent actions need human confirmation, and the UK's CMA has told Meta to let other companies' agents onto WhatsApp.",
+  "lead": "2026-12-15-google-gemini-agent-redesign",
+  "stories": [
+    "2026-12-15-rbi-responsible-ai-guidance-banks",
+    "2026-12-15-cma-orders-whatsapp-allow-ai-agents",
+    "2026-12-15-openai-skydive-computer-use"
+  ],
+  "body": [
+    {
+      "head": "Agents are learning to act",
+      "text": "Google is rolling out a redesigned Gemini agent that can make purchases and call businesses, and Google says critical steps such as completing a purchase need explicit confirmation by voice or with a tap. OpenAI says its Skydive turns words into actions on a computer, and that it pauses for a few seconds before certain actions like sending a message or permanently deleting files.",
+      "support": [
+        "Google is rolling out a redesigned Gemini agent that can make purchases, call businesses, and proactively manage users' schedules and inboxes through a single, ongoing conversation.",
+        "Google says critical steps, such as sending a message or completing a purchase, require explicit confirmation by voice or with a tap.",
+        "Skydive is a new interface for your computer that turns words into actions.",
+        "It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files."
+      ]
+    },
+    {
+      "head": "Banks are asked the same questions",
+      "text": "The Reserve Bank of India, the country's central bank, issued a framework for lenders' use of AI that asks financial entities to define how much autonomy their AI agents have, limit their access to data, systems and tools, and set which actions need human approval. The RBI describes its guidelines as voluntary, and it said it would assess the need for formal rules as adoption expands.",
+      "support": [
+        "The RBI's guidance asks ⁠financial entities to clearly define the scope ​of autonomy of AI agents, limit their access to data, systems and tools and establish which actions require human approval.",
+        "The guidelines are a \"voluntary and non-prescriptive reference ​and practical resource ‌for entities involved in the development, provision, deployment, integration and use ⁠of AI ​in financial services,\" the RBI's release said.",
+        "The RBI called for board-approved AI strategies and policies covering governance, accountability, data security, customer protection and risk ​management, and said it would assess the ⁠need for formal rules as ⁠AI adoption expands and circumstances evolve."
+      ]
+    },
+    {
+      "head": "Access is a competition question",
+      "text": "The UK's Competition and Markets Authority has told Meta to allow AI agents from other companies on WhatsApp while its anti-competition probe continues. A Meta spokesperson said there is \"no reason for the CMA to intervene\".",
+      "support": [
+        "In response the U.K.’s Competition and Markets Authority (CMA) has told Meta to allow AI agents from other companies on WhatsApp while it continues an existing anti-competition probe into the company.",
+        "“There is no reason for the CMA to intervene in the WhatsApp Business API. There are many AI options and people can use them from app stores, operating systems, devices, websites, and industry partnerships. This logic incorrectly assumes the WhatsApp Business API is a key distribution channel for these chatbots,” the spokesperson said."
+      ]
+    },
+    {
+      "head": "What to watch in your own shop",
+      "text": "If we run a bank, a lender or a payments team, the RBI's three questions are a fair checklist to put to any agent we deploy or any agent our customers bring along: how much it decides alone, what it can touch, and which steps wait for a person. Which channels those agents may use to reach our customers is the next question to keep an eye on."
+    }
+  ],
+  "suggestion": "A line on which of these three questions your own clients ask first would fit at the end of the last section."
+}
