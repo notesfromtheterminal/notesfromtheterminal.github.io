@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-15-google-gemini-agent-redesign",
+  "publishedAt": "2026-12-15T07:10:00+07:00",
+  "section": "models",
+  "tags": [
+    "payments"
+  ],
+  "star": false,
+  "company": "Google",
+  "headline": "Google's redesigned Gemini agent can make purchases and call businesses",
+  "body": "A redesigned Gemini agent can make phone calls, shop online and monitor prices, according to Google's announcement on Monday. It is rolling out for free in the U.S., Canada, Australia and South Korea, with plans to expand to more countries early next year. Google says critical steps, such as completing a purchase, require explicit confirmation by voice or with a tap.",
+  "note": "Google says a purchase still needs explicit confirmation by voice or with a tap. The agent is rolling out in four countries, with plans to expand early next year.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Google is rolling out a redesigned Gemini agent that can make purchases, call businesses, and proactively manage users' schedules and inboxes through a single, ongoing conversation."
+    },
+    {
+      "source": 0,
+      "text": "The Alphabet -owned company on Monday announced a redesigned Gemini agent that can make phone calls, shop online, monitor prices, sign into websites and proactively surface information from a user's emails, calendar, and other connected apps."
+    },
+    {
+      "source": 0,
+      "text": "The new agent is rolling out for free in the U.S., Canada, Australia and South Korea, with plans to expand to more countries early next year."
+    },
+    {
+      "source": 1,
+      "text": "Google says critical steps, such as sending a message or completing a purchase, require explicit confirmation by voice or with a tap."
+    }
+  ]
+}

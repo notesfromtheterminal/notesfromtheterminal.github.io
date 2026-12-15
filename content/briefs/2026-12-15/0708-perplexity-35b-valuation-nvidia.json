@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-15-perplexity-35b-valuation-nvidia",
+  "publishedAt": "2026-12-15T07:08:00+07:00",
+  "section": "deals",
+  "tags": [],
+  "star": false,
+  "company": "Perplexity",
+  "headline": "Srinivas says Perplexity closed a funding round with Nvidia backing",
+  "body": "Srinivas says a funding round at a $35 billion valuation recently closed, with “substantial backing from Nvidia.” He left out the size of the round in a LinkedIn post. In the same post, he wrote that enterprise is 48% of revenue.",
+  "note": "The valuation and the enterprise share both come from the CEO's own post, which left out the size of the round.",
+  "figure": {
+    "value": "$35B",
+    "label": "valuation Perplexity's CEO gives for its latest round"
+  },
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "In a LinkedIn post Monday morning , Perplexity CEO Aravind Srinivas shared a range of year-end company tidbits, including some unexpected fundraising news."
+    },
+    {
+      "source": 0,
+      "text": "According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.”"
+    },
+    {
+      "source": 0,
+      "text": "Notably, he left out the size of the round."
+    },
+    {
+      "source": 0,
+      "text": "“Enterprise is 48% of revenue, including 52 of F100,” Srinivas wrote in the post."
+    }
+  ]
+}
