@@ -1,0 +1,49 @@
+{
+  "id": "2026-12-15-rbi-responsible-ai-guidance-banks",
+  "publishedAt": "2026-12-15T17:05:00+07:00",
+  "section": "rules",
+  "tags": [
+    "banking"
+  ],
+  "star": false,
+  "company": "Reserve Bank of India",
+  "headline": "RBI issues voluntary AI guidance for lenders, covering board oversight and AI agents",
+  "body": "The Reserve Bank of India issued a principle-based guidance framework on Dec 10 for AI in the financial sector. Reuters reports that the RBI asks financial entities to define how much autonomy AI agents have, limit their access to data, systems and tools, and set which actions need human approval. The RBI has said it may also issue specific regulations where considered necessary.",
+  "note": "The guidance sets AI agent access next to governance and customer protection, which puts agent permissions on the checklist for Indian banks and fintechs. The RBI says formal rules may follow.",
+  "sources": [
+    {
+      "name": "Reuters (via The Star)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/10/indian-central-bank-issues-guidelines-on-financial-sector-ai-adoption"
+    },
+    {
+      "name": "Akashvani News (All India Radio)",
+      "url": "https://newsonair.gov.in/rbi-issues-framework-for-responsible-adoption-of-ai-in-financial-sector/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "MUMBAI, Dec 10 (Reuters) - The ⁠Reserve Bank of India issued a framework on Thursday for ⁠lenders' adoption of artificial intelligence, calling for stronger board oversight, ‌risk controls and customer safeguards as use of the technology expands."
+    },
+    {
+      "source": 0,
+      "text": "The RBI called for board-approved AI strategies and policies covering governance, accountability, data security, customer protection and risk ​management, and said it would assess the ⁠need for formal rules as ⁠AI adoption expands and circumstances evolve."
+    },
+    {
+      "source": 0,
+      "text": "The RBI's guidance asks ⁠financial entities to clearly define the scope ​of autonomy of AI agents, limit their access to data, systems and tools and establish which actions require human approval."
+    },
+    {
+      "source": 0,
+      "text": "The guidelines are a \"voluntary and non-prescriptive reference ​and practical resource ‌for entities involved in the development, provision, deployment, integration and use ⁠of AI ​in financial services,\" the RBI's release said."
+    },
+    {
+      "source": 1,
+      "text": "The Reserve Bank of India (RBI) today issued a principle-based guidance framework for the responsible adoption of Artificial Intelligence (AI) in the financial sector, outlining best practices for institutions deploying the technology."
+    },
+    {
+      "source": 1,
+      "text": "It may also issue specific regulations wherever considered necessary."
+    }
+  ]
+}

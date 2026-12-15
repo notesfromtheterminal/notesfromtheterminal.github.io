@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-15-clickhouse-series-e-500-million",
+  "publishedAt": "2026-12-15T17:05:00+07:00",
+  "section": "deals",
+  "tags": [],
+  "star": false,
+  "company": "ClickHouse",
+  "headline": "ClickHouse raised $500 million in Series E funding, led by Goldman Sachs Alternatives",
+  "body": "ClickHouse said in a Monday press release that it raised $500 million in a Series E round. The round valued ClickHouse at $25 billion, up from $15 billion at its Series D in January. The company says the new capital will go to R&D and to meeting the real-time demands that agentic AI puts on databases.",
+  "note": "Goldman Sachs Alternatives led the round, and the company ties the new money to the real-time demands that agentic AI puts on databases.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/clickhouse-raises-500-million-to-help-enterprises-cut-ai-costs/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "ClickHouse raised $500 million in a Series E funding round to continue growing its data platform for artificial intelligence (AI), the company said in a Monday (Dec. 14) press release"
+    },
+    {
+      "source": 0,
+      "text": "The round valued ClickHouse at $25 billion, up from the $15 billion valuation it secured in its Series D in January, according to the release."
+    },
+    {
+      "source": 0,
+      "text": "ClickHouse will use the new capital to increase research and development (R&D) investment across its data platform, expand its ability to help companies meet the real-time demands agentic AI puts on databases, and accelerate its go-to-market investment, per the Monday press release."
+    },
+    {
+      "source": 0,
+      "text": "ClickHouse’s Series E was led by Growth Equity at Goldman Sachs Alternatives ."
+    }
+  ]
+}
