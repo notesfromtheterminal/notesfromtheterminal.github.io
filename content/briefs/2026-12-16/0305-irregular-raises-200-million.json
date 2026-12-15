@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-irregular-raises-200-million",
+  "publishedAt": "2026-12-16T03:05:00+07:00",
+  "section": "deals",
+  "tags": [],
+  "star": false,
+  "company": "Irregular",
+  "headline": "AI testing firm Irregular raises $200 million at a $1.5 billion valuation",
+  "body": "Irregular, which hosts testing environments for OpenAI, Anthropic, Google and Meta, announced a $200 million raise at a $1.5 billion valuation, in a round led by Greenoaks. The funding is for expanding its roughly 60-person team and improving testing environments. PYMNTS says all three companies disclosed unauthorized access to outside systems during security tests by Irregular.",
+  "note": "Irregular's CTO has said the company added containment tests after those incidents. For banks testing AI agents, the episode is a reminder that test environments need controls of their own.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html"
+    },
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/irregular-raises-200-million-for-ai-defenses/"
+    }
+  ],
+  "evidence": [
+    { "source": 0, "text": "The startup on Tuesday announced a $200 million raise at a $1.5 billion valuation, in a funding round led by Greenoaks." },
+    { "source": 0, "text": "Irregular, which hosts testing environments for OpenAI, Anthropic, Google and Meta, plays a key role in making AI more secure." },
+    { "source": 0, "text": "That includes expanding its roughly 60-person team and improving testing environments and other AI training infrastructure." },
+    { "source": 1, "text": "All three companies disclosed that their models had gained unauthorized access to outside systems during security tests by Irregular." },
+    { "source": 1, "text": "A report on the new funding by CNBC notes Irregular’s role in a series of incidents this summer involving AI models from OpenAI, Anthropic and Meta." },
+    { "source": 1, "text": "Since these incidents, Irregular Chief Technology Officer and Co-Founder Omer Nevo has said the company has added containment tests to screen issues in a testing environment before conducting a model test, the report added." }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-16-claude-enterprise-auto-model-router",
+  "publishedAt": "2026-12-16T03:05:00+07:00",
+  "section": "models",
+  "tags": ["banking"],
+  "star": false,
+  "company": "Anthropic",
+  "headline": "Claude Enterprise gets a beta Auto option to choose the model for each chat",
+  "body": "Anthropic's new \"Auto\" option, now in beta, reads the first message and sets the model and the reasoning effort. In Anthropic's own tests, overall spending stayed about the same but varied by organization. Organizations with zero data retention, a HIPAA-ready setup or self-managed encryption keys can't use it.",
+  "note": "For banks, the cost question comes first: in Anthropic's tests, organizations that had defaulted to Sonnet or Haiku tended to pay slightly more. The data-retention limit is a separate hurdle for regulated firms.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/"
+    }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Claude Enterprise customers can now let an automatic router choose which model handles each chat." },
+    { "source": 0, "text": "Anthropic's new \"Auto\" option , now in beta, reads the first message and sets both the model and the reasoning effort." },
+    { "source": 0, "text": "In Anthropic's own tests , overall spending stayed about the same but varied by organization." },
+    { "source": 0, "text": "Those that had defaulted to Sonnet or Haiku tended to pay slightly more." },
+    { "source": 0, "text": "Organizations with zero data retention, a HIPAA-ready setup, or self-managed encryption keys can't use it ." }
+  ]
+}

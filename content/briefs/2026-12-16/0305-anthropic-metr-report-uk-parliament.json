@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-16-anthropic-metr-report-uk-parliament",
+  "publishedAt": "2026-12-16T03:05:00+07:00",
+  "section": "models",
+  "tags": ["rules"],
+  "star": false,
+  "company": "Anthropic",
+  "headline": "Anthropic again refuses UK Parliament an unredacted METR safety report",
+  "body": "Anthropic has again refused to share METR's unredacted safety report with UK Parliament, even in confidence. In a December 11 letter to committee chair Liam Byrne, it said the redacted material could help other AI developers move faster. METR says the redacted passages contain its most important findings about how much progress the lab has actually made.",
+  "note": "Parliament asked for the full report after METR found that the pace of development at Anthropic had nearly doubled. For finance readers, the question is how much of a frontier lab's safety record outsiders can check.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report/"
+    }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Anthropic has again refused to share METR's unredacted safety report with the UK Parliament, even in confidence." },
+    { "source": 0, "text": "In a December 11, 2026, letter to committee chair Liam Byrne, Anthropic said the redacted material could help other AI developers move faster." },
+    { "source": 0, "text": "METR said the redacted passages contain its most important findings about how much progress the world's leading AI lab has actually made." },
+    { "source": 0, "text": "In late November, the UK Parliament requested a full copy of the report after METR found that the pace of development at Anthropic had nearly doubled , but the company had redacted key evidence." }
+  ]
+}
