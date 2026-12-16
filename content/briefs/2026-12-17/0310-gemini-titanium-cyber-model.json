@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-17-gemini-titanium-cyber-model",
+  "publishedAt": "2026-12-17T03:10:00+07:00",
+  "section": "models",
+  "company": "Google",
+  "headline": "Google's Gemini Titanium cyber model is limited to approved partners",
+  "body": "Google says Titanium is available to approved partners through Fairwind Beacon, a tier requiring additional vetting. Google DeepMind executives told CNBC the model won't be generally available. Google says Titanium discovered 5x more verified vulnerabilities than competing models in its class in a Chrome team test.",
+  "note": "Anthropic and OpenAI have limited their most capable cyber models to select partners. For a bank, the likely way in is through products built on Titanium, such as Wiz's Red Agent, while direct access stays with a small group of partners.",
+  "sources": [
+    { "name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/" },
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program , our cyber defense program for trusted partners." },
+    { "source": 0, "text": "Chrome’s security team used CodeMender , our automated vulnerability discovery and patching agent, to test Titanium on Chromium’s multi-process C++ codebase." },
+    { "source": 0, "text": "Titanium discovered 5x more verified vulnerabilities than competing models in its class and demonstrated deeper root-cause reasoning across Chromium's multi-process architecture — discovering cross-component flaws that earlier models missed, including 140 previously unknown vulnerabilities." },
+    { "source": 1, "text": "Google's new Gemini Titanium model is built to find software vulnerabilities, test whether they can be exploited and write patches to fix them." },
+    { "source": 1, "text": "Google DeepMind executives told CNBC the model won't be generally available." },
+    { "source": 1, "text": "Instead, direct access will be limited to a small group of partners through Fairwind Beacon, a new tier of Google's cyber defense program with stricter vetting requirements and additional security controls." },
+    { "source": 1, "text": "Wider enterprise access will come through products built on the model, including Wiz's Red Agent, an AI testing tool now in private preview." },
+    { "source": 1, "text": "Anthropic and OpenAI have limited their most capable cyber models to select partners." }
+  ]
+}

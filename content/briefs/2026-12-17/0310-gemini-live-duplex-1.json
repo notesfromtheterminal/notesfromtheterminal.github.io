@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-17-gemini-live-duplex-1",
+  "publishedAt": "2026-12-17T03:10:00+07:00",
+  "section": "models",
+  "company": "Google",
+  "headline": "Google's Gemini Live Duplex 1 can see, listen and talk at the same time",
+  "body": "Google says Gemini Live Duplex 1 is its first full-duplex model, able to see, listen and talk at the same time. Gemini Live 1 upgrades its production engine for voice agents across 70+ languages and 2000+ voices. You can try both models today in Google AI Studio or use Gemini Live 1 on mobile in the Gemini app.",
+  "note": "For banks and insurers, the split matters: Gemini Live 1 is the production option across 70+ languages, while the full-duplex model is primarily optimized for English.",
+  "sources": [
+    { "name": "Google DeepMind", "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Built on a shared foundation of low-latency audio-visual dialogue, Gemini Live Duplex 1 debuts as our full-duplex model that can see, listen, and talk at once, while Gemini Live 1 upgrades our production engine for global scale." },
+    { "source": 0, "text": "Gemini Live Duplex 1: Our first full-duplex model that can see, listen, and talk at the same time — built as a real-time collaborator that actively listens, chimes in, and reacts live to what you show it." },
+    { "source": 0, "text": "Gemini Live 1: The next generation of our production-grade real-time dialogue model to power voice agents at global scale across 70+ languages and 2000+ voices, upgraded with stronger multilingual task completion and smoother narration while thinking and executing multi-step tool calls." },
+    { "source": 0, "text": "You can try both models today in Google AI Studio or use Gemini Live 1 on mobile in the Gemini app." },
+    { "source": 0, "text": "Primarily optimized for English, it also supports 2000+ voices." }
+  ]
+}
