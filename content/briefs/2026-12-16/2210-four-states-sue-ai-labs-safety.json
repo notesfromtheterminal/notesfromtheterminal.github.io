@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-16-four-states-sue-ai-labs-safety",
+  "publishedAt": "2026-12-16T22:10:00+07:00",
+  "section": "rules",
+  "tags": ["models"],
+  "star": false,
+  "headline": "Four state attorneys general sue Anthropic, OpenAI, Meta, Google and others over AI safety",
+  "body": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed the suit in the U.S. District Court for the District of Rhode Island, CNBC reports. They ask the court to mandate independent safety oversight and to protect whistleblowers, and they also filed a motion for a preliminary injunction. The complaint also names Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+  "note": "The suit asks a court to declare the labs liable for harms their models cause. Banks and insurers that build on these models may want to follow how that liability question develops.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+    }
+  ],
+  "evidence": [
+    { "source": 0, "text": "A coalition of four state attorneys general filed a lawsuit against leading American and Chinese artificial intelligence companies on Wednesday, alleging that they are racing to build increasingly advanced models without properly addressing existing safety issues." },
+    { "source": 0, "text": "The AGs of Rhode Island, Kentucky, New Mexico and New Hampshire filed the suit in the U.S. District Court for the District of Rhode Island." },
+    { "source": 0, "text": "They are asking the court to mandate independent safety oversight, to declare that the companies are liable for harms their models cause and to protect whistleblowers, among other safety measures." },
+    { "source": 0, "text": "The AGs also filed a motion for a preliminary injunction alongside the complaint that would block the American companies from training or releasing cutting-edge models until they can \"establish that their systems are appropriately safe,\" according to a release." },
+    { "source": 0, "text": "It also names the Chinese AI companies Alibaba , DeepSeek, Moonshot AI and Z.ai." },
+    { "source": 0, "text": "The complaint names several U.S. AI companies: Anthropic , OpenAI , Meta and SpaceX , as well as Google and its parent company Alphabet , as defendants." }
+  ]
+}
