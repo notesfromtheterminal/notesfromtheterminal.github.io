@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-17",
+  "publishedAt": "2026-12-17T07:00:00+07:00",
+  "title": "AI attacks, agent limits and a suit over who is liable",
+  "dek": "Allstate says AI-driven cyberattacks disrupted its service, US regulators told the Senate deposits are safe, and four state attorneys general sued AI labs.",
+  "lead": "2026-12-16-allstate-ai-cyberattacks-outage",
+  "stories": [
+    "2026-12-16-us-regulators-senate-deposits-safe-ai-quantum",
+    "2026-12-16-emirates-nbd-agent-spending-limits",
+    "2026-12-16-four-states-sue-ai-labs-safety"
+  ],
+  "body": [
+    {
+      "head": "An insurer names AI-driven attacks",
+      "text": "Allstate says in a new SEC filing that suspicious activity it identified from November 18 is now believed to be AI-driven cyberattacks. The company took applications offline and suspended access to certain systems, and it says those measures temporarily disrupted customer service, agent support and new business sales. Allstate also says its investigation is ongoing and the full scope and impact are not yet known.",
+      "support": [
+        "In a new SEC filing , the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks.",
+        "Beginning November 18, 2026, The Allstate Corporation (the “Company” or “Allstate”) identified periods of suspicious activity in its technology environment, which the Company now believes were artificial intelligence-driven cyberattacks.",
+        "As part of its response process, the Company took applications offline and suspended access to certain systems.",
+        "These measures temporarily disrupted customer service, agent support and new business sales functions.",
+        "The Company’s investigation is ongoing, and the full scope, nature and impact of the incident are not yet known."
+      ]
+    },
+    {
+      "head": "Regulators say deposits are safe",
+      "text": "The same week, US banking regulators told a Senate committee on Tuesday that Americans' money is safe from cyberattacks, even as banks race to upgrade their systems. One of them, Gould, said banks are working to fix \"in some cases half a century worth of software bugs\", and FDIC Chairman Travis Hill said \"the transition to post-quantum needs to speed up dramatically.\"",
+      "support": [
+        "U.S. banking regulators told a Senate committee Tuesday (Dec. 15) that Americans’ money is safe from cyberattacks even as banks are racing to upgrade their systems to counter the threat posed by advances in artificial intelligence and quantum computing, Reuters reported Tuesday.",
+        "Later, though, Gould said that banks are working to fix “in some cases half a century worth of software bugs,” according to the report.",
+        "Federal Deposit Insurance Corporation (FDIC) Chairman Travis Hill said during the hearing that the banking sector is grappling with “the evolving threat landscape” and that “the transition to post-quantum needs to speed up dramatically,” per the report."
+      ]
+    },
+    {
+      "head": "Customers get a spending ceiling",
+      "text": "Emirates NBD says its Agentic Control Centre in the ENBD X app lets cardholders review and manage AI shopping agents connected to their cards. Cardholders can set monthly spending limits and individual transaction limits and monitor purchases made on their behalf.",
+      "support": [
+        "The new Agentic Control Centre within the ENBD X app enables cardholders to manage AI shopping agents, set spending limits and monitor transactions",
+        "The feature allows cardholders to review and manage AI agents connected to their cards, establish monthly spending and individual transaction limits and monitor purchases made on their behalf."
+      ]
+    },
+    {
+      "head": "Four states ask who is liable",
+      "text": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed suit against Anthropic, OpenAI, Meta, Google and other AI companies. They are asking the court to mandate independent safety oversight, to declare that the companies are liable for harms their models cause, and to protect whistleblowers.",
+      "support": [
+        "The AGs of Rhode Island, Kentucky, New Mexico and New Hampshire filed the suit in the U.S. District Court for the District of Rhode Island.",
+        "They are asking the court to mandate independent safety oversight, to declare that the companies are liable for harms their models cause and to protect whistleblowers, among other safety measures.",
+        "The complaint names several U.S. AI companies: Anthropic , OpenAI , Meta and SpaceX , as well as Google and its parent company Alphabet , as defendants."
+      ]
+    },
+    {
+      "head": "What to watch in your own shop",
+      "text": "If we work in a bank, an insurer or a payments team, we can ask three plain questions this week: which of our systems are still running old software, what ceiling a customer or an agent has on what it can do, and who we would point to if a model we rely on caused harm."
+    }
+  ],
+  "suggestion": "A line on which of these three questions your own clients raise first would fit at the end of the last section."
+}
