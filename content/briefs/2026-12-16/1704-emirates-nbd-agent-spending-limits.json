@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-16-emirates-nbd-agent-spending-limits",
+  "publishedAt": "2026-12-16T17:04:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "company": "Emirates NBD",
+  "headline": "Emirates NBD lets cardholders set spending limits for AI shopping agents",
+  "body": "Emirates NBD says its Agentic Control Centre in the ENBD X app lets cardholders review and manage AI shopping agents connected to their cards. The bank says it is the first in the region to launch agentic commerce capabilities and payment passkeys. Cardholders can set monthly spending limits and individual transaction limits, and monitor purchases made on their behalf.",
+  "note": "A monthly limit and a per-transaction limit give the cardholder a fixed ceiling on what an agent can spend.",
+  "sources": [
+    { "name": "Emirates NBD", "url": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-becomes-first-bank-in-the-region-to-launch-agentic-commerce-capabilities" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys" },
+    { "source": 0, "text": "The new Agentic Control Centre within the ENBD X app enables cardholders to manage AI shopping agents, set spending limits and monitor transactions" },
+    { "source": 0, "text": "The feature allows cardholders to review and manage AI agents connected to their cards, establish monthly spending and individual transaction limits and monitor purchases made on their behalf." }
+  ]
+}
