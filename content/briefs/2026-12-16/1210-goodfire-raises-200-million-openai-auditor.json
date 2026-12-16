@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-16-goodfire-raises-200-million-openai-auditor",
+  "publishedAt": "2026-12-16T12:10:00+07:00",
+  "section": "deals",
+  "tags": ["models"],
+  "star": false,
+  "company": "Goodfire",
+  "headline": "Goodfire, one of OpenAI's safety auditors, raised $200 million",
+  "body": "Goodfire says it raised $200 million in a Series C round led by NEA. Semafor reports that investors valued the company at $2.1 billion.",
+  "note": "Goodfire embeds inside AI labs to audit model behavior, and OpenAI hired it in November. For banks that rely on frontier models, the audit work is the piece to watch.",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+    }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced ." },
+    { "source": 0, "text": "The round was led by NEA." },
+    { "source": 0, "text": "Investors valued the company at $2.1 billion, Semafor reports ." },
+    { "source": 0, "text": "Goodfire embeds inside the labs and audits areas like model composition and behavior, with the hope of shedding light on why an AI behaves the ways that it does." },
+    { "source": 0, "text": "In November, Goodfire announced that it was one of a handful of such auditors that had been hired by OpenAI for its new safety procedures." }
+  ]
+}

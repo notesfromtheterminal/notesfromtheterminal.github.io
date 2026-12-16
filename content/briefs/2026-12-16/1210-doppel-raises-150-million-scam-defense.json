@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-16-doppel-raises-150-million-scam-defense",
+  "publishedAt": "2026-12-16T12:10:00+07:00",
+  "section": "deals",
+  "tags": ["payments"],
+  "star": false,
+  "company": "Doppel",
+  "headline": "Doppel raised $150 million in a Series D for social engineering defense",
+  "body": "Doppel raised $150 million in a Series D round, valuing the company at $1.25 billion, according to a press release. Its platform protects people and AI agents from phishing, impersonation and fraud. The company says it now protects more than 300 companies, including nearly 10% of the Fortune 500.",
+  "note": "The company's pitch is that AI agents now need the same protection as staff. For payment firms putting agents into customer flows, that is a claim worth testing.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/doppel-raises-150-million-to-defend-against-social-engineering-scams/"
+    }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Doppel raised $150 million in a Series D funding round to accelerate the growth of its agentic Social Engineering Defense (SED) platform, the company said in a Tuesday (Dec. 15) press release ." },
+    { "source": 0, "text": "The round valued Doppel at $1.25 billion, according to the release." },
+    { "source": 0, "text": "Doppel’s SED platform protects people and artificial intelligence (AI) agents from phishing, impersonation and fraud across channels, including email, websites, texts, paid ads, WhatsApp and Telegram messages, and deepfake calls, according to the Tuesday press release." },
+    { "source": 0, "text": "Doppel added a record number of new enterprise customers in the third quarter and now protects more than 300 companies, including nearly 10% of the Fortune 500, according to the release." },
+    { "source": 0, "text": "Doppel Chief Technology Officer and Co-Founder Rahul Madduluri said, “We’re entering an era where AI agents must be defended alongside people. As agents gain greater access and authority, they will become increasingly valuable targets.”" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-16-us-regulators-senate-deposits-safe-ai-quantum",
+  "publishedAt": "2026-12-16T12:10:00+07:00",
+  "section": "rules",
+  "tags": ["banking"],
+  "star": true,
+  "company": "FDIC",
+  "headline": "US bank regulators tell Senate Americans' money is safe from cyberattacks",
+  "body": "On Tuesday, US banking regulators told a Senate committee that Americans’ money is safe from cyberattacks, even as banks race to upgrade systems against AI and quantum computing. Comptroller of the Currency Jonathan Gould said banks are working to fix “in some cases half a century worth of software bugs.” FDIC Chairman Travis Hill said the transition to post-quantum needs to speed up dramatically.",
+  "note": "The hearing paired reassurance about deposits with a push to move faster on upgrades. For bank technology teams, the regulators' timetable is the part to watch.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/cybersecurity/2026/banking-regulators-tell-senate-deposits-are-safe-despite-ai-and-quantum-threats/"
+    }
+  ],
+  "evidence": [
+    { "source": 0, "text": "U.S. banking regulators told a Senate committee Tuesday (Dec. 15) that Americans’ money is safe from cyberattacks even as banks are racing to upgrade their systems to counter the threat posed by advances in artificial intelligence and quantum computing, Reuters reported Tuesday." },
+    { "source": 0, "text": "During testimony before the Senate Banking Committee, in response to a question, Comptroller of the Currency Jonathan Gould said that Americans should not be worried, because the banking system is heavily fortified." },
+    { "source": 0, "text": "Later, though, Gould said that banks are working to fix “in some cases half a century worth of software bugs,” according to the report." },
+    { "source": 0, "text": "Federal Deposit Insurance Corporation (FDIC) Chairman Travis Hill said during the hearing that the banking sector is grappling with “the evolving threat landscape” and that “the transition to post-quantum needs to speed up dramatically,” per the report." }
+  ]
+}
