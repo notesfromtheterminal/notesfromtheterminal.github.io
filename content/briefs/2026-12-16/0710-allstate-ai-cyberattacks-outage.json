@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-16-allstate-ai-cyberattacks-outage",
+  "publishedAt": "2026-12-16T07:10:00+07:00",
+  "section": "banking",
+  "tags": [],
+  "star": true,
+  "company": "Allstate",
+  "headline": "Allstate now believes AI-driven cyberattacks hit its systems and disrupted service",
+  "body": "In an SEC filing, Allstate says it identified suspicious activity from November 18 that it now believes were AI-driven cyberattacks. The company took applications offline and suspended access to certain systems. The measures temporarily disrupted customer service, agent support and new business sales, and Allstate says the full scope and impact are not yet known.",
+  "note": "Allstate is not alone: Athene, MetLife and Principal Financial have also had cyberattacks.",
+  "sources": [
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/" },
+    { "name": "Allstate SEC Form 8-K", "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "In a new SEC filing , the company revealed that its systems had been hit by what it now believes to be AI-driven cyberattacks." },
+    { "source": 0, "text": "The outages came to the public’s attention just ahead of the Thanksgiving holiday in the U.S., as the Allstate website was no longer able to serve its customers." },
+    { "source": 0, "text": "Despite this, Allstate says it does not believe the incident had or will have a “material impact” on its financial condition." },
+    { "source": 0, "text": "The U.S.-based insurer is not alone in facing AI-driven cyberattacks as of late." },
+    { "source": 0, "text": "The insurance giant Athene also said on Monday that hackers stole the personal information of a “substantial number” of people following a cyberattack." },
+    { "source": 0, "text": "MetLife confirmed a data breach after a November cyberattack in November." },
+    { "source": 0, "text": "And the U.S. insurer Principal Financial says it’s still recovering from a cyberattack last week." },
+    { "source": 1, "text": "Beginning November 18, 2026, The Allstate Corporation (the “Company” or “Allstate”) identified periods of suspicious activity in its technology environment, which the Company now believes were artificial intelligence-driven cyberattacks." },
+    { "source": 1, "text": "As part of its response process, the Company took applications offline and suspended access to certain systems." },
+    { "source": 1, "text": "These measures temporarily disrupted customer service, agent support and new business sales functions." },
+    { "source": 1, "text": "The Company’s investigation is ongoing, and the full scope, nature and impact of the incident are not yet known." }
+  ],
+  "wire": ["c0761e73399a", "59c302d99081"]
+}

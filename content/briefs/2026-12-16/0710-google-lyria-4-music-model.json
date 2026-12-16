@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-16-google-lyria-4-music-model",
+  "publishedAt": "2026-12-16T07:10:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "Google",
+  "headline": "Google is rolling out Lyria 4, a music model designed to work like a collaborator",
+  "body": "Google says Lyria 4 plans a song before it generates audio, and it builds around your own recordings. It can change one section or instrument while keeping everything else that works. It is rolling out today in Google Flow Music, the Gemini API, Google AI Studio and the Gemini app for eligible Google AI Ultra subscribers.",
+  "sources": [
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "We're introducing Lyria 4, our newest music model designed to work like a collaborator in the studio."
+    },
+    {
+      "source": 0,
+      "text": "It plans a song before it generates, builds around your own recordings, and lets you change a single section or instrument while keeping everything that already works."
+    },
+    {
+      "source": 0,
+      "text": "Starting today, it's rolling out in Google Flow Music , the Gemini API , Google AI Studio , and the Gemini app for eligible Google AI Ultra subscribers (broader access and feature availability coming)."
+    },
+    {
+      "source": 0,
+      "text": "When it analyzes audio, it breaks the track into timestamped sections and identifies the instruments, transitions, tempo (BPM), styling, and lyrics in each part."
+    }
+  ],
+  "wire": [
+    "f4be694d489a"
+  ]
+}

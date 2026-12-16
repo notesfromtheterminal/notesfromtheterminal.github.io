@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-16-exa-raises-500-million-agent-search",
+  "publishedAt": "2026-12-16T07:10:00+07:00",
+  "section": "deals",
+  "tags": [],
+  "star": false,
+  "company": "Exa",
+  "headline": "Exa raises $500 million in a Series D round for agent search",
+  "body": "Exa, an AI search startup, has raised $500 million in a Series D financing that values the company at $7 billion. In May it raised $250 million in a Series C round, valuing the company at $2.2 billion. By Exa’s estimate, agents will search the web more than people do by the end of next year.",
+  "note": "The pitch is a filtered copy of the internet built for machines, on the bet that agents will search more than people do.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/exa-raises-500-million-for-agent-focused-search-engine/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Artificial intelligence (AI) search startup Exa has raised $500 million in new funding."
+    },
+    {
+      "source": 0,
+      "text": "The Series D financing, announced last week, values the company at $7 billion, more than three times the valuation it reached in a funding round in May."
+    },
+    {
+      "source": 0,
+      "text": "Exa raised $250 million in a Series C funding round announced in May, valuing the company at $2.2 billion."
+    },
+    {
+      "source": 0,
+      "text": "“By Exa’s estimate, agents will search the web more than people do by the end of next year,” the company wrote in a blog post on the funding."
+    },
+    {
+      "source": 0,
+      "text": "In effect, Exa is building a clean, filtered copy of the internet for machines."
+    }
+  ],
+  "wire": [
+    "ad40397c88b5"
+  ]
+}
