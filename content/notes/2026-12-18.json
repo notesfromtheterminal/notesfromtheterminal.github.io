@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-18",
+  "publishedAt": "2026-12-18T07:00:00+07:00",
+  "title": "Giving agents the work, and setting their limits",
+  "dek": "JPMorgan, AWS and Emirates NBD each describe how much an AI agent is trusted to do and who sets the limit.",
+  "lead": "2026-12-17-jpmorgan-wealth-advisors-25-ai-agents",
+  "stories": [
+    "2026-12-17-aws-agents-payment-authorization",
+    "2026-12-16-emirates-nbd-agent-spending-limits"
+  ],
+  "body": [
+    {
+      "head": "Agents move into advisory work",
+      "text": "JPMorgan Chase is rolling out an AI platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents, and Mo Khalifa, head of AI and innovation at J.P. Morgan Private Bank, says they will assist with most aspects of wealth management, from helping underwrite loans or credit lines to portfolio analysis, trust administration and tax strategies. The bank says the platform was designed to mimic how its best bankers and investors break down problems.",
+      "support": [
+        "JPMorgan Chase is rolling out a new artificial intelligence platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents to boost the productivity of its workforce, CNBC has learned.",
+        "The agents will assist advisors with most aspects of wealth management, from helping underwrite loans or credit lines to portfolio analysis, trust administration and tax strategies, according to Mo Khalifa , head of AI and innovation at J.P. Morgan Private Bank.",
+        "What makes this platform — the latest version of a system that began at JPMorgan in 2023 as a simple chatbot — different from previous iterations is that it was designed to mimic how JPMorgan's best bankers and investors break down problems, according to the company."
+      ]
+    },
+    {
+      "head": "Payments need a higher bar",
+      "text": "Mark Smith, head of payments for financial services at Amazon Web Services, said during a PYMNTS On Air roundtable that an AI agent might be allowed to review an invoice, but initiating a payment requires a different level of authorization and potentially human approval. He described the change as moving from \"something you talk to\" to \"something you delegate to\".",
+      "support": [
+        "An AI agent might be allowed to review an invoice, but initiating a payment requires a different level of authorization and potentially human approval,",
+        "Mark Smith , head of payments for financial services at Amazon Web Services , said during a PYMNTS On Air roundtable with executives from Cross River and Ramp .",
+        "Smith described the change as moving from “something you talk to” to “something you delegate to.”"
+      ]
+    },
+    {
+      "head": "Customers set the limits too",
+      "text": "Emirates NBD says its new Agentic Control Centre in the ENBD X app lets cardholders review and manage AI agents connected to their cards, set monthly and individual transaction limits and monitor purchases made on their behalf. Side by side, JPMorgan's agents work inside the bank, while Emirates NBD gives cardholders the dial for agents that act for them.",
+      "support": [
+        "The new Agentic Control Centre within the ENBD X app enables cardholders to manage AI shopping agents, set spending limits and monitor transactions",
+        "The feature allows cardholders to review and manage AI agents connected to their cards, establish monthly spending and individual transaction limits and monitor purchases made on their behalf."
+      ]
+    },
+    {
+      "head": "What to watch in your own shop",
+      "text": "If we work in a bank, a lender or a payments team, a fair question for every agent we deploy is which steps it can take alone and which ones wait for a person, and who can see the record afterward. It is also worth asking our customers how much of that dial they would like to hold themselves."
+    }
+  ],
+  "suggestion": "A line on which of these limits your own clients ask about first would fit at the end of the last section."
+}
