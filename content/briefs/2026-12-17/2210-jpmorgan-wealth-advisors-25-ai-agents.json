@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-17-jpmorgan-wealth-advisors-25-ai-agents",
+  "publishedAt": "2026-12-17T22:10:00+07:00",
+  "section": "banking",
+  "star": true,
+  "company": "JPMorgan",
+  "headline": "JPMorgan is rolling out more than 25 AI agents to its nearly 11,000 wealth advisors",
+  "body": "JPMorgan Chase is rolling out an AI platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents, CNBC reports. Mo Khalifa, head of AI and innovation at J.P. Morgan Private Bank, said the agents will help with loan underwriting, portfolio analysis, trust administration and tax strategies.",
+  "note": "JPMorgan says the platform was designed to mimic how its best bankers and investors break down problems. Its framing that AI should amplify advisors is the bank's own.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "JPMorgan Chase is rolling out a new artificial intelligence platform that gives each of its nearly 11,000 wealth management advisors more than 25 specialized agents to boost the productivity of its workforce, CNBC has learned."
+    },
+    {
+      "source": 0,
+      "text": "The agents will assist advisors with most aspects of wealth management, from helping underwrite loans or credit lines to portfolio analysis, trust administration and tax strategies, according to Mo Khalifa , head of AI and innovation at J.P. Morgan Private Bank."
+    },
+    {
+      "source": 0,
+      "text": "\"The opportunity is not to replace what makes a great advisor great, but to amplify it,\" David Frame, global CEO of J.P. Morgan Private Bank, said in a statement."
+    },
+    {
+      "source": 0,
+      "text": "What makes this platform — the latest version of a system that began at JPMorgan in 2023 as a simple chatbot — different from previous iterations is that it was designed to mimic how JPMorgan's best bankers and investors break down problems, according to the company."
+    }
+  ]
+}
