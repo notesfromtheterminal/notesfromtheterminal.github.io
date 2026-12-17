@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-17-aws-agents-payment-authorization",
+  "publishedAt": "2026-12-17T17:11:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "company": "Cross River",
+  "headline": "AWS's Mark Smith says initiating a payment needs a different authorization level",
+  "body": "Mark Smith, head of payments for financial services at AWS, says an AI agent might be allowed to review an invoice, but initiating a payment requires a different level of authorization and potentially human approval. Pravesh Rijal, Cross River's chief AI officer, estimated that roughly 85% to 90% of the bank adopted its internal assistant, Claudia.",
+  "note": "Smith describes a move from something you talk to to something you delegate to, and says customers need a clear record of what information AI accessed and what actions it took.",
+  "sources": [{ "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-ramp-and-cross-river-move-ai-beyond-the-finance-chatbot/" }],
+  "evidence": [
+    { "source": 0, "text": "An AI agent might be allowed to review an invoice, but initiating a payment requires a different level of authorization and potentially human approval," },
+    { "source": 0, "text": "Mark Smith , head of payments for financial services at Amazon Web Services , said during a PYMNTS On Air roundtable with executives from Cross River and Ramp ." },
+    { "source": 0, "text": "Pravesh Rijal , the company’s chief AI officer, estimated that roughly 85% to 90% of the bank adopted it." },
+    { "source": 0, "text": "At Cross River, employees first got access to “Claudia,” an internal assistant built on Amazon Bedrock." },
+    { "source": 0, "text": "Smith described the change as moving from “something you talk to” to “something you delegate to.”" },
+    { "source": 0, "text": "Customers need a clear record of what information AI accessed and what actions it took and what outcomes came of those actions," }
+  ]
+}

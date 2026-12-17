@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-investors-selective-ai-data-center-debt",
+  "publishedAt": "2026-12-17T17:10:00+07:00",
+  "section": "deals",
+  "tags": ["banking"],
+  "company": "CoreWeave",
+  "headline": "Investors are growing more selective on AI data center funding",
+  "body": "Morgan Stanley estimates that more than half of financing needs for data centers from 2026 to 2028 could be funded via debt. CoreWeave priced a $4.3 billion loan at 3 percentage points above SOFR, a U.S. borrowing benchmark, and the proceeds are set to be held in escrow until conditions are met.",
+  "note": "CNBC says lenders want control over when money can be spent, beyond a big-name customer.",
+  "sources": [{ "name": "CNBC", "url": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html" }],
+  "evidence": [
+    { "source": 0, "text": "Investors are growing more selective about funding AI data centers as borrowing costs rise for some projects." },
+    { "source": 0, "text": "Morgan Stanley estimates that more than half of financing needs for data centers from 2026 to 2028 could be funded via debt." },
+    { "source": 0, "text": "CoreWeave priced a $4.3 billion loan at 3 percentage points above SOFR — a U.S. borrowing benchmark — to finance chips for a data center in Dalton, Georgia." },
+    { "source": 0, "text": "but the loan proceeds are set to be held in escrow and released only as conditions tied to chip installation and site readiness are met, according to Morningstar DBRS" },
+    { "source": 0, "text": "The deals demonstrate what lenders want beyond a big-name customer — control over when the money can be spent." }
+  ]
+}
