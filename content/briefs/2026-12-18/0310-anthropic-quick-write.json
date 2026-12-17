@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-18-anthropic-quick-write",
+  "publishedAt": "2026-12-18T03:10:00+07:00",
+  "section": "models",
+  "company": "Anthropic",
+  "headline": "Anthropic unveiled Quick Write, a beta feature to talk into almost any app on a computer",
+  "body": "Anthropic unveiled Quick Write, a beta feature that lets users talk into almost any app or website on a computer. Users can now direct Claude to complete a task by voice, and keep talking while it builds a presentation or updates a spreadsheet. Anthropic said users can now talk in 50 languages in voice mode, up from 15.",
+  "note": "The release follows OpenAI's Skydive by days, and both aim at getting people to work by speaking to the computer. For enterprise buyers, the catch is that Team and Enterprise accounts do not have Quick Write yet.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "The company unveiled “quick write,” a beta feature that allows users to talk instead of type into “almost any app or website” on a computer, according to a release."
+    },
+    {
+      "source": 0,
+      "text": "Now, users can direct Claude to complete a task with voice mode, and they can keep talking as it builds a presentation, updates a spreadsheet or writes in a document."
+    },
+    {
+      "source": 0,
+      "text": "Users can talk in 50 languages in voice mode, Anthropic said, up from 15."
+    },
+    {
+      "source": 0,
+      "text": "Anthropic said Thursday that its quick write feature is available to free users and its Pro, Max and Ultra subscribers."
+    },
+    {
+      "source": 0,
+      "text": "The company's Team and Enterprise users do not have access yet."
+    },
+    {
+      "source": 0,
+      "text": "The features come just days after Anthropic's chief rival, OpenAI , announced Skydive , a buzzy new interface that allows users to control a computer by speaking to it."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-18-mistral-nano-flash-5",
+  "publishedAt": "2026-12-18T03:10:00+07:00",
+  "section": "models",
+  "company": "Mistral",
+  "headline": "Mistral released two new open-weight models, Mistral Nano and Mistral Flash 5",
+  "body": "Mistral released two new open-weight models on Thursday, Mistral Nano and Mistral Flash 5. TechCrunch says Flash 5 is on par with DeepSeek's V4.1 Flash, but not yet as capable as Moonshot's Kimi K3.1. Pierre Stock, VP of Science, says Nano can run on a single Nvidia H100 GPU.",
+  "note": "Stock says Nano is best suited for high-frequency work like document analysis, and Flash 5 is best for finance, agentic engineering and cyber defense. Stock also says most customers want the model on-prem, so their data and IP stay within their own ecosystem.",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5."
+    },
+    {
+      "source": 0,
+      "text": "The latter, says VP of Science Pierre Stock, is on par with Chinese AI giant DeepSeek’s latest model, released earlier this week."
+    },
+    {
+      "source": 0,
+      "text": "As for the Chinese competition, Mistral Flash 5 is on par with DeepSeek’s V4.1 Flash, but not yet as capable as Moonshot’s Kimi K3.1."
+    },
+    {
+      "source": 0,
+      "text": "He added that Nano can run on a single Nvidia H100 GPU, making it attractive for small labs and academics to use."
+    },
+    {
+      "source": 0,
+      "text": "Stock says Nano is best suited for high-frequency work that requires a lot of tokens, like document analysis."
+    },
+    {
+      "source": 0,
+      "text": "Flash 5, on the other hand, is best for finance, agentic engineering, and cyber defense, he said."
+    },
+    {
+      "source": 0,
+      "text": "“Most of our customers care about having the model on-prem, so their data and IP stays within their ecosystem,” Stock said."
+    }
+  ]
+}

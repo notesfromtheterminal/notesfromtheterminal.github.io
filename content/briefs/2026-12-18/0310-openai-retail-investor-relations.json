@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-18-openai-retail-investor-relations",
+  "publishedAt": "2026-12-18T03:10:00+07:00",
+  "section": "deals",
+  "company": "OpenAI",
+  "headline": "OpenAI is hiring for an investor relations role dedicated to retail investors",
+  "body": "According to a job posting, OpenAI is hiring for an investor relations role dedicated to retail investors. The hire will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\" OpenAI confidentially filed its prospectus with the Securities and Exchange Commission in June, and CNBC says a debut is widely expected to take place in 2027.",
+  "note": "Anthropic gave retail investors roughly 15% of shares in its November offering, and OpenAI's CFO said in April the company will hold a slice of shares for retail.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "OpenAI is hiring for an investor relations role that will be dedicated to retail investors, according to a job posting." },
+    { "source": 0, "text": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"" },
+    { "source": 0, "text": "OpenAI confidentially filed its prospectus with the Securities and Exchange Commission in June, and the company has been ramping up preparations for a debut that is widely expected to take place in 2027." },
+    { "source": 0, "text": "Anthropic , OpenAI's chief rival, allocated roughly 15% of shares to retail investors during its record offering in November." },
+    { "source": 0, "text": "In April, OpenAI CFO Sarah Friar told CNBC that the company will \"for sure\" hold a slice of shares for retail when it goes public." }
+  ]
+}
