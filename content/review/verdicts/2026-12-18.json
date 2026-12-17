@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-18",
+  "commit": "8c01b4886336036c61c53571dde1bc8e8912c249",
+  "verdict": "APPROVED",
+  "at": "2026-12-17T16:48:00.269Z",
+  "notes": "Fixed by the review run, then approved:\n1. Note: \"set monthly and individual transaction limits\". Source: \"establish monthly spending and individual transaction limits\". New: the source's wording (restores \"spending\").\n2. Note: \"JPMorgan's agents work inside the bank\". Source: \"The agents will assist advisors\" (nothing about working inside the bank). New: \"JPMorgan's agents assist the bank's advisors\"."
+}
