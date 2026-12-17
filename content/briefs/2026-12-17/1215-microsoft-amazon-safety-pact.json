@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-17-microsoft-amazon-join-ai-safety-pact",
+  "publishedAt": "2026-12-17T12:15:00+07:00",
+  "section": "models",
+  "company": "Microsoft",
+  "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+  "body": "Amazon and Microsoft have joined a voluntary White House AI safety pact that six other companies signed in September. The pact asks developers of advanced models to monitor them for safety risks and to bring in independent auditors. Trump did not say whether the two companies would follow the same timetable as the original signers.",
+  "note": "The pact is voluntary, and its dated steps so far apply to the six original signers. Amazon said it supports the accord and Microsoft said it is committed to implementing it, while Trump did not say whether their timetable would match.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Amazon and Microsoft have joined a voluntary White House AI safety pact that six other tech companies signed in September after President Donald Trump said that he had given both companies the go-ahead to do so."
+    },
+    {
+      "source": 0,
+      "text": "The pact calls on companies developing advanced AI models to monitor them for safety risks during training and deployment, set up internal teams to address problems, bring in independent auditors and give a board committee oversight."
+    },
+    {
+      "source": 0,
+      "text": "Trump on Wednesday did not say whether Amazon and Microsoft would follow the same timetable."
+    },
+    {
+      "source": 0,
+      "text": "The six original signatories agreed on Dec. 3 to set up internal safety teams, hire outside auditors and publish plans for implementing internal controls by Dec. 31, the White House said ."
+    },
+    {
+      "source": 0,
+      "text": "Amazon said it supports the accord and plans to work with other signatories through the Frontier Model Forum to develop industry safety standards."
+    },
+    {
+      "source": 0,
+      "text": "Microsoft President and Vice Chair Brad Smith said that Microsoft had been added as a signatory and was committed to implementing the accord."
+    }
+  ]
+}

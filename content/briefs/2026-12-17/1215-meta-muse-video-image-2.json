@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-17-meta-muse-video-image-2",
+  "publishedAt": "2026-12-17T12:15:00+07:00",
+  "section": "models",
+  "company": "Meta",
+  "headline": "Meta adds image and video generation to its Muse agent with two new models",
+  "body": "Meta says its Muse agent can now generate images and videos with two new models, Muse Video 2 and Muse Image 2, developed by its Superintelligence Labs. Founder and CEO Mark Zuckerberg announced the update in a social media post on Wednesday. Meta says the video model generates videos up to 30 seconds long and can string them into longer narratives.",
+  "note": "Meta is aiming Muse at small businesses that want ads and at creators who want videos, so the agent is becoming a media tool as well as an assistant. That widens what a consumer agent can produce, which matters for any firm that checks images or video.",
+  "sources": [
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Meta has announced new image and video generation capabilities for its popular consumer agent Muse." },
+    { "source": 0, "text": "Founder and CEO Mark Zuckerberg revealed the update in a social media post Wednesday, unveiling two new AI models that make the newfound media-generating capabilities possible: Muse Video 2 and Muse Image 2, both of which were developed by Meta’s Superintelligence Labs." },
+    { "source": 0, "text": "While the video model can only generate videos up to 30 seconds long, Meta says that it can string together a broader set of micro-videos into a longer narrative if given the right prompt." },
+    { "source": 0, "text": "Meta is marketing these new capabilities as a “creative studio” that small businesses can use to create ads, and that “creators” can use to generate anything from “a meme to a longer-form narrative video.”" }
+  ]
+}
