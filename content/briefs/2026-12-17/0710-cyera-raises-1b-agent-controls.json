@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-17-cyera-raises-1b-agent-controls",
+  "publishedAt": "2026-12-17T07:10:00+07:00",
+  "section": "deals",
+  "tags": ["banking"],
+  "company": "Cyera",
+  "headline": "Cyera raised $1 billion at a $20 billion valuation",
+  "body": "Cyera, a cybersecurity startup founded in 2021, revealed its latest funding round on Wednesday. The round was led by Cyberstarts, with participation from Goldman Sachs, Accel, Sequoia, Blackstone and others. Its Omni platform is designed to monitor and approve agent actions in real time.",
+  "note": "Banks that let AI agents act on customer data need a way to decide which data an agent can touch, and this round shows investors are paying for that control layer.",
+  "sources": [
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Cybersecurity startup Cyera is dedicated to exactly that mission, selling a platform designed to safeguard agent behavior." },
+    { "source": 0, "text": "This week, it announced it had raised $1 billion." },
+    { "source": 0, "text": "Cyera, which was founded in 2021, revealed its latest funding round on Wednesday, noting that the cash infusion brings its total valuation to $20 billion." },
+    { "source": 0, "text": "The latest funding round was led by Cyberstarts, an Israeli cyber-focused early-stage venture capital firm, and included participation from Goldman Sachs, Accel, Sequoia, Blackstone, and others." },
+    { "source": 0, "text": "The company, which is headquartered in New York, sells an enterprise platform called Omni, which is designed to monitor and approve agent actions in real time." },
+    { "source": 0, "text": "Cyera says that its platform decides “whether an agent should be allowed to act on a given piece of data.”" }
+  ]
+}
