@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-19",
+  "commit": "a6419250a58ab33a5e095577c29f47f3514190d2",
+  "verdict": "APPROVED",
+  "at": "2026-12-18T16:48:12.227Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 1: note said \"two different measures of the same exposure\"; sources give a share-price fall and a loan share, not the same exposure. Now \"two different measures\". Subheading \"Two numbers for one exposure\" now \"Two numbers, two measures\".\n2. Section 2: note said \"Both figures come from the company's own presentation,,\". Source: 76 is \"according to its investor presentation\"; 61 is only \"she said\". Now \"The 76 comes from the company's own presentation, and the voice result sits below the agencies.\"\n3. Section 3: \"Anyone using\" restored to the source's \"Anyone currently using\"; \"any team we know that builds\" now \"any team that builds\" (no invented acquaintance)."
+}
