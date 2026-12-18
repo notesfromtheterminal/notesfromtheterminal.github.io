@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-19",
+  "publishedAt": "2026-12-19T07:00:00+07:00",
+  "title": "Reading the numbers behind AI in finance",
+  "dek": "Singapore's banks, Nubank and Google each put figures or rules on the table, and each one rewards a careful read.",
+  "lead": "2026-12-18-singapore-banks-44b-data-centre-loans",
+  "stories": [
+    "2026-12-18-nubank-whatsapp-collections",
+    "2026-12-18-google-bans-ai-agents-ad-platforms"
+  ],
+  "body": [
+    {
+      "head": "Two numbers, two measures",
+      "text": "Singapore's biggest banks have shed US$44 billion in market value since the US tightened chip export restrictions in mid-November, fuelling concerns over their loan exposure to Southeast Asian data centre developers, The Edge Malaysia reports. Meanwhile, Morgan Stanley analysts see the risks as manageable, and their November report puts data centre loans at less than 2% of total loans at DBS and UOB, and about 3% at OCBC. Those are two different measures, and we should keep them apart when we read the headlines.",
+      "support": [
+        "(Dec 18): Singapore’s biggest banks have shed US$44 billion (RM184 billion) in market value since the US tightened chip export restrictions in mid-November, fuelling concerns over their loan exposure to Southeast Asian data centre developers.",
+        "But Morgan Stanley analysts see the risks posed by US chip export curbs to banks in Southeast Asia and Hong Kong as manageable.",
+        "Data centre loans account for less than 2% of total loans at DBS and UOB, and about 3% at OCBC, according to a November report by the Wall Street bank."
+      ]
+    },
+    {
+      "head": "Nubank shows its own scorecard",
+      "text": "Nubank put numbers on its strategy at its Dec. 8 investor day, and its AI-powered WhatsApp collections service achieved a transactional net promoter score (NPS) of 76, 14 points higher than that of collection agencies, according to its investor presentation. Emilia Lopez, Nubank's global general manager of credit cards and collections, said the voice AI service scored 61, one point below collection agencies. The 76 comes from the company's own presentation, and the voice result sits below the agencies.",
+      "support": [
+        "Nubank put numbers on the strategy at its Dec. 8 investor day .",
+        "Its AI-powered WhatsApp collections service achieved a transactional net promoter score (NPS) of 76, 14 points higher than that of collection agencies, according to its investor presentation .",
+        "Emilia Lopez , Nubank’s global general manager of credit cards and collections, said .",
+        "The voice AI service scored 61, one point below collection agencies, she said."
+      ]
+    },
+    {
+      "head": "Platforms write the entry rules",
+      "text": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission, and it recommends the official APIs for Google Marketing Platform and Google Ad Manager for automated access. Anyone currently using third-party AI agents or custom scripts on the Ad Manager web interface will need to change their workflows, and any team that builds agents on top of someone else's platform has a reason to read the policy pages early.",
+      "support": [
+        "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission.",
+        "For automated access, Google recommends using the official APIs for Google Marketing Platform and Google Ad Manager or other authorized integrations.",
+        "Anyone currently using third-party AI agents, cloud-based virtual machines, or custom scripts to interact with Google Ad Manager's web interface will need to change their workflows."
+      ]
+    },
+    {
+      "head": "What to check this week",
+      "text": "When a bank, a fintech or a platform gives us a figure, we can ask who measured it, what it is measured against and which channel the work is allowed to run through. That habit is cheap, and it keeps our own reports honest."
+    }
+  ],
+  "suggestion": "A line on which of these figures your own clients ask about first would fit at the end of the last section."
+}
