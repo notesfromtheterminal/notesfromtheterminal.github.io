@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-pymnts-consumers-agentic-purchases-survey",
+  "publishedAt": "2026-12-18T17:05:00+07:00",
+  "section": "payments",
+  "tags": ["models"],
+  "headline": "Nearly half of consumers interested in agentic AI would let it make larger purchases",
+  "body": "PYMNTS Intelligence found nearly half of consumers who are interested in agentic AI would entrust an autonomous assistant with routine and larger, research-intensive purchases. The report is based on a survey of 2,299 U.S. adults conducted Nov. 10 through Dec. 10, 2025. Among consumers who rely on traditional, non-AI-assisted shopping methods, 26% trust their bank to provide an autonomous assistant, against 3% for a generative AI platform.",
+  "note": "For banks and card issuers, the trust gap is the opening: the same survey puts a bank at 26% among traditional shoppers, while a generative AI platform gets 3%.",
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/49-percent-of-ai-curious-consumers-would-let-agents-make-big-purchases/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "PYMNTS Intelligence found nearly half of consumers who are interested in agentic AI would entrust an autonomous assistant with both routine and larger, research-intensive purchases." },
+    { "source": 0, "text": "The report, based on a survey of 2,299 U.S. adults conducted Nov. 10 through Dec. 10, 2025, examines consumers’ use of AI across 54 activities in nine areas of daily life." },
+    { "source": 0, "text": "Among consumers who rely on traditional, non-AI-assisted shopping methods, 26% trust their bank to provide an autonomous assistant, compared with 21% who trust a credit card network and just 3% who trust a generative AI platform." }
+  ]
+}
