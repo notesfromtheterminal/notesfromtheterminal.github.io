@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-18-google-bans-ai-agents-ad-platforms",
+  "publishedAt": "2026-12-18T22:12:00+07:00",
+  "section": "rules",
+  "tags": ["payments"],
+  "company": "Google",
+  "headline": "Google will prohibit AI agents from its ad platforms without permission from January 2027",
+  "body": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission, The Decoder reports. Google says the change is intended to protect its advertising ecosystem from malicious activity. For automated access, Google recommends using the official APIs for Google Marketing Platform and Google Ad Manager.",
+  "note": "Agent-driven workflows that run through a web interface will need an official API route on this platform, a pattern payment and banking teams building agents may meet elsewhere.",
+  "sources": [{ "name": "The Decoder", "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/" }],
+  "evidence": [
+    { "source": 0, "text": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission." },
+    { "source": 0, "text": "Google says the change is intended to protect its advertising ecosystem from malicious activity and keep its platforms secure, auditable, and stable." },
+    { "source": 0, "text": "For automated access, Google recommends using the official APIs for Google Marketing Platform and Google Ad Manager or other authorized integrations." },
+    { "source": 0, "text": "Anyone currently using third-party AI agents, cloud-based virtual machines, or custom scripts to interact with Google Ad Manager's web interface will need to change their workflows." }
+  ]
+}

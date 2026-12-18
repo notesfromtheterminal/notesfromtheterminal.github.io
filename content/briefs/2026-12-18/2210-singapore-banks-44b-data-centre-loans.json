@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-18-singapore-banks-44b-data-centre-loans",
+  "publishedAt": "2026-12-18T22:10:00+07:00",
+  "section": "sea",
+  "tags": ["banking"],
+  "star": true,
+  "company": "DBS",
+  "headline": "Singapore's biggest banks have shed US$44 billion in market value since the US tightened chip export restrictions",
+  "body": "DBS, UOB and OCBC have lost US$44 billion in market value since mid-November, with concerns over their loan exposure to Southeast Asian data centre developers, The Edge Malaysia reports. Morgan Stanley analysts see the risks as manageable, with data centre loans under 2% of total loans at DBS and UOB and about 3% at OCBC. DBS said it does not expect any significant impact on its pipeline.",
+  "note": "The loan-share figures and the share-price fall are two different measures, and the banks' own disclosures on data centre financing are the numbers to read next.",
+  "figure": { "value": "-US$44B", "label": "market value shed by DBS, UOB and OCBC since mid-November" },
+  "sources": [{ "name": "The Edge Malaysia", "url": "https://theedgemalaysia.com/node/830304" }],
+  "evidence": [
+    { "source": 0, "text": "(Dec 18): Singapore’s biggest banks have shed US$44 billion (RM184 billion) in market value since the US tightened chip export restrictions in mid-November, fuelling concerns over their loan exposure to Southeast Asian data centre developers." },
+    { "source": 0, "text": "The rout in the shares of DBS Group Holdings Ltd, United Overseas Bank Ltd (UOB) and Oversea-Chinese Banking Corp (OCBC) has pushed the Straits Times Index to the brink of a bear market." },
+    { "source": 0, "text": "But Morgan Stanley analysts see the risks posed by US chip export curbs to banks in Southeast Asia and Hong Kong as manageable." },
+    { "source": 0, "text": "Data centre loans account for less than 2% of total loans at DBS and UOB, and about 3% at OCBC, according to a November report by the Wall Street bank." },
+    { "source": 0, "text": "Meanwhile, DBS said it does not expect any significant impact on their pipeline." }
+  ]
+}
