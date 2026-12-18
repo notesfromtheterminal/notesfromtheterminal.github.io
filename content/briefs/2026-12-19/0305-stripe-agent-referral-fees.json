@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-19-stripe-agent-referral-fees",
+  "publishedAt": "2026-12-19T03:05:00+07:00",
+  "section": "payments",
+  "headline": "Stripe tests referral fees of up to 50% for AI shopping agents",
+  "body": "Stripe is testing a feature that lets AI shopping agents collect referral fees from retailers on completed purchases, according to The Information. In the test, AI developers can set the fee a retailer pays, up to 50% of the purchase price. Stripe has not officially rolled out the feature, which is in private preview.",
+  "note": "The fee would sit on top of the payment, which puts payment firms in the middle of how shopping agents get paid.",
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/stripe-lets-ai-shopping-agents-take-a-cut-of-sales/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Payments company Stripe is testing a feature that lets AI shopping agents collect referral fees from retailers on completed purchases, The Information reported Friday (Dec. 18)." },
+    { "source": 0, "text": "In the test, AI developers can use the tokens to set the fee a retailer pays, up to 50% of the purchase price." },
+    { "source": 0, "text": "Stripe has not officially rolled out the feature, which remains in private preview." }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-google-gemini-helium-cheaper-coding",
+  "publishedAt": "2026-12-19T03:05:00+07:00",
+  "section": "models",
+  "headline": "Google launches Gemini Helium, which it says can cut some coding costs",
+  "body": "Google released Gemini Helium on Friday, a model it says can cut the cost of some coding tasks by 20% to 30%. The savings are Google's own estimates, based on internal tests. The model is built for high-volume work such as fixing bugs and handling multistep office tasks, and it costs $1.50 per million input tokens and $7.50 per million output tokens, the same as Hydrogen.",
+  "note": "For banks and insurers that run agents on bug fixes and office tasks, the cost per task is the number to watch, more than the model's place on any leaderboard.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html" },
+    { "name": "The Decoder", "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30%, the latest in a string of year-end launches as it battles OpenAI and Anthropic for developers." },
+    { "source": 0, "text": "The savings are Google's own estimates, based on internal tests comparing the two." },
+    { "source": 0, "text": "The model is built for high-volume work such as fixing bugs and handling multistep office tasks." },
+    { "source": 1, "text": "Per token, Helium costs the same as Hydrogen: $1.50 per million input tokens and $7.50 per million output tokens." }
+  ]
+}

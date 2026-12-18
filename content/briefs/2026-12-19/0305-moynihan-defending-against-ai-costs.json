@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-19-moynihan-defending-against-ai-costs",
+  "publishedAt": "2026-12-19T03:05:00+07:00",
+  "section": "banking",
+  "star": true,
+  "company": "Bank of America",
+  "headline": "BofA's Moynihan says AI delivers, but defending against it costs",
+  "body": "Bank of America CEO Brian Moynihan said this week that the bank is \"spending about $1 on every three defending ourselves.\" He added that this is \"not the greatest business model.\"",
+  "note": "For a bank's planning, the defence line may matter as much as the AI budget, as Moynihan's comparison suggests.",
+  "sources": [
+    { "name": "Banking Dive", "url": "https://www.bankingdive.com/news/bank-of-america-moynihan-ai-spending-cybersecurity-jobs/886279/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "BofA’s Moynihan: AI delivers, but defending against it costs" },
+    { "source": 0, "text": "Bank of America is “spending about $1 on every three defending ourselves,” CEO Brian Moynihan said this week, adding that’s “not the greatest business model.”" }
+  ]
+}
