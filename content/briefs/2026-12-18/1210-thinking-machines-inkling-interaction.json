@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-18-thinking-machines-inkling-interaction",
+  "publishedAt": "2026-12-18T12:10:00+07:00",
+  "section": "models",
+  "company": "Thinking Machines Lab",
+  "headline": "Thinking Machines puts its real-time AI model into limited preview",
+  "body": "**Thinking Machines Lab** opened a limited preview of Inkling Interaction, a voice, video and screen-sharing model, with a web demo for people in the U.S. Developers have to join a waitlist, and the company says it plans to open access to everyone in the coming months. By the company's own benchmarks, the model narrowly beats Google's Gemini 4 Live on a speech-to-speech index, 86.9 to 86.6.",
+  "note": "For banks, a voice agent that keeps acting while a customer is still talking raises the question of what the customer has authorized it to do.",
+  "sources": [
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "her company, Thinking Machines Lab (TML), just fulfilled a small promise made in spring by releasing a limited public preview of its real-time AI model." },
+    { "source": 0, "text": "Called Inkling Interaction, the voice, video, and screen-sharing model listens and talks at the same time." },
+    { "source": 0, "text": "People in the U.S. can try it in the web demo, but developers who want to build products on it have to join a waitlist." },
+    { "source": 0, "text": "The company says it plans to open that access to everyone in the coming months." },
+    { "source": 0, "text": "By the company’s own benchmarks, it narrowly beats Google’s Gemini 4 Live on a speech-to-speech index, 86.9 to 86.6, though it’s slower to start speaking, at about 0.55 seconds versus 0.41." }
+  ],
+  "wire": ["8b8747e4cc4c"]
+}
