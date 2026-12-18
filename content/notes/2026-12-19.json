@@ -10,8 +10,8 @@
   ],
   "body": [
     {
-      "head": "Two numbers for one exposure",
-      "text": "Singapore's biggest banks have shed US$44 billion in market value since the US tightened chip export restrictions in mid-November, fuelling concerns over their loan exposure to Southeast Asian data centre developers, The Edge Malaysia reports. Meanwhile, Morgan Stanley analysts see the risks as manageable, and their November report puts data centre loans at less than 2% of total loans at DBS and UOB, and about 3% at OCBC. Those are two different measures of the same exposure, and we should keep them apart when we read the headlines.",
+      "head": "Two numbers, two measures",
+      "text": "Singapore's biggest banks have shed US$44 billion in market value since the US tightened chip export restrictions in mid-November, fuelling concerns over their loan exposure to Southeast Asian data centre developers, The Edge Malaysia reports. Meanwhile, Morgan Stanley analysts see the risks as manageable, and their November report puts data centre loans at less than 2% of total loans at DBS and UOB, and about 3% at OCBC. Those are two different measures, and we should keep them apart when we read the headlines.",
       "support": [
         "(Dec 18): Singapore’s biggest banks have shed US$44 billion (RM184 billion) in market value since the US tightened chip export restrictions in mid-November, fuelling concerns over their loan exposure to Southeast Asian data centre developers.",
         "But Morgan Stanley analysts see the risks posed by US chip export curbs to banks in Southeast Asia and Hong Kong as manageable.",
@@ -20,7 +20,7 @@
     },
     {
       "head": "Nubank shows its own scorecard",
-      "text": "Nubank put numbers on its strategy at its Dec. 8 investor day, and its AI-powered WhatsApp collections service achieved a transactional net promoter score (NPS) of 76, 14 points higher than that of collection agencies, according to its investor presentation. Emilia Lopez, Nubank's global general manager of credit cards and collections, said the voice AI service scored 61, one point below collection agencies. Both figures come from the company's own presentation,, and the voice result sits below the agencies.",
+      "text": "Nubank put numbers on its strategy at its Dec. 8 investor day, and its AI-powered WhatsApp collections service achieved a transactional net promoter score (NPS) of 76, 14 points higher than that of collection agencies, according to its investor presentation. Emilia Lopez, Nubank's global general manager of credit cards and collections, said the voice AI service scored 61, one point below collection agencies. The 76 comes from the company's own presentation, and the voice result sits below the agencies.",
       "support": [
         "Nubank put numbers on the strategy at its Dec. 8 investor day .",
         "Its AI-powered WhatsApp collections service achieved a transactional net promoter score (NPS) of 76, 14 points higher than that of collection agencies, according to its investor presentation .",
@@ -30,7 +30,7 @@
     },
     {
       "head": "Platforms write the entry rules",
-      "text": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission, and it recommends the official APIs for Google Marketing Platform and Google Ad Manager for automated access. Anyone using third-party AI agents or custom scripts on the Ad Manager web interface will need to change their workflows, and any team we know that builds agents on top of someone else's platform has a reason to read the policy pages early.",
+      "text": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission, and it recommends the official APIs for Google Marketing Platform and Google Ad Manager for automated access. Anyone currently using third-party AI agents or custom scripts on the Ad Manager web interface will need to change their workflows, and any team that builds agents on top of someone else's platform has a reason to read the policy pages early.",
       "support": [
         "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission.",
         "For automated access, Google recommends using the official APIs for Google Marketing Platform and Google Ad Manager or other authorized integrations.",
