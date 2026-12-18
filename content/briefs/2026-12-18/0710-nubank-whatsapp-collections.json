@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-18-nubank-whatsapp-collections",
+  "publishedAt": "2026-12-18T07:10:00+07:00",
+  "section": "banking",
+  "company": "Nubank",
+  "headline": "According to Nubank's investor presentation, its WhatsApp collections service has a higher NPS than agencies",
+  "body": "According to its investor presentation, Nubank's AI-powered WhatsApp collections service achieved a transactional net promoter score of 76 at its investor day, 14 points higher than collection agencies. Within a year, the broader strategy brought 25% more personal loan balances and 17% more credit card balances current, compared with 2025. Emilia Lopez, Nubank's global general manager of credit cards and collections, said the voice AI service scored 61, one point below the agencies.",
+  "note": "The figures come from Nubank's own investor presentation, and its collections model has moved from rule-based decisions to a net present value model.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/nubanks-ai-outscores-debt-collectors-on-whatsapp/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Nubank put numbers on the strategy at its Dec. 8 investor day ."
+    },
+    {
+      "source": 0,
+      "text": "Its AI-powered WhatsApp collections service achieved a transactional net promoter score (NPS) of 76, 14 points higher than that of collection agencies, according to its investor presentation ."
+    },
+    {
+      "source": 0,
+      "text": "The broader strategy brought 25% more personal loan balances and 17% more credit card balances current within a year, compared with 2025, the same presentation shows."
+    },
+    {
+      "source": 0,
+      "text": "Emilia Lopez , Nubank’s global general manager of credit cards and collections, said ."
+    },
+    {
+      "source": 0,
+      "text": "The voice AI service scored 61, one point below collection agencies, she said."
+    },
+    {
+      "source": 0,
+      "text": "Lopez said collections decisions were once rule-based and now run on a net present value model, which weighs the revenue and costs of each decision over time."
+    }
+  ]
+}
