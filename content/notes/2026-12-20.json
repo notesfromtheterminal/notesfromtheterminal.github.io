@@ -12,7 +12,7 @@
   "body": [
     {
       "head": "A bank counts the defense bill",
-      "text": "Bank of America is \"spending about $1 on every three defending ourselves,\" CEO Brian Moynihan said this week, adding that it is \"not the greatest business model.\" We usually talk about AI as something a bank buys, and this is a reminder that some of the spending goes to protecting the bank from what AI makes possible for others.",
+      "text": "Bank of America is \"spending about $1 on every three defending ourselves,\" CEO Brian Moynihan said this week, adding that it is \"not the greatest business model.\" We usually talk about AI as something a bank buys, and this is a reminder that the bill also includes defending against it.",
       "support": [
         "Bank of America is “spending about $1 on every three defending ourselves,” CEO Brian Moynihan said this week, adding that’s “not the greatest business model.”"
       ]
@@ -36,8 +36,8 @@
       ]
     },
     {
-      "head": "Labs start drawing boundaries",
-      "text": "Starting with the next Opus model, Anthropic's Claude will block research requests related to pretraining, the first phase of training a large language model. The restrictions do not apply to traditional machine learning outside of language models, such as fraud detection, and Anthropic accepts that its filters will sometimes block legitimate or unrelated work by mistake. In Anthropic's apps, the system switches to an older Claude model when it blocks a request, and that fallback is worth knowing about for any team building on these models.",
+      "head": "Anthropic starts drawing boundaries",
+      "text": "Starting with the next Opus model, Anthropic's Claude will block research requests related to pretraining, the first phase of training a large language model. The restrictions do not apply to traditional machine learning outside of language models, such as fraud detection, and Anthropic accepts that its filters will sometimes block legitimate or entirely unrelated work by mistake. In Anthropic's apps, the system switches to an older Claude model when it blocks a request.",
       "support": [
         "Starting with the next Opus model, Claude will block research requests related to pretraining, the first phase of training a large language model.",
         "They don't apply to general programming tasks or traditional machine learning outside of language models, such as financial modeling, recommendation systems, or fraud detection.",
@@ -47,7 +47,7 @@
     },
     {
       "head": "One question to take away",
-      "text": "Each of these stories adds a line to the budget or a limit to the plan, and none of them is about compute. Where in your own work would a defense cost, a fee or a usage limit show up first?"
+      "text": "Each of these stories adds a line to the budget or a limit to the plan. Where in your own work would a defense cost, a fee or a usage limit show up first?"
     }
   ],
   "suggestion": "A line on how your own clients ask about AI spending, or about who pays when an agent buys on their behalf, would fit at the end of the last section."
