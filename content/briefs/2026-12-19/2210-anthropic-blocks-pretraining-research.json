@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-19-anthropic-blocks-pretraining-research",
+  "publishedAt": "2026-12-19T22:10:00+07:00",
+  "section": "models",
+  "company": "Anthropic",
+  "headline": "Anthropic will block Claude requests on language model pretraining from its next Opus model",
+  "body": "Starting with the next Opus model, Claude will block research requests related to pretraining, the first phase of training a large language model. The restrictions do not apply to traditional machine learning outside of language models, such as fraud detection, and they do not apply to Anthropic's own research, The Decoder reports. Anthropic accepts that its filters will sometimes block legitimate or entirely unrelated work by mistake.",
+  "note": "Banks building fraud or credit models sit outside the block as Anthropic describes it, but teams that mix model development with other work may want to test their prompts against the fallback behavior.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Starting with the next Opus model, Claude will block research requests related to pretraining, the first phase of training a large language model." },
+    { "source": 0, "text": "They don't apply to general programming tasks or traditional machine learning outside of language models, such as financial modeling, recommendation systems, or fraud detection." },
+    { "source": 0, "text": "The restrictions don't apply to Anthropic's own research." },
+    { "source": 0, "text": "Anthropic accepts that its filters will sometimes block legitimate or entirely unrelated work by mistake, though it plans to make them more accurate." },
+    { "source": 0, "text": "In Anthropic's apps, the system automatically switches to an older Claude model when it blocks a request." }
+  ]
+}

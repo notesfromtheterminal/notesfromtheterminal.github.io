@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-19-deepmind-nanda-resigns-safety-warning",
+  "publishedAt": "2026-12-19T22:10:00+07:00",
+  "section": "models",
+  "company": "Google DeepMind",
+  "headline": "Google Deepmind interpretability head Neel Nanda resigns, warns safety research can't keep pace",
+  "body": "Neel Nanda, the longtime head of Google Deepmind's interpretability team, announced his resignation in a series of posts on X, saying safety research can't keep pace with AI development. Nanda writes that he guesses there are \"3-12 months of safety via reading the chain-of-thought left.\"",
+  "note": "Banks that deploy AI agents may want to ask vendors how they monitor model reasoning, since Nanda says that kind of monitoring is losing effectiveness as models reason more internally.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Neel Nanda, the longtime head of Google Deepmind's interpretability team, has announced his resignation, warning that AI development is moving so fast we could lose control of the technology." },
+    { "source": 0, "text": "In a series of posts on X , Nanda says he resigned because safety research can't keep pace with AI development." },
+    { "source": 0, "text": "\"I’d guess we have 3-12 months of safety via reading the chain-of-thought left,\" Nanda writes." },
+    { "source": 0, "text": "But that kind of monitoring is quickly losing its effectiveness as smarter models do more of their reasoning internally." }
+  ]
+}
