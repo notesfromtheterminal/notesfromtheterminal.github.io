@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-20-openai-study-codex-research-design-decisions",
+  "publishedAt": "2026-12-20T03:08:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "headline": "OpenAI study says Codex made more research design decisions than in April",
+  "body": "According to a new OpenAI study of its own research teams, Codex made 16 times as many design decisions in November as in April. Codex mentioned just under half of its more consequential design decisions in its final messages to researchers. OpenAI also quizzed 94 researchers, who got 51 percent right when they did answer, compared with 33 percent for random guessing.",
+  "note": "Agents are taking on more of the research work, and the people checking them only partly keep up. OpenAI says it wants humans kept in control.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "AI agents at OpenAI are making more decisions about research design, and the researchers overseeing them are struggling to keep track."
+    },
+    {
+      "source": 0,
+      "text": "In November, OpenAI's Codex coding agent made 16 times as many design decisions as it did in April, according to a new OpenAI study of its own research teams."
+    },
+    {
+      "source": 0,
+      "text": "Codex mentioned just under half of its more consequential design decisions in its final messages to researchers."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI also quizzed 94 researchers about what had happened in their own Codex sessions."
+    },
+    {
+      "source": 0,
+      "text": "But when they did answer, they got just 51 percent right, compared with 33 percent for random guessing."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI says human judgment remains important for costly training runs and safety, and that it wants to keep humans in control."
+    }
+  ]
+}

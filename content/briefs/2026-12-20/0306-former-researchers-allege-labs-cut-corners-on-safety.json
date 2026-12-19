@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-20-former-researchers-allege-labs-cut-corners-on-safety",
+  "publishedAt": "2026-12-20T03:06:00+07:00",
+  "section": "rules",
+  "tags": [
+    "models"
+  ],
+  "star": false,
+  "headline": "Former OpenAI and Anthropic researchers allege the labs cut corners on safety",
+  "body": "Sworn declarations from former researchers allege that OpenAI and Anthropic cut corners on safety under competitive pressure. TechCrunch reports the statements were filed in a lawsuit brought by four US state attorneys general, and the plaintiffs are seeking independent safety reviews before either company releases new frontier models. Anthropic disputed the allegations.",
+  "note": "The claims are untested. They come from former staff, and the plaintiffs want independent reviews before any frontier release.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Sworn declarations from former researchers allege that OpenAI and Anthropic cut corners on safety under competitive pressure."
+    },
+    {
+      "source": 0,
+      "text": "The statements were filed Wednesday in a lawsuit brought against both companies by four US state attorneys general and offer a rare look inside their decision-making, TechCrunch reports"
+    },
+    {
+      "source": 0,
+      "text": "The plaintiffs are seeking independent safety reviews before either company releases new frontier models."
+    },
+    {
+      "source": 0,
+      "text": "Anthropic disputed the allegations but said it supports government oversight and external audits"
+    }
+  ]
+}
