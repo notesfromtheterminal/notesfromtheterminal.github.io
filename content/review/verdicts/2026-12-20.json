@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-20",
+  "commit": "f99410b6669ebc23617032b4888a5b506a34efa9",
+  "verdict": "APPROVED",
+  "at": "2026-12-19T16:48:06.563Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 1: note said \"some of the spending goes to protecting the bank from what AI makes possible for others\". Source: \"AI delivers, but defending against it costs\" and \"spending about $1 on every three defending ourselves\". Who AI empowers is not in the source. New: \"the bill also includes defending against it.\"\n2. Section 4: note said \"legitimate or unrelated work\". Source: \"legitimate or entirely unrelated work\". Restored \"entirely\".\n3. Section 4: note said the fallback \"is worth knowing about for any team building on these models\". Source: the switch to an older model is in Anthropic's apps; API developers can opt in. Claim for teams building is not supported. Cut the clause.\n4. Section 4 subheading: \"Labs start drawing boundaries\" rests on one lab. New: \"Anthropic starts drawing boundaries\".\n5. Section 5: note said \"none of them is about compute\". Sources make no such claim (the Anthropic source discusses compute multipliers). Cut the clause."
+}
