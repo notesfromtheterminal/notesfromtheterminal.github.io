@@ -1,0 +1,15 @@
+{
+  "id": "2026-12-19-openai-gpt-live-1-2-live-video",
+  "publishedAt": "2026-12-19T07:05:00+07:00",
+  "section": "models",
+  "company": "OpenAI",
+  "headline": "OpenAI introduced GPT-Live-1.2, a voice model that processes live video",
+  "body": "OpenAI has introduced GPT-Live-1.2, a voice model that replaces the discontinued Advanced Voice Mode. OpenAI says GPT-Live-1.2 beat or tied every other model it tested on four of five video benchmarks. OpenAI says the camera stays off unless you explicitly enable live video.",
+  "note": "A voice model that watches a shared screen raises a practical question for banks: what a customer's screen shows once the assistant can see it. The camera-off default is the first detail a compliance team would check.",
+  "sources": [{ "name": "The Decoder", "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/" }],
+  "evidence": [
+    { "source": 0, "text": "OpenAI has introduced GPT-Live-1.2, a new voice model that natively processes live video and replaces the discontinued Advanced Voice Mode." },
+    { "source": 0, "text": "OpenAI says GPT-Live-1.2 beat or tied every other model it tested on four of five video benchmarks and beat all the others outright on four of five voice benchmarks." },
+    { "source": 0, "text": "OpenAI says the camera stays off unless you explicitly enable live video." }
+  ]
+}
