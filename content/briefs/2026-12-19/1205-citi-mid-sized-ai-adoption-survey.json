@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-19-citi-mid-sized-ai-adoption-survey",
+  "publishedAt": "2026-12-19T12:05:00+07:00",
+  "section": "banking",
+  "company": "Citi Commercial Bank",
+  "headline": "Citi survey: AI adoption runs from 74% in digital and technology to under 7% in trade",
+  "body": "Citi Commercial Bank says 44% of respondents are using AI now, and another 28% have concrete plans. Adoption runs from 74% in digital and technology to under 7% in trade and distribution, and 84% of users point to efficiency while 32% use it in relation to customers.",
+  "note": "Citi's own read is that the majority of companies have yet to bring AI close to their customers, which it sees as where the next wave of value and deals will be created.",
+  "figure": {
+    "value": "44%",
+    "label": "of mid-sized companies using AI now"
+  },
+  "sources": [
+    {
+      "name": "Citi Commercial Bank",
+      "url": "https://www.citibank.com/commercialbank/sa/26-2FF68CDE-survey/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "In the first half of 2026, Citi Commercial Bank asked their clients around the globe how they see the world and how they are navigating it."
+    },
+    {
+      "source": 0,
+      "text": "We asked the leaders of mid-sized companies around the globe to tell us, candidly and anonymously, how they are navigating the world and their intentions."
+    },
+    {
+      "source": 0,
+      "text": "44% of respondents are using AI now, another 28% have concrete plans."
+    },
+    {
+      "source": 0,
+      "text": "But adoption runs from 74% in digital and technology to under 7% in trade and distribution."
+    },
+    {
+      "source": 0,
+      "text": "AI is primarily a cost tool, 84% of users point to efficiency against 32% using it in relation to customers."
+    },
+    {
+      "source": 0,
+      "text": "While this survey shows the majority of companies have yet to bring AI close to their customers, that is where the next wave of value, and the next wave of deals will be created."
+    }
+  ],
+  "wire": [
+    "8a7e696a0356"
+  ]
+}
