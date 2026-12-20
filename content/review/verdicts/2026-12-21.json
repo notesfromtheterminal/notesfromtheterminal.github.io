@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-21",
+  "commit": "a0e6509933bfead63090d9cd89c6c98ec93cce5c",
+  "verdict": "APPROVED",
+  "at": "2026-12-20T16:48:08.504Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section \"Overseers losing track of agents\". Note's old words: \"when 94 of them were quizzed about their own Codex sessions and did answer, they got 51 percent right\". Source (The Decoder): \"On the decisions rated most important, they answered 'not sure' only 9 percent of the time. But when they did answer, they got just 51 percent right\". The 51 percent applies to the decisions rated most important, not to all questions. New words: \"...and did answer on the decisions rated most important, they got 51 percent right\"."
+}
