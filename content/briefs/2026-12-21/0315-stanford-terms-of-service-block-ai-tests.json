@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-21-stanford-terms-of-service-block-ai-tests",
+  "publishedAt": "2026-12-21T03:15:00+07:00",
+  "section": "models",
+  "tags": [
+    "rules"
+  ],
+  "star": false,
+  "headline": "Stanford researchers find clauses that could limit independent AI testing",
+  "body": "Stanford University researchers analyzed 30,003 current terms of service and licensing agreements from AI and software companies, other tech firms and providers in other industries. In 1,538 of the current documents, they found clauses that could make independent quality and safety testing harder or restrict publication of the results.",
+  "note": "Banks that buy AI tools may need to read the contract terms as closely as the model's test results. The Decoder says the report points to terms of service as a separate obstacle to independent evaluation.",
+  "figure": {
+    "value": "1,538",
+    "label": "of 30,003 current agreements with clauses that could limit testing"
+  },
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Stanford University researchers analyzed 30,003 current terms of service and licensing agreements from AI and software companies, other tech firms, and providers in other industries."
+    },
+    {
+      "source": 0,
+      "text": "In 1,538 of the current documents, they found clauses that could make independent quality and safety testing harder or restrict publication of the results."
+    },
+    {
+      "source": 0,
+      "text": "The report points to a different obstacle: Even when researchers use software as intended, the terms of service often limit their ability to evaluate it independently."
+    }
+  ]
+}

@@ -1,6 +1,0 @@
-{
-  "kind": "CORRECTION",
-  "subject": "2026-12-20-openai-study-codex-research-design-decisions",
-  "at": "2026-12-20T16:48:13.537Z",
-  "text": "Brief says: \"OpenAI also quizzed 94 researchers, who got 51 percent right when they did answer, compared with 33 percent for random guessing.\"\nSource says: \"On the decisions rated most important, they answered \"not sure\" only 9 percent of the time. But when they did answer, they got just 51 percent right, compared with 33 percent for random guessing.\"\nSuggested fix: Say the 51 percent figure is for the decisions rated most important, e.g. \"who got 51 percent right on the decisions rated most important when they did answer\"."
-}

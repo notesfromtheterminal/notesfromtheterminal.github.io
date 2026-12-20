@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-21-openai-models-etched-chip-code",
+  "publishedAt": "2026-12-21T03:15:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "OpenAI",
+  "headline": "OpenAI says its models built code for Etched hardware in 28 hours",
+  "body": "OpenAI says its models built a compute kernel for the Kimi K3 language model for Etched hardware in 28 hours, using technical documentation that was not part of their training data. According to OpenAI, the code reached 97 percent of the estimated performance ceiling for that single operation.",
+  "note": "The Decoder reads the result as the feedback loop Anthropic has warned about, with AI speeding up work on AI itself.",
+  "figure": {
+    "value": "97%",
+    "label": "of the estimated performance ceiling for one operation, per OpenAI"
+  },
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "OpenAI says that, working with Etched, its models built a compute kernel for the Kimi K3 language model in 28 hours."
+    },
+    {
+      "source": 0,
+      "text": "To accomplish it, they relied on technical documentation for Etched's hardware that wasn't part of their training data."
+    },
+    {
+      "source": 0,
+      "text": "According to OpenAI, the resulting code reached 97 percent of the estimated performance ceiling for that single operation."
+    },
+    {
+      "source": 0,
+      "text": "The results illustrate the feedback loop Anthropic has warned about: AI is speeding up work on AI itself."
+    }
+  ]
+}

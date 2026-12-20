@@ -5,7 +5,7 @@
   "tags": [],
   "star": false,
   "headline": "OpenAI study says Codex made more research design decisions than in April",
-  "body": "According to a new OpenAI study of its own research teams, Codex made 16 times as many design decisions in November as in April. Codex mentioned just under half of its more consequential design decisions in its final messages to researchers. OpenAI also quizzed 94 researchers, who got 51 percent right when they did answer, compared with 33 percent for random guessing.",
+  "body": "According to a new OpenAI study of its own research teams, Codex made 16 times as many design decisions in November as in April. Codex mentioned just under half of its more consequential design decisions in its final messages to researchers. OpenAI also quizzed 94 researchers. On the decisions rated most important, they answered \"not sure\" only 9 percent of the time, and when they did answer, they got just 51 percent right, compared with 33 percent for random guessing.",
   "note": "Agents are taking on more of the research work, and the people checking them only partly keep up. OpenAI says it wants humans kept in control.",
   "sources": [
     {
@@ -32,11 +32,17 @@
     },
     {
       "source": 0,
+      "text": "On the decisions rated most important, they answered \"not sure\" only 9 percent of the time."
+    },
+    {
+      "source": 0,
       "text": "But when they did answer, they got just 51 percent right, compared with 33 percent for random guessing."
     },
     {
       "source": 0,
       "text": "OpenAI says human judgment remains important for costly training runs and safety, and that it wants to keep humans in control."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-21T03:12:00+07:00",
+  "correction": "An earlier version said 94 researchers got 51 percent right. The 51 percent applies only to the decisions rated most important, and the body now says so."
 }

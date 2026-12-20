@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-21-lenders-openai-three-year-loans",
+  "publishedAt": "2026-12-21T03:15:00+07:00",
+  "section": "deals",
+  "tags": [
+    "banking"
+  ],
+  "star": true,
+  "company": "OpenAI",
+  "headline": "Lenders push OpenAI for three-year loans, the Financial Times reports",
+  "body": "Lenders are pushing for loans to OpenAI that come due in three years instead of five, the Financial Times reports, citing people familiar with the matter. Private lenders also want OpenAI to repay its debts in full by the time its leases expire.",
+  "note": "Without a major agency rating, OpenAI cannot issue corporate bonds and relies on pricier loans, so lender terms are becoming a test of how AI labs fund their compute. The Information reports OpenAI is expected to burn through $45 billion in 2026 and another $40 billion in 2027.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Lenders are demanding tougher terms on new financing for OpenAI."
+    },
+    {
+      "source": 0,
+      "text": "In ongoing talks, lenders are pushing for loans that come due in just three years instead of the usual five, the Financial Times reports, citing people familiar with the matter."
+    },
+    {
+      "source": 0,
+      "text": "Private lenders also want OpenAI to repay its debts in full by the time its leases expire."
+    },
+    {
+      "source": 0,
+      "text": "Without a credit rating from one of the major agencies, OpenAI can't issue corporate bonds and has to rely on more expensive loans."
+    },
+    {
+      "source": 0,
+      "text": "The Information reports that OpenAI is expected to burn through $45 billion in 2026 and another $40 billion in 2027."
+    }
+  ]
+}
