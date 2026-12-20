@@ -12,7 +12,7 @@
   "body": [
     {
       "head": "Overseers losing track of agents",
-      "text": "OpenAI looked at its own research teams and found that Codex, its coding agent, made 16 times as many design decisions in November as in April. The researchers overseeing it are struggling to keep track: when 94 of them were quizzed about their own Codex sessions and did answer, they got 51 percent right, compared with 33 percent for random guessing.",
+      "text": "OpenAI looked at its own research teams and found that Codex, its coding agent, made 16 times as many design decisions in November as in April. The researchers overseeing it are struggling to keep track: when 94 of them were quizzed about their own Codex sessions and did answer on the decisions rated most important, they got 51 percent right, compared with 33 percent for random guessing.",
       "support": [
         "AI agents at OpenAI are making more decisions about research design, and the researchers overseeing them are struggling to keep track.",
         "In November, OpenAI's Codex coding agent made 16 times as many design decisions as it did in April, according to a new OpenAI study of its own research teams.",
