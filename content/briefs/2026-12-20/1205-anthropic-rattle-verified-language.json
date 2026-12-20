@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-20-anthropic-rattle-verified-language",
+  "publishedAt": "2026-12-20T12:05:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "Anthropic",
+  "headline": "Anthropic releases Rattle, a research-preview language for formally verified code",
+  "body": "Anthropic has released Rattle, a programming language that lets developers prove their code correct down to the machine code that runs. Anthropic calls it a research preview and says it is not security audited and should not be used for deployment. It aims for debug builds 10x faster than Rust's.",
+  "note": "Anthropic believes formal verification matters once LLMs write most code. For finance teams it signals where verification research is heading; adopting it is premature.",
+  "sources": [
+    {
+      "name": "GitHub (anthropics/rattle)",
+      "url": "https://github.com/anthropics/rattle"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 1,
+      "text": "Anthropic has released Rattle, a Rust-inspired programming language that lets developers mathematically prove their code is correct, all the way down to the machine code that actually runs."
+    },
+    {
+      "source": 0,
+      "text": "Research preview. Not maintained and not accepting contributions."
+    },
+    {
+      "source": 0,
+      "text": "Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code."
+    },
+    {
+      "source": 0,
+      "text": "Fast compilation : Rattle aims for 10x faster debug builds than Rust and fast incremental builds, with less than 100ms from an edit to a binary in incremental mode."
+    },
+    {
+      "source": 0,
+      "text": "We believe formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code."
+    }
+  ]
+}
