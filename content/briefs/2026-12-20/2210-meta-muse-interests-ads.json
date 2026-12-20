@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-20-meta-muse-interests-ads",
+  "publishedAt": "2026-12-20T22:10:00+07:00",
+  "section": "models",
+  "company": "Meta",
+  "headline": "Meta connects its Muse agent to Instagram and Facebook for personalized ads",
+  "body": "Meta is connecting its Muse AI agent to Instagram and Facebook through a feature called Interests, which summarizes your interests and shopping preferences from your conversations. The Decoder reports that Meta plans to start showing personalized ads no earlier than March 31, and says Interests is on by default for new Muse users who have other profiles on their Meta account.",
+  "note": "Chat history is becoming an ad signal, so banks and lenders that deploy assistants on top of consumer platforms should check what those platforms do with the conversations.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Meta is connecting its Muse AI agent to Instagram and Facebook to personalize content and ads." },
+    { "source": 0, "text": "With a new feature called Interests , Muse summarizes your interests and shopping preferences based on your conversations and shares that summary with other profiles on the same Meta account." },
+    { "source": 0, "text": "The company plans to start showing personalized ads no earlier than March 31." },
+    { "source": 0, "text": "Meta describes Interests as optional, but it turns the feature on by default for new Muse users who have other profiles on their Meta account." }
+  ]
+}

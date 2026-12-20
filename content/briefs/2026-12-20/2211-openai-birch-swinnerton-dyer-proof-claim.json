@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-20-openai-birch-swinnerton-dyer-proof-claim",
+  "publishedAt": "2026-12-20T22:11:00+07:00",
+  "section": "models",
+  "company": "OpenAI",
+  "headline": "OpenAI claims an internal model proposed a proof of a Millennium Prize problem",
+  "body": "OpenAI says one of its internal AI models has proposed a solution to the Birch and Swinnerton-Dyer conjecture, which has remained unsolved for more than 60 years. OpenAI says it published a Lean formalization and a natural-language proof on GitHub, and the natural-language proof hasn't yet been peer-reviewed, The Decoder reports.",
+  "note": "The claim has not been peer-reviewed, so it is a capability signal to watch, and nobody should rely on it yet.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "OpenAI claims to have solved another Millennium Prize Problem."
+    },
+    {
+      "source": 0,
+      "text": "According to the company, one of its internal AI models has proposed a solution to the Birch and Swinnerton-Dyer conjecture , one of seven problems that each carry a $1 million prize from the Clay Mathematics Institute."
+    },
+    {
+      "source": 0,
+      "text": "The conjecture has remained unsolved for more than 60 years."
+    },
+    {
+      "source": 0,
+      "text": "OpenAI says it's published two versions of the proof on GitHub : a formalization in Lean and a natural-language proof that hasn't yet been peer-reviewed."
+    }
+  ]
+}
