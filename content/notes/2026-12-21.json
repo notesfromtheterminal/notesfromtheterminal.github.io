@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-21",
+  "publishedAt": "2026-12-21T07:00:00+07:00",
+  "title": "Who checks the work when AI does more of it",
+  "dek": "OpenAI's own researchers struggle to track their agents, an unreviewed proof claim waits for scrutiny, and Woori Bank plans AI agents in lending and customer service.",
+  "lead": "2026-12-20-openai-study-codex-research-design-decisions",
+  "stories": [
+    "2026-12-20-openai-birch-swinnerton-dyer-proof-claim",
+    "2026-12-20-former-researchers-allege-labs-cut-corners-on-safety",
+    "2026-12-20-korea-banks-voluntary-retirement-ai"
+  ],
+  "body": [
+    {
+      "head": "Overseers losing track of agents",
+      "text": "OpenAI looked at its own research teams and found that Codex, its coding agent, made 16 times as many design decisions in November as in April. The researchers overseeing it are struggling to keep track: when 94 of them were quizzed about their own Codex sessions and did answer on the decisions rated most important, they got 51 percent right, compared with 33 percent for random guessing.",
+      "support": [
+        "AI agents at OpenAI are making more decisions about research design, and the researchers overseeing them are struggling to keep track.",
+        "In November, OpenAI's Codex coding agent made 16 times as many design decisions as it did in April, according to a new OpenAI study of its own research teams.",
+        "OpenAI also quizzed 94 researchers about what had happened in their own Codex sessions.",
+        "But when they did answer, they got just 51 percent right, compared with 33 percent for random guessing."
+      ]
+    },
+    {
+      "head": "A big claim still needs reviewers",
+      "text": "Meanwhile OpenAI claims to have solved another Millennium Prize Problem, and says it has published a Lean formalization and a natural-language proof on GitHub, though the natural-language proof hasn't yet been peer-reviewed. A claim that large is a reminder that checking is its own piece of work, and we can hold it as something to watch until reviewers have had their say.",
+      "support": [
+        "OpenAI claims to have solved another Millennium Prize Problem.",
+        "OpenAI says it's published two versions of the proof on GitHub : a formalization in Lean and a natural-language proof that hasn't yet been peer-reviewed."
+      ]
+    },
+    {
+      "head": "Outside review enters the courtroom",
+      "text": "Sworn declarations from former researchers allege that OpenAI and Anthropic cut corners on safety under competitive pressure, and the plaintiffs, four US state attorneys general, are seeking independent safety reviews before either company releases new frontier models. Anthropic disputed the allegations but said it supports government oversight and external audits.",
+      "support": [
+        "Sworn declarations from former researchers allege that OpenAI and Anthropic cut corners on safety under competitive pressure.",
+        "The statements were filed Wednesday in a lawsuit brought against both companies by four US state attorneys general and offer a rare look inside their decision-making, TechCrunch reports",
+        "The plaintiffs are seeking independent safety reviews before either company releases new frontier models.",
+        "Anthropic disputed the allegations but said it supports government oversight and external audits"
+      ]
+    },
+    {
+      "head": "Banks are adding agents too",
+      "text": "In Korea, 2,470 employees left the five major banks through voluntary retirement in 2025, up 24.3 percent from 1,987 in 2024, and Woori Bank plans to introduce AI agents across five areas, including corporate lending and customer service, by early next year. The bank expects the technology to speed up work processes by 30 percent. For anyone in lending or operations, the practical question is who will review what those agents decide.",
+      "support": [
+        "According to industry data, a total of 2,470 employees left the country's five major banks through voluntary retirement in 2025, up 24.3 percent from 1,987 in 2024.",
+        "Woori Bank also plans to introduce AI agents across five areas, including corporate lending and customer service, by early next year.",
+        "The bank expects the technology to speed up work processes by 30 percent."
+      ]
+    },
+    {
+      "head": "One thing to watch",
+      "text": "In our own teams, where would a person sign off on an agent's work, and how would we know they understood it? That is worth writing down before the agents arrive."
+    }
+  ],
+  "suggestion": "A line on how your own clients ask who reviews an AI agent's decisions would fit at the end of the last section."
+}
