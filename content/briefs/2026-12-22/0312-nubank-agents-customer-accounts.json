@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-22-nubank-agents-customer-accounts",
+  "publishedAt": "2026-12-22T03:12:00+07:00",
+  "section": "banking",
+  "tags": ["payments"],
+  "star": true,
+  "company": "Nubank",
+  "headline": "Nubank lets outside AI assistants into its customers’ accounts",
+  "body": "Nubank, which serves 65% of Brazil's adults, lets customers connect AI platforms such as ChatGPT to check their financial information and prepare Pix payments. Customers choose what the assistant can do, set limits and approve every payment, PYMNTS reports. JPMorgan Chase and Citi block outside agents from customer accounts, though JPMorgan is beginning to open up through partnerships such as ChatGPT Wallet.",
+  "note": "The open question for banks is how much account access an outside assistant should get. Nubank keeps the final step with the customer, while the biggest U.S. banks want to keep outside agents out, at least for now.",
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/news/banking/2026/nubank-lets-ai-agents-into-customer-accounts-as-us-banks-hold-back/" }
+  ],
+  "figure": { "value": "65%", "label": "share of Brazil's adults that Nubank serves" },
+  "evidence": [
+    { "source": 0, "text": "Nubank , the neobank that serves 65% of Brazil’s adults, is letting outside artificial intelligence (AI) assistants into its customers’ accounts." },
+    { "source": 0, "text": "The biggest U.S. banks want to keep them out, at least for now." },
+    { "source": 0, "text": "Nubank launched Nubank for Agents on Dec. 14, letting customers connect AI platforms such as ChatGPT to their accounts to check their financial information and prepare Pix instant payments at participating merchants." },
+    { "source": 0, "text": "Customers choose what the assistant can do, set limits and approve every payment." },
+    { "source": 0, "text": "The customer still approves every payment, and the money moves from their Nubank account over Pix." },
+    { "source": 0, "text": "JPMorgan Chase and Citi block outside agents from customer accounts, though JPMorgan is beginning to open up through partnerships such as ChatGPT Wallet." }
+  ]
+}

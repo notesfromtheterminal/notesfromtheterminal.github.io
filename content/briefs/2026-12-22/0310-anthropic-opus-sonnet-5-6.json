@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-22-anthropic-opus-sonnet-5-6",
+  "publishedAt": "2026-12-22T03:10:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "Anthropic",
+  "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at the same prices",
+  "body": "Anthropic says Opus 5.6 is a substantial improvement on Opus 5.5 and costs the same. Opus 5.6 is priced at $4 per million input tokens and $20 per million output tokens, and Sonnet 5.6 at $2 and $10. Opus 5.6 also has a new classifier that blocks research on pretraining large language models, and Anthropic's estimate is that fewer than 0.1% of sessions will trigger it.",
+  "note": "For finance teams that buy by the token, the price stayed flat while the models improved. The pretraining classifier shows the other side of that trade: some research work now goes to an older model.",
+  "sources": [
+    { "name": "Anthropic", "url": "https://www.anthropic.com/news/claude-opus-5-6" },
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html" }
+  ],
+  "figure": { "value": "$4", "label": "Opus 5.6 price per million input tokens" },
+  "table": {
+    "title": "Claude Platform prices, USD per 1M tokens",
+    "columns": ["Model", "Input", "Output"],
+    "rows": [
+      ["Opus 5.6", "$4", "$20"],
+      ["Sonnet 5.6", "$2", "$10"]
+    ],
+    "source": 0
+  },
+  "evidence": [
+    { "source": 0, "text": "We’re launching Opus 5.6 and Sonnet 5.6: two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas." },
+    { "source": 0, "text": "Claude Opus 5.6 is a substantial improvement on Claude Opus 5.5 and is available at the same price." },
+    { "source": 0, "text": "Claude Sonnet 5.6 also shows greatly improved intelligence compared with Claude Sonnet 5.5 and is priced the same per token." },
+    { "source": 0, "text": "We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models." },
+    { "source": 0, "text": "Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions, and we continue to work on reducing false positives), and reroute the request to Opus 5.5 instead." },
+    { "source": 0, "text": "Claude Platform: Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens." },
+    { "source": 1, "text": "Anthropic on Monday introduced two new artificial intelligence models, Claude Opus 5.6 and Claude Sonnet 5.6, and announced that it will double usage limits over the holidays." }
+  ]
+}

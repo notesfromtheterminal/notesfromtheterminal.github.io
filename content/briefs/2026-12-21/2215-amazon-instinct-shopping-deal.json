@@ -10,7 +10,7 @@
   "note": "Agentic commerce here means an agent that finds the product but the purchase is completed on Amazon's site or app. CNBC says some other retailers also let bots browse but not check out.",
   "sources": [{ "name": "CNBC", "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html" }],
   "evidence": [
-    { "source": 0, "text": "Amazon on Monday announced an AI shopping partnership with startup Instinct , marking a major reversal for the e-commerce giant, which has restricted all external AI agents from accessing its site." },
+    { "source": 0, "text": "Amazon on Monday announced an artificial intelligence shopping partnership with startup Instinct , marking a major reversal for the e-commerce giant, which has restricted all external AI agents from accessing its site." },
     { "source": 0, "text": "Instinct will immediately begin surfacing shopping recommendations from Amazon's Alexa AI in its app and text-based agent tool, the companies said ." },
     { "source": 0, "text": "The integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase." },
     { "source": 0, "text": "Retailers like Walmart , Best Buy and Sephora have embraced AI agents to varying degrees. Some of them allow bots to browse but not check out, while others have given them free roam of their sites." }
