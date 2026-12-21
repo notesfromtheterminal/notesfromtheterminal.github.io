@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-21-openai-voyager-gpt-ada",
+  "publishedAt": "2026-12-21T22:16:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "OpenAI",
+  "headline": "OpenAI introduces Voyager, a partner program with GPT-Ada first",
+  "body": "OpenAI introduced Voyager, a program that brings companies and research organizations closer to the AI frontier. The first model available through it is GPT-Ada. OpenAI says GPT-Ada scores 37.1 in persistent mode on the chip design portion of SemiAnalysis' GDPx benchmark, against 15.6 for Claude Fable 5.2.",
+  "note": "Access is by invitation to partners, and OpenAI says it will use what it learns to advance the models it makes available to everyone.",
+  "sources": [{ "name": "OpenAI", "url": "https://openai.com/index/voyager" }],
+  "evidence": [
+    { "source": 0, "text": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier." },
+    { "source": 0, "text": "The first model we’re making available through Voyager is GPT-Ada ." },
+    { "source": 0, "text": "GPT-Ada scores 37.1 in persistent mode, more than twice Claude Fable 5.2’s score of 15.6 ." },
+    { "source": 0, "text": "We also evaluated our model on the chip design portion of GDPx ⁠ (opens in a new window) , a benchmark developed by SemiAnalysis measuring whether AI can identify design flaws, improve performance within tight limits on power consumption and chip area, and optimize a chip’s physical layout." },
+    { "source": 0, "text": "Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can." },
+    { "source": 0, "text": "If your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ ." }
+  ]
+}
