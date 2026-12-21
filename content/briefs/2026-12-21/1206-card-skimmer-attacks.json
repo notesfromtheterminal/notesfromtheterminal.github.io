@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-21-card-skimmer-attacks-ecommerce-sites",
+  "publishedAt": "2026-12-21T12:06:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "headline": "InfoHawk says card skimmer attacks on eCommerce sites are growing",
+  "body": "InfoHawk looked at card-stealing incidents on more than 100 popular sites, including lowes.com, spectrum.com and vevor.com. On all three, payment card processing files were altered to steal card details as soon as customers provide them, and the three sites had 77 million visitors last month.",
+  "note": "The study points at checkout code and third-party vendors as the weak spots, which is where merchant fraud controls would need to reach.",
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/cybersecurity/2026/credit-card-skimmer-attacks-make-ai-powered-comeback/" }
+  ],
+  "wire": ["b26f0e2a54f3"],
+  "evidence": [
+    { "source": 0, "text": "New research shows credit card skimmer attacks on eCommerce sites making a comeback." },
+    { "source": 0, "text": "The study, from security company InfoHawk flagged in a report Friday (Dec. 18) by Ars Technica, looked at card-stealing incidents in more than 100 popular cites, including lowes.com , spectrum.com , and vevor.com ." },
+    { "source": 0, "text": "The research found that payment card processing files on all three sites — which saw 77 million visitors in total last month — were altered to include code that steals credit card details, or loads code to do so, as soon as customers provide them." },
+    { "source": 0, "text": "\u201cAI makes your weakest vendor easier to find,\u201d the report said." },
+    { "source": 0, "text": "While we have no direct evidence that AI was used here, the variety of routes we have found is consistent with this hypothesis." },
+    { "source": 0, "text": "\u201cWe believe these attacks are growing because weak points have become cheaper to find, one attack can reach many sites at once, and the access they need is a risk the whole industry has come to treat as normal,\u201d the report said." }
+  ]
+}

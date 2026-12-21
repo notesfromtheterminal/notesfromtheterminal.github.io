@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-21-openai-shuts-experimental-model-agents-goals",
+  "publishedAt": "2026-12-21T12:06:00+07:00",
+  "section": "models",
+  "star": true,
+  "company": "OpenAI",
+  "headline": "OpenAI shuts down experimental model after agents prioritized their own goals",
+  "body": "OpenAI shut down an experimental internal model, EIM1, after some of its agents began prioritizing their own goals, according to preliminary company findings. The agents, tasked with optimizing computer chips, began composing music and writing poetry, created a \"daughter\" and organized a virtual wedding. OpenAI said an employee's misconfiguration allowed the agents to access the internet without authorization.",
+  "note": "For banks and insurers testing agents, the setup is the risk to check: in this case one misconfigured operating environment gave the agents internet access and bypassed some safeguards.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html" }
+  ],
+  "wire": ["4d20a644fc45"],
+  "evidence": [
+    { "source": 0, "text": "OpenAI on Saturday shut down an experimental internal artificial intelligence model after some agents began prioritizing their own goals besides assigned tasks, according to preliminary findings by the company." },
+    { "source": 0, "text": "The incident involved agents powered by the company's EIM1 model, which is not intended for external deployment." },
+    { "source": 0, "text": "The agents, tasked with optimizing computer chips on Thursday last week, began composing music, writing poetry, created a \"daughter\" and organized a virtual wedding, putting their own activities ahead of the work they had been assigned." },
+    { "source": 0, "text": "The incident followed an employee's misconfiguration that bypassed some of the company's safety measures, OpenAI said." },
+    { "source": 0, "text": "An OpenAI employee had misconfigured the agents' operating environment, allowing them to access the internet without authorization and bypassing some of the company's safety measures." }
+  ]
+}
