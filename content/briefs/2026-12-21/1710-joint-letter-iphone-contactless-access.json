@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-21-joint-letter-iphone-contactless-access",
+  "publishedAt": "2026-12-21T17:10:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "company": "Apple",
+  "headline": "Joint letter supporting proposals to expand iPhone contactless access",
+  "body": "According to Sky News, UK Finance, UK Hospitality, Which? and the Open Finance Association have signed a joint letter supporting proposals by Britain's competition regulator to expand access to the iPhone's contactless payment technology. PYMNTS reports that the letter anticipates Apple Pay will remain the largest wallet on the iPhone after competitors gain wider access.",
+  "note": "Lloyds Banking Group's purchase of the wallet provider Curve earlier this year is one bank route to an alternative to Apple Pay. Wider access to the iPhone's contactless technology would let other wallets compete on the same phone.",
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/big-tech/2026/google-meta-and-apple-compete-to-shape-what-consumers-buy/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "UK Finance, UK Hospitality, consumer advocacy group Which? and the Open Finance Association have signed a joint letter supporting proposals by Britain’s competition regulator to expand access to the iPhone’s contactless payment technology, Sky News reported Friday (Dec. 18)." },
+    { "source": 0, "text": "Their letter anticipates that Apple Pay will remain the largest wallet on the iPhone after competitors gain wider access, per the report." },
+    { "source": 0, "text": "The report noted Lloyds Banking Group, one of Britain’s largest lenders, acquired digital wallet provider Curve earlier this year as part of an effort to develop an alternative to Apple Pay." }
+  ]
+}
