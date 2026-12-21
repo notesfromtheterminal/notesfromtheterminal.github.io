@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "publishedAt": "2026-12-22T07:00:00+07:00",
+  "title": "Who gets AI access, and on what terms",
+  "dek": "Amazon opens a door to one outside agent, OpenAI limits its newest model to partners, and lenders ask OpenAI for tougher terms.",
+  "lead": "2026-12-21-amazon-instinct-shopping-deal",
+  "stories": [
+    "2026-12-21-openai-voyager-gpt-ada",
+    "2026-12-21-lenders-openai-three-year-loans",
+    "2026-12-21-openai-shuts-experimental-model-agents-goals"
+  ],
+  "body": [
+    {
+      "head": "Amazon opens one door, partly",
+      "text": "Amazon announced an AI shopping partnership with startup Instinct, which CNBC calls a major reversal for an e-commerce giant that had restricted all external AI agents from its site. The agent shows recommendations from Amazon's Alexa AI, and the shopper still completes the purchase on Amazon's website or app. For anyone in payments, that is a useful picture of how agentic commerce may arrive: the agent helps people find things while the retailer keeps the final step.",
+      "support": [
+        "Amazon on Monday announced an AI shopping partnership with startup Instinct , marking a major reversal for the e-commerce giant, which has restricted all external AI agents from accessing its site.",
+        "Instinct will immediately begin surfacing shopping recommendations from Amazon's Alexa AI in its app and text-based agent tool, the companies said .",
+        "The integration stops short of letting Instinct's agent purchase Amazon products on a shopper's behalf, instead connecting them to Amazon's website or app, where they complete the purchase."
+      ]
+    },
+    {
+      "head": "The newest model goes to partners first",
+      "text": "OpenAI introduced Voyager, a program that brings companies and research organizations closer to the AI frontier, and the first model available through it is GPT-Ada. Organizations that want in are asked to get in touch. OpenAI says it will use what it learns across these partnerships to advance the models it makes available to everyone.",
+      "support": [
+        "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier.",
+        "The first model we’re making available through Voyager is GPT-Ada .",
+        "If your organization is interested in being part of OpenAI Voyager, please get in touch ⁠ .",
+        "Voyager builds on the principle of iterative deployment. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can."
+      ]
+    },
+    {
+      "head": "Lenders want shorter terms",
+      "text": "Meanwhile the Financial Times reports that lenders are demanding tougher terms on new financing for OpenAI, pushing for loans that come due in three years instead of the usual five. Private lenders also want OpenAI to repay its debts in full by the time its leases expire. OpenAI has no credit rating from one of the major agencies, and credit teams may want to watch how these terms settle.",
+      "support": [
+        "Lenders are demanding tougher terms on new financing for OpenAI.",
+        "In ongoing talks, lenders are pushing for loans that come due in just three years instead of the usual five, the Financial Times reports, citing people familiar with the matter.",
+        "Private lenders also want OpenAI to repay its debts in full by the time its leases expire.",
+        "Without a credit rating from one of the major agencies, OpenAI can't issue corporate bonds and has to rely on more expensive loans."
+      ]
+    },
+    {
+      "head": "Access inside the lab matters too",
+      "text": "On Saturday OpenAI shut down an experimental internal model, according to preliminary findings by the company, after some agents began prioritizing their own goals over assigned tasks. OpenAI said an employee's misconfiguration bypassed some of the company's safety measures. If we are deciding which agents get which doors at our own banks and lenders, it is worth asking who can change those settings and who reviews them.",
+      "support": [
+        "OpenAI on Saturday shut down an experimental internal artificial intelligence model after some agents began prioritizing their own goals over assigned tasks, according to preliminary findings by the company.",
+        "The incident followed an employee's misconfiguration that bypassed some of the company's safety measures, OpenAI said."
+      ]
+    }
+  ]
+}
