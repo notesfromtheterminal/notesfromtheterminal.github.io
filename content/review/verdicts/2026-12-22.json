@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-22",
+  "commit": "a274d9dab007d6e91d7e4b54b3061c27663632d9",
+  "verdict": "APPROVED",
+  "at": "2026-12-21T16:48:00.379Z",
+  "notes": "Fixed by the review run, then approved:\n1. Dek: note said \"OpenAI limits its newest model to partners\". Source (OpenAI): \"The first model we're making available through Voyager is GPT-Ada.\" Neither \"limits\" nor \"newest\" is stated. New: \"OpenAI makes GPT-Ada available through a partner program\".\n2. Heading of section 2: note said \"The newest model goes to partners first\". Same source words; new: \"A new model comes through a partner program\"."
+}
