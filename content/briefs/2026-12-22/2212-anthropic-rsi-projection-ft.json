@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-22-anthropic-rsi-projection-ft",
+  "publishedAt": "2026-12-22T22:12:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "Anthropic",
+  "headline": "Anthropic reportedly projects self-improving AI as soon as next summer",
+  "body": "Anthropic has said in internal documents that it expects recursive self-improvement to be able to develop models that can perform the equivalent of white collar work by mid-2027, the Financial Times reported on Tuesday, citing sources familiar with the targets.",
+  "note": "This is a report from sources the FT did not name, relayed by PYMNTS, and Anthropic's own words are not quoted. Read mid-2027 as a reported internal target.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-projects-self-improving-ai-will-arrive-next-summer/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Anthropic has reportedly projected that artificial intelligence (AI) capable of building and improving on itself will arrive as soon as next summer."
+    },
+    {
+      "source": 0,
+      "text": "The AI company has said in internal documents that it expects recursive self-improvement (RSI) to be able to develop models that can perform the equivalent of white collar work by mid-2027, the Financial Times reported Tuesday (Dec. 22), citing sources familiar with the targets."
+    }
+  ]
+}

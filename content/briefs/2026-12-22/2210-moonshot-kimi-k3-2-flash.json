@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-22-moonshot-kimi-k3-2-flash",
+  "publishedAt": "2026-12-22T22:10:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "Moonshot",
+  "headline": "Moonshot unveils Kimi K3.2 Flash, a small model built for speed and low cost",
+  "body": "Moonshot unveiled Kimi K3.2 Flash, a small language model built for speed and low cost, and plans to charge $0.30 per million input tokens and $1.20 per million output tokens. According to Artificial Analysis, it scored 43 points on its Intelligence Index, tying Kimi K3.1 Pro, but generates an average of 277,000 output tokens per task.",
+  "note": "Per-token prices are only part of the bill when a model writes this much per task. Teams pricing document processing or classification at scale will want to measure total tokens on their own workloads.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Moonshot has unveiled Kimi K3.2 Flash, a small language model built for speed and low cost." },
+    { "source": 0, "text": "The company plans to charge $0.30 per million input tokens and $1.20 per million output tokens." },
+    { "source": 0, "text": "According to Artificial Analysis on X , Kimi K3.2 Flash scored 43 points on version 5.1 of the Intelligence Index, tying Kimi K3.1 Pro." },
+    { "source": 0, "text": "The catch: K3.2 Flash generates an average of 277,000 output tokens per task ." },
+    { "source": 0, "text": "Moonshot recommends K3.2 Flash for high-volume tasks like document processing, information extraction, and classification, as well as applications where speed matters, like real-time assistants and browser automation." }
+  ]
+}
