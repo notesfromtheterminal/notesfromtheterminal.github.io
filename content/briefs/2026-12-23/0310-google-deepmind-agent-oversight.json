@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-23-google-deepmind-agent-security-oversight",
+  "publishedAt": "2026-12-23T03:10:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "Google DeepMind",
+  "headline": "Google DeepMind says its security oversight agent cuts successful attacks in early tests",
+  "body": "Google DeepMind says its security oversight agent checks what an autonomous agent does before it acts. In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x compared to those safeguards alone. Google DeepMind also says nearly 99% of actions across its live internal workflows pass without interruption.",
+  "note": "For banks deploying agents, the design choice matters: the agent makes most decisions in code and calls AI only for targeted tasks, while high-stakes moves are designed to pause for approval.",
+  "sources": [
+    {
+      "name": "Google DeepMind",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    }
+  ],
+  "figure": {
+    "value": "4x",
+    "label": "fewer attacks than a purely AI-based monitor in one adversarial test"
+  },
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Working alongside Google DeepMind’s existing model-level and system-level safeguards, our security oversight agent is an active defense that governs what an autonomous agent does before it acts—inspecting real actions across multi-step workflows rather than just checking prompts and outputs."
+    },
+    {
+      "source": 0,
+      "text": "4x fewer attacks than a purely AI-based monitor: When an adversarial agent targeted the system directly using an external open-source attack framework, attacks went through 4x less often than with a purely AI-based monitor."
+    },
+    {
+      "source": 0,
+      "text": "Nearly 3x fewer attacks in third-party testing: In Gray Swan AI evaluations on an agent using Gemini 3.8 Flash, pairing it with existing safeguards cut successful prompt injection attacks by nearly 3x compared to those safeguards alone."
+    },
+    {
+      "source": 0,
+      "text": "Low interruption in live workflows: While helping catch attacks, the system lets nearly 99% of actions across Google’s live internal workflows pass without interruption."
+    },
+    {
+      "source": 0,
+      "text": "It already protects tens of millions of live internal developer actions at Google, and we’ve begun an initial rollout for individuals in Google Antigravity’s Auto mode —starting with key actions like running commands and accessing web links—as well as for code execution in the Gemini app."
+    },
+    {
+      "source": 0,
+      "text": "The key advance behind our security oversight agent is to invoke AI selectively."
+    },
+    {
+      "source": 0,
+      "text": "Rather than delegating end-to-end security decisions to a single, monolithic AI monitor, it invokes AI for targeted tasks when needed and makes the majority of decisions in code—making those decisions more reliable and harder to evade."
+    },
+    {
+      "source": 0,
+      "text": "Routine work passes silently, detected threats are designed to be blocked automatically, and high-stakes moves—like sending data to an unfamiliar site or deleting unsaved work—are designed to pause for approval or stop outright."
+    }
+  ]
+}

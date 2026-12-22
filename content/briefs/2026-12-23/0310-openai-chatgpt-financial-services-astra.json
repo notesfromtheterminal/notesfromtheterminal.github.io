@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-23-openai-chatgpt-financial-services-astra",
+  "publishedAt": "2026-12-23T03:10:00+07:00",
+  "section": "banking",
+  "tags": [],
+  "company": "OpenAI",
+  "headline": "ChatGPT for Financial Services gets an update with GPT-6.3 Astra",
+  "body": "OpenAI says the update adds Company Screeners, more precise financial search and consensus estimates from LSEG. In its internal eval of 56 investment banking tasks, GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task. ChatGPT for Financial Services is available today to banks, asset managers and investment firms.",
+  "note": "The controls may matter more to a bank than the benchmark. Administrators can choose which apps and data sources employees can reach, and firms can run separate workspaces to keep teams behind information barriers.",
+  "sources": [
+    { "name": "OpenAI", "url": "https://openai.com/index/chatgpt-financial-services-updates" }
+  ],
+  "figure": { "value": "50.9%", "label": "GPT-6.3 Astra average on OpenAI's internal banking eval" },
+  "evidence": [
+    { "source": 0, "text": "Today, we’re building on those advances with an update to ChatGPT for Financial Services." },
+    { "source": 0, "text": "Company Screeners and more precise financial search help investors find companies that meet their investment criteria and understand what’s driving their performance." },
+    { "source": 0, "text": "We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence." },
+    { "source": 0, "text": "We evaluated GPT‑6.3 Astra on 56 internal investment banking tasks." },
+    { "source": 0, "text": "GPT‑6.3 Astra scored 50.9% on average, compared with 46.8% for Claude Fable 5.2, at approximately 70% lower cost per task." },
+    { "source": 0, "text": "ChatGPT for Financial Services is available today to financial institutions, including banks, asset managers, and investment firms." },
+    { "source": 0, "text": "Administrators can control which apps and data sources employees can access, choose which actions teams can take by role, and publish approved templates for Excel and PowerPoint." },
+    { "source": 0, "text": "Firms can also use separate workspaces to maintain information barriers between teams." }
+  ]
+}
