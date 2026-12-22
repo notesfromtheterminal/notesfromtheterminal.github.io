@@ -12,7 +12,7 @@
   "body": [
     {
       "head": "Nubank opens the door with limits",
-      "text": "Nubank, the neobank that serves 65% of Brazil's adults, launched Nubank for Agents on Dec. 14, letting customers connect AI platforms such as ChatGPT to their accounts. Customers choose what the assistant can do, set limits and approve every payment, while the money still moves from their Nubank account over Pix. At the same time JPMorgan Chase and Citi block outside agents from customer accounts, though JPMorgan is beginning to open up through partnerships such as ChatGPT Wallet.",
+      "text": "Nubank, the neobank that serves 65% of Brazil's adults, launched Nubank for Agents on Dec. 14, letting customers connect AI platforms such as ChatGPT to their accounts. Customers choose what the assistant can do, set limits and approve every payment, while the money still moves from their Nubank account over Pix. JPMorgan Chase and Citi block outside agents from customer accounts, though JPMorgan is beginning to open up through partnerships such as ChatGPT Wallet.",
       "support": [
         "Nubank , the neobank that serves 65% of Brazil’s adults, is letting outside artificial intelligence (AI) assistants into its customers’ accounts.",
         "Nubank launched Nubank for Agents on Dec. 14, letting customers connect AI platforms such as ChatGPT to their accounts to check their financial information and prepare Pix instant payments at participating merchants.",
@@ -32,8 +32,8 @@
       ]
     },
     {
-      "head": "Cheap per token, not per task",
-      "text": "Moonshot unveiled Kimi K3.2 Flash, a small language model built for speed and low cost, and plans to charge $0.30 per million input tokens and $1.20 per million output tokens. The Decoder reports it generates an average of 277,000 output tokens per task, and Moonshot recommends it for high-volume work such as document processing, information extraction and classification. Anyone costing out that kind of back-office workload will want to measure the whole task, and not only the price list.",
+      "head": "Low token prices, high token use",
+      "text": "Moonshot unveiled Kimi K3.2 Flash, a small language model built for speed and low cost, and plans to charge $0.30 per million input tokens and $1.20 per million output tokens. The Decoder reports it generates an average of 277,000 output tokens per task, and Moonshot recommends it for high-volume work such as document processing, information extraction and classification. Anyone costing out document processing or classification at that volume will want to measure the whole task, not only the price list.",
       "support": [
         "Moonshot has unveiled Kimi K3.2 Flash, a small language model built for speed and low cost.",
         "The company plans to charge $0.30 per million input tokens and $1.20 per million output tokens.",
