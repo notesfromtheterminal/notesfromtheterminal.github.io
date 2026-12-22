@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-23",
+  "publishedAt": "2026-12-23T07:00:00+07:00",
+  "title": "Who controls the agent, and who pays for it",
+  "dek": "Nubank lets outside assistants in with customer approval, while the bill for running and securing AI keeps showing up in new places.",
+  "lead": "2026-12-22-nubank-agents-customer-accounts",
+  "stories": [
+    "2026-12-22-nadella-labs-defensive-advances",
+    "2026-12-22-moonshot-kimi-k3-2-flash",
+    "2026-12-22-cibc-crtex-130000-account-openings"
+  ],
+  "body": [
+    {
+      "head": "Nubank opens the door with limits",
+      "text": "Nubank, the neobank that serves 65% of Brazil's adults, launched Nubank for Agents on Dec. 14, letting customers connect AI platforms such as ChatGPT to their accounts. Customers choose what the assistant can do, set limits and approve every payment, while the money still moves from their Nubank account over Pix. At the same time JPMorgan Chase and Citi block outside agents from customer accounts, though JPMorgan is beginning to open up through partnerships such as ChatGPT Wallet.",
+      "support": [
+        "Nubank , the neobank that serves 65% of Brazil’s adults, is letting outside artificial intelligence (AI) assistants into its customers’ accounts.",
+        "Nubank launched Nubank for Agents on Dec. 14, letting customers connect AI platforms such as ChatGPT to their accounts to check their financial information and prepare Pix instant payments at participating merchants.",
+        "Customers choose what the assistant can do, set limits and approve every payment.",
+        "The customer still approves every payment, and the money moves from their Nubank account over Pix.",
+        "JPMorgan Chase and Citi block outside agents from customer accounts, though JPMorgan is beginning to open up through partnerships such as ChatGPT Wallet."
+      ]
+    },
+    {
+      "head": "Security has a price tag",
+      "text": "Microsoft CEO Satya Nadella wrote in an essay on his personal blog that he wishes frontier labs put more of their effort into defensive advances, such as verification by design. He also warned of a world in which every time a frontier lab releases a more powerful model, a business has to pay more just to be as secure as it was the day before. For anyone who budgets for risk, that is one more line to watch.",
+      "support": [
+        "A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella.",
+        "In an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+        "“I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” the CEO wrote.",
+        "“We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before.”"
+      ]
+    },
+    {
+      "head": "Cheap per token, not per task",
+      "text": "Moonshot unveiled Kimi K3.2 Flash, a small language model built for speed and low cost, and plans to charge $0.30 per million input tokens and $1.20 per million output tokens. The Decoder reports it generates an average of 277,000 output tokens per task, and Moonshot recommends it for high-volume work such as document processing, information extraction and classification. Anyone costing out that kind of back-office workload will want to measure the whole task, and not only the price list.",
+      "support": [
+        "Moonshot has unveiled Kimi K3.2 Flash, a small language model built for speed and low cost.",
+        "The company plans to charge $0.30 per million input tokens and $1.20 per million output tokens.",
+        "The catch: K3.2 Flash generates an average of 277,000 output tokens per task .",
+        "Moonshot recommends K3.2 Flash for high-volume tasks like document processing, information extraction, and classification, as well as applications where speed matters, like real-time assistants and browser automation."
+      ]
+    },
+    {
+      "head": "Results need a clear method",
+      "text": "CIBC CEO Harry Culham said the bank's AI engine, CRTeX, has enabled more than 21 million client interactions, and the bank says it has also enabled 130,000 account openings and doubled sales conversion rates. The results are company-reported, and CIBC has not detailed how it attributes account openings to CRTeX. As we weigh claims like this, a good question for any vendor or internal team is how the count was made.",
+      "support": [
+        "CIBC CEO Harry Culham said the bank’s AI engine, CRTeX, has enabled more than 21 million client interactions.",
+        "The bank says CRTeX has also enabled 130,000 account openings and doubled sales conversion rates.",
+        "The results are company-reported, and CIBC has not detailed how it attributes account openings to CRTeX."
+      ]
+    }
+  ]
+}
