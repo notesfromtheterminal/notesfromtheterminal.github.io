@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-23",
+  "commit": "a79f0d8ab213894675ce4db191db97a80fc28dff",
+  "verdict": "APPROVED",
+  "at": "2026-12-22T16:48:09.214Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 1: note said \"At the same time JPMorgan Chase and Citi block outside agents\"; PYMNTS gives no timing link (JPMorgan's block was stated Oct. 13, Nubank launched Dec. 14). New: \"JPMorgan Chase and Citi block outside agents\".\n2. Section 3 heading: note said \"Cheap per token, not per task\"; The Decoder says only that high token use \"could eat into those savings considerably\" on demanding tasks, not that per-task cost is not cheap. New: \"Low token prices, high token use\".\n3. Section 3 last sentence: note said \"back-office workload\"; Moonshot recommends it for \"document processing, information extraction, and classification\". New: \"document processing or classification at that volume\"."
+}
