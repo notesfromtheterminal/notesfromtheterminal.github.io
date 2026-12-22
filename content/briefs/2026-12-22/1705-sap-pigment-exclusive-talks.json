@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-22-sap-pigment-exclusive-talks",
+  "publishedAt": "2026-12-22T17:05:00+07:00",
+  "section": "deals",
+  "tags": ["models"],
+  "company": "SAP",
+  "headline": "SAP is entering exclusive discussions to buy Pigment, reported at $3 billion",
+  "body": "SAP is entering exclusive discussions to buy Pigment, a business planning software startup. Terms weren't disclosed in the statement, but a person briefed on the matter put the purchase price at $3 billion, which would make it SAP's priciest deal since its $8 billion Qualtrics purchase in 2019. The deal is set to close in the first half of 2027, according to the statement.",
+  "note": "For finance teams, the notable part is that Pigment's software already connects to accounting, sales and HR systems and works through chatbots such as Claude and ChatGPT. SAP is buying into that layer while its shares have dropped about 9% this year.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "After spending tens of billions of dollars to build up its cloud portfolio, SAP is now opening its wallet to try and play a bigger role in artificial intelligence, entering exclusive discussions to purchase business planning software startup Pigment." },
+    { "source": 0, "text": "Terms weren't disclosed in statement published on Tuesday, but a person briefed on the matter who asked not to be named due to confidentiality said the purchase price is $3 billion." },
+    { "source": 0, "text": "That makes it SAP's priciest deal since the $8 billion purchase of Qualtrics in 2019, a company that was spun out two years later in an IPO and eventually acquired by private equity." },
+    { "source": 0, "text": "The deal is set to close in the first half of 2027, according to the statement." },
+    { "source": 0, "text": "Its software connects to clients' accounting, sales and human resources programs and can serve up information through popular chatbots such as Anthropic's Claude and OpenAI's ChatGPT." },
+    { "source": 0, "text": "SAP shares have dropped about 9% this year after tumbling 12% in 2025, pulled down by a broader selloff in legacy software, as investors worry that AI will displace much of its value." }
+  ]
+}
