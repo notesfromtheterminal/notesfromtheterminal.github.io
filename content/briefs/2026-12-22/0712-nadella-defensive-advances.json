@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-22-nadella-labs-defensive-advances",
+  "publishedAt": "2026-12-22T07:12:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "Microsoft",
+  "headline": "Nadella: frontier labs should put more effort into defensive advances",
+  "body": "Microsoft CEO Satya Nadella wrote in an essay on his personal blog that he wishes frontier labs would put more effort into “verification by design” than into finding exploits. He warned that every time a lab releases a more powerful model, a business has to pay more just to be as secure as it was the day before.",
+  "note": "TechCrunch calls such statements remarkable given that Microsoft makes billions in revenue from OpenAI. Read the essay with that stake in mind, since the cost of model security is the part finance teams will pay for.",
+  "sources": [
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "A surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella." },
+    { "source": 0, "text": "In an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making." },
+    { "source": 0, "text": "“I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” the CEO wrote." },
+    { "source": 0, "text": "“We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before.”" },
+    { "source": 0, "text": "Such statements are remarkable given that Microsoft makes billions in revenue from OpenAI." }
+  ]
+}

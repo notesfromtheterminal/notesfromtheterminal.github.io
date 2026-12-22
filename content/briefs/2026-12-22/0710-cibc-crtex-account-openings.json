@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-22-cibc-crtex-130000-account-openings",
+  "publishedAt": "2026-12-22T07:10:00+07:00",
+  "section": "banking",
+  "tags": [],
+  "company": "CIBC",
+  "headline": "CIBC says its AI engine has enabled 130,000 account openings",
+  "body": "CIBC CEO Harry Culham said the bank’s AI engine, CRTeX, has enabled more than 21 million client interactions. The bank says CRTeX has also enabled 130,000 account openings and doubled sales conversion rates.",
+  "note": "The figures are company-reported, and CIBC has not detailed how it attributes account openings to CRTeX. That attribution is the number to ask for when a bank claims AI is driving sales.",
+  "figure": { "value": "130,000", "label": "account openings the bank says CRTeX has enabled" },
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/cibcs-ai-engine-drives-130000-new-accounts/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "CIBC CEO Harry Culham said the bank’s AI engine, CRTeX, has enabled more than 21 million client interactions." },
+    { "source": 0, "text": "The bank says CRTeX has also enabled 130,000 account openings and doubled sales conversion rates." },
+    { "source": 0, "text": "The results are company-reported, and CIBC has not detailed how it attributes account openings to CRTeX." }
+  ]
+}

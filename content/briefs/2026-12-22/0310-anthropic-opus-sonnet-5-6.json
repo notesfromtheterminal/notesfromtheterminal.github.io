@@ -1,6 +1,8 @@
 {
   "id": "2026-12-22-anthropic-opus-sonnet-5-6",
   "publishedAt": "2026-12-22T03:10:00+07:00",
+  "updatedAt": "2026-12-22T07:20:00+07:00",
+  "correction": "Evidence only, text unchanged: the CNBC evidence sentence about doubled holiday usage limits is not on the CNBC page as read on 22 Dec 07:20 WIB. Replaced with the CNBC sentence that is on the page (Opus 5.6 and Sonnet 5.6 are better at coding and professional work). The brief makes no usage-limit claim.",
   "section": "models",
   "tags": [],
   "company": "Anthropic",
@@ -28,6 +30,6 @@
     { "source": 0, "text": "We’re launching Opus 5.6 with a new classifier that blocks research on pretraining large language models." },
     { "source": 0, "text": "Opus 5.6’s classifier will trigger on work involving pretraining data, tokenizers, architectures, optimizers, and scaling (we estimate this is fewer than 0.1% of sessions, and we continue to work on reducing false positives), and reroute the request to Opus 5.5 instead." },
     { "source": 0, "text": "Claude Platform: Both models are priced the same as their predecessors: Opus 5.6 costs $4 per million input tokens and $20 per million output tokens; Sonnet 5.6 costs $2 per million input tokens and $10 per million output tokens." },
-    { "source": 1, "text": "Anthropic on Monday introduced two new artificial intelligence models, Claude Opus 5.6 and Claude Sonnet 5.6, and announced that it will double usage limits over the holidays." }
+    { "source": 1, "text": "Anthropic introduced two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6, that are better at coding and professional work." }
   ]
 }
