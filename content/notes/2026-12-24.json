@@ -33,7 +33,7 @@
     },
     {
       "head": "Scam detection needs the full sequence",
-      "text": "In an interview with PYMNTS, Max Spivakovsky of SoFi Tech Solutions cited changes to telephone numbers, new payees and first-time transfers, which each attract little scrutiny in isolation but warrant closer examination when viewed sequentially within a customer's session. He said scams and manual payment releases should inform fraud analytics within hours, and that he expects autonomous AI agents to continue probing payment controls in 2027.",
+      "text": "In an interview with PYMNTS, Max Spivakovsky of SoFi Tech Solutions cited changes to telephone numbers, new payees and first-time transfers, which might each attract little scrutiny in isolation but, viewed sequentially within a customer's session, warrant closer examination. He said confirmed scams and manual payment releases should inform fraud analytics within hours, and that he expects autonomous AI agents to continue probing payment controls in 2027.",
       "support": [
         "In an interview with PYMNTS, Max Spivakovsky , senior director of global payments risk management at SoFi Tech Solutions , said financial institutions need a unified approach that draws on information extending well beyond the transaction itself.",
         "Spivakovsky cited changes to telephone numbers, the addition of new payees and first-time transfers as examples.",
