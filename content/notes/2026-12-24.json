@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-24",
+  "publishedAt": "2026-12-24T07:00:00+07:00",
+  "title": "Banks face more cyber incidents and need faster feedback",
+  "dek": "Incident counts, reported state-actor suspicions and new security models all land on the same teams this week.",
+  "lead": "2026-12-23-ecb-tuominen-bank-cyber-incidents-double",
+  "stories": [
+    "2026-12-23-megabanks-suspect-state-actors-ai-cyberattacks",
+    "2026-12-23-sofi-spivakovsky-scam-sequence",
+    "2026-12-23-openai-gpt-6-2-cyber-available"
+  ],
+  "body": [
+    {
+      "head": "The incident count has doubled",
+      "text": "European Central Bank supervisor Anneli Tuominen says the number of cyber incidents banks reported to the ECB doubled from 45 to 90 in 2026, with the sharpest increase in the second half of the year. Tuominen said the situation had \"gotten significantly worse\" since April, and that bank customers should expect more delays and outages.",
+      "support": [
+        "European Central Bank supervisor Anneli Tuominen is calling for a dedicated EU agency to tackle systemic cyberattacks.",
+        "The number of cyber incidents banks reported to the ECB doubled from 45 to 90 in 2026, according to Tuominen.",
+        "The sharpest increase came in the second half of the year.",
+        "Tuominen said the situation had \"gotten significantly worse\" since April.",
+        "No one needs to worry about their money disappearing. But bank customers should expect more delays and outages,\" she said."
+      ]
+    },
+    {
+      "head": "US megabanks point at state actors",
+      "text": "Gina Heeb reported for The Wall Street Journal, citing people familiar with the matter, that several of the largest US banks believe China and other state actors are behind many of the AI-powered cyberattacks hitting them. TNW has not independently confirmed those assessments, and the Journal's sources said some banks paused their suspicious activity reports until they knew more.",
+      "support": [
+        "Several of the largest US banks believe China and other state actors are behind many of the AI-powered cyberattacks hitting them.",
+        "Gina Heeb reported the banks’ internal assessments for The Wall Street Journal , citing people familiar with the matter.",
+        "TNW has not independently confirmed them.",
+        "Some banks paused their suspicious activity reports until they knew more, the Journal’s sources said."
+      ]
+    },
+    {
+      "head": "Scam detection needs the full sequence",
+      "text": "In an interview with PYMNTS, Max Spivakovsky of SoFi Tech Solutions cited changes to telephone numbers, new payees and first-time transfers, which might each attract little scrutiny in isolation but, viewed sequentially within a customer's session, warrant closer examination. He said confirmed scams and manual payment releases should inform fraud analytics within hours, and that he expects autonomous AI agents to continue probing payment controls in 2027.",
+      "support": [
+        "In an interview with PYMNTS, Max Spivakovsky , senior director of global payments risk management at SoFi Tech Solutions , said financial institutions need a unified approach that draws on information extending well beyond the transaction itself.",
+        "Spivakovsky cited changes to telephone numbers, the addition of new payees and first-time transfers as examples.",
+        "Each activity in isolation might attract little scrutiny. Viewed sequentially within a customer’s session, the events warrant closer examination.",
+        "Confirmed scams and manual payment releases should inform fraud analytics within hours, he said, rather than waiting weeks for chargebacks and customer complaints to accumulate.",
+        "Spivakovsky said he expects autonomous AI agents to continue probing payment controls in 2027."
+      ]
+    },
+    {
+      "head": "Defenders get new tools too",
+      "text": "OpenAI says it is making GPT-6.2 Cyber available to select customers, including through Amazon Bedrock, and calls it particularly strong at analyzing and patching software binaries. That is OpenAI's own description, and it leaves a practical question for any team in these stories: how quickly does a scam report in your own data reach your fraud analytics?",
+      "support": [
+        "We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock.",
+        "GPT‑6.2 Cyber is also particularly strong at analyzing and patching software binaries",
+        "We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself."
+      ]
+    }
+  ]
+}
