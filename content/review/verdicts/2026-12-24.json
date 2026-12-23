@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-24",
+  "commit": "5e7fb123d5f5e4d92f8ae0ec3dc7edd8daf98e0d",
+  "verdict": "APPROVED",
+  "at": "2026-12-23T16:48:00.322Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 3. Note: \"which each attract little scrutiny in isolation but warrant closer examination when viewed sequentially\". Source: \"Each activity in isolation might attract little scrutiny. Viewed sequentially within a customer’s session, the events warrant closer examination.\" New: \"which might each attract little scrutiny in isolation but, viewed sequentially within a customer's session, warrant closer examination\" (restores \"might\").\n2. Section 3. Note: \"scams and manual payment releases should inform fraud analytics within hours\". Source: \"Confirmed scams and manual payment releases should inform fraud analytics within hours\". New: \"confirmed scams and manual payment releases\" (restores \"Confirmed\")."
+}
