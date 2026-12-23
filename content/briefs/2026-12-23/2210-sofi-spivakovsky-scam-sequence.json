@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-23-sofi-spivakovsky-scam-sequence",
+  "publishedAt": "2026-12-23T22:10:00+07:00",
+  "section": "banking",
+  "tags": [
+    "payments"
+  ],
+  "company": "SoFi Tech Solutions",
+  "headline": "SoFi Tech Solutions' Spivakovsky says payment events should be viewed sequentially within a customer's session",
+  "body": "Max Spivakovsky, senior director of global payments risk management at SoFi Tech Solutions, told PYMNTS that changes to telephone numbers, the addition of new payees and first-time transfers should be viewed sequentially within a customer's session. He said he expects autonomous AI agents to continue probing payment controls in 2027.",
+  "note": "Spivakovsky says confirmed scams and manual releases should inform fraud analytics within hours. That makes fraud monitoring a data-pipeline question as much as a model question.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/banks-race-to-turn-scam-reports-into-fraud-prevention/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Spivakovsky cited changes to telephone numbers, the addition of new payees and first-time transfers as examples."
+    },
+    {
+      "source": 0,
+      "text": "Each activity in isolation might attract little scrutiny. Viewed sequentially within a customer’s session, the events warrant closer examination."
+    },
+    {
+      "source": 0,
+      "text": "Spivakovsky said he expects autonomous AI agents to continue probing payment controls in 2027."
+    },
+    {
+      "source": 0,
+      "text": "In an interview with PYMNTS, Max Spivakovsky , senior director of global payments risk management at SoFi Tech Solutions , said financial institutions need a unified approach that draws on information extending well beyond the transaction itself."
+    },
+    {
+      "source": 0,
+      "text": "Confirmed scams and manual payment releases should inform fraud analytics within hours, he said, rather than waiting weeks for chargebacks and customer complaints to accumulate."
+    }
+  ]
+}
