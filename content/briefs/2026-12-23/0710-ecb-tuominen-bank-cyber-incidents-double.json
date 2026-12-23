@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-23-ecb-tuominen-bank-cyber-incidents-double",
+  "publishedAt": "2026-12-23T07:10:00+07:00",
+  "section": "banking",
+  "tags": ["rules"],
+  "star": true,
+  "company": "ECB",
+  "headline": "Cyber incidents reported by banks to the ECB doubled to 90 in 2026",
+  "body": "The number of cyber incidents banks reported to the ECB doubled from 45 to 90 in 2026, according to ECB supervisor Anneli Tuominen, with the sharpest rise in the second half of the year. She said the situation had \"gotten significantly worse\" since April, and that bank customers should expect more delays and outages.",
+  "note": "Tuominen is calling for a dedicated EU agency to tackle systemic cyberattacks, though she has found little support for the idea so far. She warned that too many agencies could have a say in how the EU responds to a major crisis.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/" }
+  ],
+  "figure": { "value": "90", "label": "cyber incidents banks reported to the ECB in 2026" },
+  "evidence": [
+    { "source": 0, "text": "European Central Bank supervisor Anneli Tuominen is calling for a dedicated EU agency to tackle systemic cyberattacks." },
+    { "source": 0, "text": "The number of cyber incidents banks reported to the ECB doubled from 45 to 90 in 2026, according to Tuominen." },
+    { "source": 0, "text": "The sharpest increase came in the second half of the year." },
+    { "source": 0, "text": "Tuominen said the situation had \"gotten significantly worse\" since April." },
+    { "source": 0, "text": "No one needs to worry about their money disappearing. But bank customers should expect more delays and outages,\" she said." },
+    { "source": 0, "text": "So far, though, she's found little support for the idea." },
+    { "source": 0, "text": "In an interview , Tuominen, a member of the ECB's Supervisory Board, warned that too many agencies could have a say in how the EU responds to a major crisis." }
+  ]
+}

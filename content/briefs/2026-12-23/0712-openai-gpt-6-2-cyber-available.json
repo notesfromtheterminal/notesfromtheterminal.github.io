@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-23-openai-gpt-6-2-cyber-available",
+  "publishedAt": "2026-12-23T07:12:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "OpenAI",
+  "headline": "OpenAI makes GPT-6.2 Cyber available to select customers",
+  "body": "OpenAI is making GPT-6.2 Cyber available to select customers, including through Amazon Bedrock. OpenAI says the model achieved arbitrary code execution in 82.7% of cases in a Chrome renderer test, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2. It also says the model is particularly strong at analyzing and patching software binaries.",
+  "note": "The binary work is the part to watch for banks: it covers compiled software and firmware, and it works without source code.",
+  "sources": [
+    { "name": "OpenAI", "url": "https://openai.com/index/introducing-gpt-6-2-cyber/" }
+  ],
+  "figure": { "value": "82.7%", "label": "GPT-6.2 Cyber in OpenAI's Chrome renderer test" },
+  "evidence": [
+    { "source": 0, "text": "We’re making GPT‑6.2 Cyber available to select customers, including through Amazon Bedrock." },
+    { "source": 0, "text": "GPT‑6.2 Cyber achieved arbitrary code execution in 82.7% of cases, compared with 63.5% for Gemini Titanium and 36.5% for Mythos 5.2" },
+    { "source": 0, "text": "to achieve arbitrary code execution (ACE) in Chrome’s renderer." },
+    { "source": 0, "text": "GPT‑6.2 Cyber is also particularly strong at analyzing and patching software binaries" },
+    { "source": 0, "text": "We’ve seen the model identify vulnerabilities in compiled software and firmware, patch binaries directly, and even test its fixes on physical devices or in emulators it built itself." },
+    { "source": 0, "text": "Even without access to source code, our researchers can help security teams uncover previously unknown vulnerabilities in the software and firmware they ship, assess their impact, and prioritize fixes." },
+    { "source": 0, "text": "We’re inviting software companies, device makers, and critical infrastructure operators to help shape the service as design partners" }
+  ]
+}
