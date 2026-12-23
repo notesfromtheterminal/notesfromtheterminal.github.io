@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-23-megabanks-suspect-state-actors-ai-cyberattacks",
+  "publishedAt": "2026-12-23T12:05:00+07:00",
+  "section": "banking",
+  "tags": [
+    "rules"
+  ],
+  "headline": "Megabanks reportedly believe China and other state actors behind AI cyberattacks",
+  "body": "Several of the largest US banks believe China and other state actors are behind many of the AI-powered cyberattacks hitting them, Gina Heeb reported for The Wall Street Journal, citing people familiar with the matter. Several megabanks judged with high probability that state actors were behind a significant portion of the attacks. TNW published this on December 18, 2026, and has not independently confirmed those internal assessments.",
+  "note": "Some banks paused their suspicious activity reports until they knew more, and law enforcement uses those reports to trace money laundering.",
+  "sources": [
+    {
+      "name": "The Next Web",
+      "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Several of the largest US banks believe China and other state actors are behind many of the AI-powered cyberattacks hitting them."
+    },
+    {
+      "source": 0,
+      "text": "Gina Heeb reported the banks’ internal assessments for The Wall Street Journal , citing people familiar with the matter."
+    },
+    {
+      "source": 0,
+      "text": "Several megabanks judged “with high probability” that state actors were behind a significant portion of the attacks."
+    },
+    {
+      "source": 0,
+      "text": "Many of the attacks use Artex, the same people said."
+    },
+    {
+      "source": 0,
+      "text": "The FBI describes the open-source tool as an AI agent platform that hackers have turned into a weapon."
+    },
+    {
+      "source": 0,
+      "text": "TNW has not independently confirmed them."
+    },
+    {
+      "source": 0,
+      "text": "Some banks paused their suspicious activity reports until they knew more, the Journal’s sources said."
+    },
+    {
+      "source": 0,
+      "text": "Law enforcement uses those reports to trace money laundering."
+    },
+    {
+      "source": 0,
+      "text": "Published December 18, 2026 - 3:42 pm UTC"
+    }
+  ]
+}
