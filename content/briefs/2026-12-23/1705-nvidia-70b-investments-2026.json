@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-23-nvidia-70b-investments-2026",
+  "publishedAt": "2026-12-23T17:05:00+07:00",
+  "section": "deals",
+  "tags": [],
+  "star": false,
+  "company": "Nvidia",
+  "headline": "Nvidia has invested at least $70 billion in 2026, primarily in AI firms",
+  "body": "CNBC reports that Nvidia invested at least $70 billion in 2026, primarily in companies involved in the AI boom. According to Dealroom, Nvidia was involved in 148 funding rounds in 2026, up from 97 in 2025. In a filing from Dec. 9, Nvidia made $58 billion in purchases of equity securities over nine months, against just under $5 billion a year earlier.",
+  "note": "The scale matters because one chip giant is now a large source of AI funding. Analysts quoted by CNBC say volatility in the AI trade could prompt Nvidia to pull back from financing in 2027.",
+  "figure": {
+    "value": "$70B",
+    "label": "investment Nvidia made in 2026, per CNBC"
+  },
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "The chip giant, which has also been involved in financial guarantees for artificial intelligence infrastructure projects, has invested at least $70 billion in 2026, primarily into companies involved in the AI boom."
+    },
+    {
+      "source": 0,
+      "text": "It has been involved in 148 funding rounds for companies in 2026, according to Dealroom."
+    },
+    {
+      "source": 0,
+      "text": "That figure has grown significantly in recent years, rising from 97 in 2025."
+    },
+    {
+      "source": 0,
+      "text": "In the first nine months of the company's 2027 financial year, which began in late January, it made $58 billion in purchases of equity securities, according to a filing from Dec. 9."
+    },
+    {
+      "source": 0,
+      "text": "That figure across the same period in 2025 was just under $5 billion."
+    },
+    {
+      "source": 0,
+      "text": "The company has made hundreds of billions of dollars in commitments to firms to help the AI sector grow, earning it the nickname the \"central bank of AI.\""
+    },
+    {
+      "source": 0,
+      "text": "But volatility in the AI trade could prompt Nvidia to pull back from financing in 2027, analysts said."
+    },
+    {
+      "source": 0,
+      "text": "Nvidia declined to comment."
+    }
+  ]
+}
