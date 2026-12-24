@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-24-banks-ai-agent-liability-clauses",
+  "publishedAt": "2026-12-24T07:06:00+07:00",
+  "section": "banking",
+  "tags": [
+    "payments"
+  ],
+  "company": "JPMorgan Chase",
+  "headline": "JPMorgan, Citi and Wells Fargo updated terms on AI agent losses",
+  "body": "JPMorgan Chase, Citi and Wells Fargo have updated their terms, stating explicitly that customers are liable for losses from AI agent activity once they authorize those agents. Charles Schwab has chosen to block AI agents from its platforms, while Bank of America, JPMorgan and Citi restrict their activity. In late October, banks including Bank of America reported detecting “unauthorized” AI agents in customer accounts.",
+  "note": "Read-only access is the option many banks now allow, where an AI can analyze data but cannot move money.",
+  "sources": [
+    {
+      "name": "Associated Press via ABC News",
+      "url": "https://abcnews.com/Business/wireStory/ai-manage-finances-banks-concerns-139147461"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "JPMorgan Chase, Citi and Wells Fargo have all updated their terms and conditions or added clauses to account agreements in recent weeks to clarify this point, stating explicitly that customers are liable for losses arising from AI agent activity once they authorize those agents to access their accounts."
+    },
+    {
+      "source": 0,
+      "text": "In late October, banks including Bank of America reported detecting “unauthorized” AI agents operating inside customer accounts."
+    },
+    {
+      "source": 0,
+      "text": "Some banks, such as Charles Schwab, have chosen to block AI agents from their platforms, while others, including Bank of America, JPMorgan and Citi, are restricting agents’ activity."
+    },
+    {
+      "source": 0,
+      "text": "Separately, many banks have begun allowing “read-only” access to AI-backed programs, which means the AI can see and analyze financial data without the ability to move money or manipulate accounts."
+    }
+  ]
+}

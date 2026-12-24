@@ -1,0 +1,51 @@
+{
+  "id": "2026-12-24-btn-juristech-ai-collections",
+  "publishedAt": "2026-12-24T07:06:00+07:00",
+  "section": "sea",
+  "tags": ["banking"],
+  "star": true,
+  "company": "PT Bank Tabungan Negara (BTN)",
+  "headline": "BTN launches AI collections system with JurisTech, go-live targeted for 2027",
+  "body": "PT Bank Tabungan Negara (BTN), Indonesia's largest mortgage lender, launched a New Collection System with Malaysia-based JurisTech in Jakarta on 17 December. The AI part is JurisTech's ECO model, which predicts the day a customer is most likely to pay. Implementation is planned over nine months, with go-live targeted for the second half of 2027.",
+  "note": "Collections is where a lender's credit risk turns into contact with borrowers, and BTN's stated aims are better asset quality and lower operating costs.",
+  "sources": [
+    {
+      "name": "Digital News Asia",
+      "url": "https://www.digitalnewsasia.com/business/pt-bank-tabungan-negara-adopts-ai-driven-collections-platform-partnership-juristech"
+    },
+    {
+      "name": "The Paypers",
+      "url": "https://thepaypers.com/fintech/news/btn-moves-to-ai-supported-collections-with-juristech"
+    }
+  ],
+  "figure": {
+    "value": "40%",
+    "label": "share of the national home loan market"
+  },
+  "evidence": [
+    {
+      "source": 0,
+      "text": "BTN is one of Indonesia’s five largest banks by assets and the country’s largest mortgage lender, with about 40% of the national home loan market."
+    },
+    {
+      "source": 0,
+      "text": "BTN’s leadership launched the project at a kick-off ceremony at Menara 2 BTN in Jakarta on 17 December 2026, together with JurisTech and implementation partner PT Mastersystem Infotama (MSI)."
+    },
+    {
+      "source": 0,
+      "text": "For the BTN project, AI capabilities will be applied through JurisTech’s Enhanced Collection Optimizer (ECO), a machine-learning model that predicts the day a customer is most likely to make a payment."
+    },
+    {
+      "source": 0,
+      "text": "Implementation of the new system is planned over nine months, with go-live targeted for the second half of 2027."
+    },
+    {
+      "source": 0,
+      "text": "BTN aims to improve asset quality, reduce credit risk, increase collection team productivity, lower operating costs and enhance the customer experience."
+    },
+    {
+      "source": 1,
+      "text": "Indonesia-based state-owned lender PT Bank Tabungan Negara (BTN) has begun work on its New Collection System (NCS) with Malaysia-based lending software provider Juris Technologies (JurisTech)."
+    }
+  ]
+}
