@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-25",
+  "publishedAt": "2026-12-25T07:00:00+07:00",
+  "title": "Holiday week puts bank cyber defense on a clock",
+  "dek": "Indonesia, Malaysia and the ECB are all describing cyber pressure on banks, while Google offers a new defensive model to approved teams.",
+  "lead": "2026-12-24-ojk-year-end-cyber-monitoring",
+  "stories": [
+    "2026-12-24-malaysia-cyber-threat-level-payment-limit",
+    "2026-12-23-ecb-tuominen-bank-cyber-incidents-double",
+    "2026-12-24-gemini-helium-for-cyber"
+  ],
+  "body": [
+    {
+      "head": "Jakarta asks for round-the-clock watch",
+      "text": "Indonesia's Financial Services Authority (OJK, the banking regulator) has told banks to monitor their systems around the clock during the year-end holiday period, and the regulator says holiday transaction activity may rise while cybercriminals could target weaknesses in banking systems. On staffing, OJK says banks should keep monitoring and incident response from depending on particular personnel.",
+      "support": [
+        "Indonesia’s Financial Services Authority, known as OJK, has told banks to monitor their systems around the clock during the year-end holiday period.",
+        "The regulator says holiday transaction activity may rise, while cybercriminals could target weaknesses in banking systems.",
+        "OJK says banks should maintain adequate IT staffing and ensure monitoring and incident-response functions do not depend on particular personnel."
+      ]
+    },
+    {
+      "head": "Malaysia limits payments",
+      "text": "Malaysia raised its National Cyber Security Threat Level from \"Moderate\" to \"Caution\" on Dec 18, and the next day the banking and payment services industry imposed a temporary RM10,000 per-transaction limit on certain digital payment services. The industry described it as a precaution to protect customers, effective until further notice, and that is a concrete example of what a pause on payment channels can look like for a customer at the checkout.",
+      "support": [
+        "They were responding to the National Cyber Security Threat Level (NCTL) being raised from “Moderate” to “Caution” on Dec 18.",
+        "The next day, Malaysia’s banking and payment services industry imposed a temporary RM10,000 per-transaction limit on certain digital payment services, effective immediately until further notice, as a precautionary measure to protect customers."
+      ]
+    },
+    {
+      "head": "Frankfurt counts the incidents",
+      "text": "Tuominen says the number of cyber incidents banks reported to the ECB doubled from 45 to 90 in 2026, with the sharpest increase in the second half of the year. She also says bank customers should expect more delays and outages, while no one needs to worry about their money disappearing.",
+      "support": [
+        "The number of cyber incidents banks reported to the ECB doubled from 45 to 90 in 2026, according to Tuominen.",
+        "The sharpest increase came in the second half of the year.",
+        "No one needs to worry about their money disappearing. But bank customers should expect more delays and outages,\" she said."
+      ]
+    },
+    {
+      "head": "Labs sell defense to approved teams",
+      "text": "Meanwhile Google has released Gemini Helium for cyber to approved accounts in its Fairwind Program, and says approved teams can use it to find vulnerabilities, draft patches and review findings from web security tests. Google's own benchmark has it at 70.5 percent on CWE-Bench v2 at half the cost of Neon, and access requires prior approval and 30 days of logging, which is worth weighing for any security lead.",
+      "support": [
+        "Google says the model is now available to all approved accounts in the Fairwind Program .",
+        "The company says approved teams can use Helium to find vulnerabilities, draft patches, and review findings from web security tests.",
+        "On CWE-Bench v2 , which tests how well models generate patches, Helium scored 70.5 percent, just shy of Neon's 70.7 percent.",
+        "Google says Helium achieved that result at half the cost.",
+        "Gemini Helium for cyber is available only through the Gemini Platform API and requires prior approval .",
+        "Google also requires 30 days of logging to monitor for abuse."
+      ]
+    }
+  ]
+}
