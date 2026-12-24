@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-bnpl-ai-shopping-assistant-switch-merchants",
+  "publishedAt": "2026-12-25T03:07:00+07:00",
+  "section": "payments",
+  "headline": "Nearly half of U.S. consumers would have an AI shopping assistant switch merchants over BNPL",
+  "body": "PYMNTS says nearly half of U.S. consumers would send an AI shopping assistant to another merchant or abandon a purchase if they couldn’t use their preferred BNPL option. Among those who used BNPL in the past three months, 63% would direct an AI assistant to switch merchants or abandon the purchase if their preferred installment payment option were unavailable.",
+  "note": "For merchants, an AI assistant following instructions could eliminate them from consideration before a shopper visits the site, and the payment options they offer would count at that earlier stage.",
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/consumer-insights/2026/121-million-consumers-would-tell-ai-shopping-agents-to-switch-stores-or-skip-a-purchase-over-bnpl/" }
+  ],
+  "wire": ["77db5e0381a4"],
+  "evidence": [
+    { "source": 0, "text": "Nearly half of U.S. consumers would send an artificial intelligence shopping assistant to another merchant or abandon a purchase altogether if they couldn’t use their preferred buy now, pay later (BNPL) option." },
+    { "source": 0, "text": "The risk is particularly pronounced among consumers who have used BNPL in the past three months." },
+    { "source": 0, "text": "Among those shoppers, 63% would direct an AI assistant to switch merchants or abandon the purchase if their preferred installment payment option were unavailable." },
+    { "source": 0, "text": "An AI assistant following a shopper’s instructions could eliminate a retailer from consideration before the consumer ever visits its website." }
+  ]
+}
