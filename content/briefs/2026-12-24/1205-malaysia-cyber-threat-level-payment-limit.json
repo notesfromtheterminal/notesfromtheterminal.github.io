@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-24-malaysia-cyber-threat-level-payment-limit",
+  "publishedAt": "2026-12-24T12:05:00+07:00",
+  "section": "sea",
+  "tags": ["banking"],
+  "headline": "Malaysia raises its cyber threat level and sets a temporary RM10,000 payment limit",
+  "body": "Malaysia raised its National Cyber Security Threat Level from Moderate to Caution on Dec 18. The next day, the banking and payment services industry imposed a temporary RM10,000 per-transaction limit on certain digital payment services. Amirudin Abdul Wahab, a former CEO of CyberSecurity Malaysia, said AI had fundamentally changed the speed and sophistication of cyberattacks.",
+  "note": "Customers' digital payments are now part of Malaysia's security response, under a limit that stays in place until further notice.",
+  "sources": [
+    { "name": "The Star", "url": "https://www.thestar.com.my/news/nation/2026/12/21/boost-human-firewall-to-fight-ai-cyberattacks" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "They were responding to the National Cyber Security Threat Level (NCTL) being raised from “Moderate” to “Caution” on Dec 18." },
+    { "source": 0, "text": "The next day, Malaysia’s banking and payment services industry imposed a temporary RM10,000 per-transaction limit on certain digital payment services, effective immediately until further notice, as a precautionary measure to protect customers." },
+    { "source": 0, "text": "Against this backdrop, cybersecurity expert and former CEO of CyberSecurity Malaysia Datuk Ts Dr Amirudin Abdul Wahab said AI had fundamentally changed the speed and sophistication of cyberattacks." }
+  ]
+}
