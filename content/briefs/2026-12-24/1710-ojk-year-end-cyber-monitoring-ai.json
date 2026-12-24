@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-24-ojk-year-end-cyber-monitoring",
+  "publishedAt": "2026-12-24T17:10:00+07:00",
+  "section": "sea",
+  "tags": ["banking", "rules"],
+  "company": "OJK",
+  "headline": "Indonesia's OJK has told banks to monitor systems around the clock",
+  "body": "Indonesia's Financial Services Authority, known as OJK, has told banks to monitor their systems around the clock during the year-end holiday period. The regulator says holiday transaction activity may rise, and OJK also wants banks to be able to pause transactions or temporarily close payment channels when they spot serious signs of fraud or cybercrime. Its banking supervision chief described the call on December 21.",
+  "note": "For banks, holiday IT staffing is a detail to check. OJK says monitoring and incident response should not depend on particular personnel.",
+  "sources": [
+    { "name": "Matrix News", "url": "https://web.matrixnews.in/news/u7ntrfdpuiwb6/indonesias-ojk-tells-banks-to-monitor-cyber-threats-around-the-clock" },
+    { "name": "CNBC Indonesia", "url": "https://www.cnbcindonesia.com/market/20261221200038-17-796143/libur-akhir-tahun-ojk-minta-bank-perkuat-benteng-siber" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Indonesia’s Financial Services Authority, known as OJK, has told banks to monitor their systems around the clock during the year-end holiday period." },
+    { "source": 0, "text": "The regulator says holiday transaction activity may rise, while cybercriminals could target weaknesses in banking systems." },
+    { "source": 0, "text": "OJK also wants banks to be able to pause transactions or temporarily close payment channels when they spot serious signs of fraud or cybercrime." },
+    { "source": 0, "text": "OJK says banks should maintain adequate IT staffing and ensure monitoring and incident-response functions do not depend on particular personnel." },
+    { "source": 0, "text": "21 December 2026 OJK’s banking supervision chief described the regulator’s call for banks to monitor system security around the clock." }
+  ]
+}
