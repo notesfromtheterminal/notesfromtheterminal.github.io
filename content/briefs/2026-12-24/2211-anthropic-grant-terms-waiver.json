@@ -1,0 +1,19 @@
+{
+  "id": "2026-12-24-anthropic-grant-terms-waiver",
+  "publishedAt": "2026-12-24T22:11:00+07:00",
+  "section": "models",
+  "company": "Anthropic",
+  "headline": "Anthropic's grant terms have applicants waive claims over similar research",
+  "body": "Under Section 3.5 of the terms for Anthropic's Exploration Grant Program, applicants \"waive any claim arising from such similarities\" with research Anthropic pursues independently, The Decoder reports. The Decoder says applications aren't confidential, and Anthropic can have Claude evaluate the submissions.",
+  "note": "Labs and universities that share unpublished data with AI companies may want to read the fine print on confidentiality and independent work before applying.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Through its Exploration Grant Program, Anthropic funds research institutions that test conjectures developed with Claude." },
+    { "source": 0, "text": "Section 3.5 makes clear that applicants have little recourse if Anthropic independently pursues the same idea." },
+    { "source": 0, "text": "You waive any claim arising from such similarities." },
+    { "source": 0, "text": "Under Anthropic's terms , applications aren't confidential, even when they include unpublished data and experimental plans." },
+    { "source": 0, "text": "Anthropic can have its own researchers, outside reviewers, and Claude evaluate the submissions." }
+  ]
+}

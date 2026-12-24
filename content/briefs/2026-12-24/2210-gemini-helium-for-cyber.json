@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-24-gemini-helium-for-cyber",
+  "publishedAt": "2026-12-24T22:10:00+07:00",
+  "section": "models",
+  "tags": ["banking"],
+  "company": "Google",
+  "headline": "Google releases Gemini Helium for cyber to approved Fairwind Program accounts",
+  "body": "Google says Gemini Helium for cyber is now available to all approved accounts in the Fairwind Program. Google says it scored 70.5 percent on CWE-Bench v2, which tests how well models generate patches, just shy of Neon's 70.7 percent, at half the cost. It requires prior approval, and Google requires 30 days of logging to monitor for abuse.",
+  "note": "Banks run large security teams, so the pitch of cheaper patch drafting and vulnerability finding is aimed at them, but the benchmark figures are Google's own and use needs prior approval.",
+  "figure": { "value": "70.5%", "label": "Gemini Helium Pass@1 on CWE-Bench v2, per Google" },
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Google says the model is now available to all approved accounts in the Fairwind Program ." },
+    { "source": 0, "text": "On CWE-Bench v2 , which tests how well models generate patches, Helium scored 70.5 percent, just shy of Neon's 70.7 percent." },
+    { "source": 0, "text": "Google says Helium achieved that result at half the cost." },
+    { "source": 0, "text": "Gemini Helium for cyber is available only through the Gemini Platform API and requires prior approval ." },
+    { "source": 0, "text": "Google also requires 30 days of logging to monitor for abuse." },
+    { "source": 0, "text": "The company says approved teams can use Helium to find vulnerabilities, draft patches, and review findings from web security tests." }
+  ]
+}
