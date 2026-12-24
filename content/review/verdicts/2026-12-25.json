@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-25",
+  "commit": "78fc397567ae348357ef45f238b2c5b52d644fe3",
+  "verdict": "APPROVED",
+  "at": "2026-12-24T16:48:15.040Z",
+  "notes": "Fixed by the review run, then approved:\n1. Malaysia: note said \"The industry described it as a precaution ... and that is a concrete example of what a pause on payment channels can look like for a customer at the checkout.\" Source (The Star): \"effective immediately until further notice, as a precautionary measure to protect customers\" is the reporter's wording, not the industry's, and the limit is not a pause on payment channels (that was OJK's wish, not in this section). New: \"The limit took effect immediately and runs until further notice, as a precautionary measure to protect customers.\"\n2. Google: note said \"Google's own benchmark has it at 70.5 percent ... at half the cost of Neon ... which is worth weighing for any security lead.\" Source: \"Helium scored 70.5 percent, just shy of Neon's 70.7 percent. Google says Helium achieved that result at half the cost.\" Source does not say half the cost of Neon or that the benchmark is Google's own; advice clause unsupported. New: \"Google says it scored 70.5 percent on CWE-Bench v2, just shy of Neon's 70.7 percent, at half the cost. It requires prior approval, and Google requires 30 days of logging to monitor for abuse.\" Also cut \"Meanwhile\".\n3. Heading \"Labs sell defense to approved teams\": source names one company and no sale. New: \"Google opens a cyber model to approved teams\"."
+}
