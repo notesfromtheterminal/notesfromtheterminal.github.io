@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-25-cnbc-ai-cyberattacks-familiar-playbook",
+  "publishedAt": "2026-12-25T22:10:00+07:00",
+  "section": "banking",
+  "tags": [],
+  "star": false,
+  "company": "401GO",
+  "headline": "CNBC: AI is intensifying the pace of cyberattacks, with incidents up at 401GO",
+  "body": "Brian Herr, chief information security officer at retirement platform 401GO, said his firm has seen an \"exponential\" increase in incidents. Herr said the methods being used are no different from what he's observed in his roughly three decades in the industry. Check Point reported that organizations were hit by 2,332 weekly cyberattacks on average in November, up 16% from a year earlier.",
+  "note": "For banks and lenders, the defenses the sources recommend are multi-factor authentication, keeping software up to date and rotating credentials.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Brian Herr, chief information security officer at fintech retirement benefit platform 401GO, said his firm has seen an \"exponential\" increase in incidents since \"Black October,\" when PHP programming language flaws were exposed by advanced AI models."
+    },
+    {
+      "source": 0,
+      "text": "While AI is intensifying the pace of attacks, Herr said the methods being used are no different from what he's observed in his roughly three decades in the industry."
+    },
+    {
+      "source": 0,
+      "text": "Check Point Software reported in its latest Cyber Threat Landscape update that organizations were hit by 2,332 weekly cyberattacks on average in November, up 16% from a year earlier."
+    },
+    {
+      "source": 0,
+      "text": "He stresses the importance of using multi-factor authentication and password generators, and keeping software up to date."
+    },
+    {
+      "source": 0,
+      "text": "She recommends that companies take stock of credentials, regularly rotating and refreshing them."
+    }
+  ]
+}
