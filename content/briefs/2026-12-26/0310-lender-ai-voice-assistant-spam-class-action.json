@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-26-lender-ai-voice-assistant-spam-class-action",
+  "publishedAt": "2026-12-26T03:10:00+07:00",
+  "section": "banking",
+  "tags": ["rules"],
+  "headline": "A spam-call class action is blaming a major lender's AI voice assistant",
+  "body": "On December 22, a new spam-call class action lawsuit is blaming a major lender's artificial intelligence voice assistant for inundating unwilling customers with numerous home loan solicitations.",
+  "note": "Lenders that deploy AI voice assistants now face consumer calling claims that name the tool itself.",
+  "sources": [
+    { "name": "National Mortgage News", "url": "https://www.nationalmortgagenews.com/news/loandepot-s-ai-agent-blamed-for-spam-calls-in-class-action-lawsuit" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "A new spam-call class action lawsuit is blaming a major lender's artificial intelligence voice assistant for inundating unwilling customers with numerous home loan solicitations." },
+    { "source": 0, "text": "Published December 22, 2026 4:06 PM EST" }
+  ]
+}

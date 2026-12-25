@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-26-bbva-hsbc-ai-agent-terms",
+  "publishedAt": "2026-12-26T03:05:00+07:00",
+  "section": "banking",
+  "tags": ["payments"],
+  "company": "BBVA",
+  "headline": "BBVA says customers are responsible for AI agents from third parties",
+  "body": "BBVA's amendment says customers will be responsible for the consequences of using AI tools developed by third parties, and it takes effect on 24 February 2027. HSBC announced on 16 December 2026 that external AI agents may not reach customer accounts or transact through its digital banking channels in the US. The banks offer distinct models for handling outside tools in digital banking.",
+  "note": "For bank customers, the contract terms now decide who answers for an agent's mistakes.",
+  "sources": [
+    { "name": "The Paypers", "url": "https://thepaypers.com/fintech/news/bbva-wells-fargo-and-hsbc-set-terms-for-third-party-ai-agent-access" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Spain-based BBVA has informed customers of an amendment to its Multichannel Contract and to the terms and conditions of its mobile application." },
+    { "source": 0, "text": "The amendment sets out the responsibilities and security measures that apply when customers use artificial intelligence tools developed by third parties to deal with the bank, and it takes effect on 24 February 2027." },
+    { "source": 0, "text": "It states that customers will be responsible for the consequences of using them, under the applicable conditions, and advises them to check the information these tools provide and to review any operations they complete." },
+    { "source": 0, "text": "HSBC has taken a stricter position in the US: in a statement published on 16 December 2026, the bank announced that external AI agents may not reach customer accounts or transact through its digital banking channels." },
+    { "source": 0, "text": "Side by side, the three banks offer distinct models for handling outside tools in digital banking." }
+  ]
+}
