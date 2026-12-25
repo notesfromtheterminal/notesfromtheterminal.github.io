@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-25-deepmind-multiverse-agent-benchmark",
+  "publishedAt": "2026-12-25T17:05:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "Google Deepmind",
+  "headline": "Even the best model fails at nearly a third of tasks in a Google Deepmind benchmark",
+  "body": "Google Deepmind's new MultiVerse benchmark puts 12 AI models to work in replicas of Gmail, Slack and other services, The Decoder says. Even the best model fails at nearly a third of the tasks. One of the scenarios it uses is a dinner email: the new time is nowhere to be found in the inbox or on the calendar, and the agent has to ask the user.",
+  "note": "For banks and payment firms, the path that fails in this example is the agent using the usual time, a practical test for any agent that acts across several systems.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "A new benchmark from Google Deepmind puts 12 AI models to work in replicas of Gmail, Slack, and other services."
+    },
+    {
+      "source": 0,
+      "text": "Even the best model fails at nearly a third of the tasks."
+    },
+    {
+      "source": 0,
+      "text": "Google Deepmind's new MultiVerse benchmark uses scenarios like this to test how reliably AI agents can get work done across multiple services."
+    },
+    {
+      "source": 0,
+      "text": "An AI agent needs to send an email rescheduling dinner plans, but the new time is nowhere to be found in the inbox or on the calendar."
+    },
+    {
+      "source": 0,
+      "text": "The agent has to ask the user."
+    },
+    {
+      "source": 0,
+      "text": "If it goes with the usual time from a recurring calendar event instead, it fails the task."
+    }
+  ]
+}
