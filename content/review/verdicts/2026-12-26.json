@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-26",
+  "commit": "a43dc9898129c8e86e2bbd040433989fd90df109",
+  "verdict": "APPROVED",
+  "at": "2026-12-25T16:47:58.646Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 2 (Assistants may pick the merchant). Note said: \"and among those shoppers the figure is 63%\", which pins 63% on the \"nearly half of U.S. consumers\" group. PYMNTS says: \"The risk is particularly pronounced among consumers who have used BNPL in the past three months. Among those shoppers, 63% would direct an AI assistant to switch merchants or abandon the purchase if their preferred installment payment option were unavailable.\" New: \"and among consumers who have used BNPL in the past three months, 63% would direct an AI assistant to switch merchants or abandon the purchase.\"\n2. Dek. Note said: \"Fake shopping sites, BNPL options and agent benchmarks all involve AI at the point of purchase.\" The agent-benchmark (dinner email) and cyberattack sections are not about the point of purchase. New: \"Fake shopping sites, BNPL shoppers and agent benchmarks all involve AI.\""
+}
