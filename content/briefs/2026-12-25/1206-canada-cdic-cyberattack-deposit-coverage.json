@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-25-canada-cdic-cyberattack-deposit-coverage",
+  "publishedAt": "2026-12-25T12:06:00+07:00",
+  "section": "banking",
+  "tags": [
+    "rules"
+  ],
+  "star": false,
+  "company": "CDIC",
+  "headline": "Canada's CDIC says deposit insurance doesn't cover cyberattack losses",
+  "body": "In a social media post on Thursday, the Canada Deposit Insurance Corp. (CDIC) said its deposit insurance doesn't cover losses from a cyberattack, and its president later apologized for the post. Two days earlier, Bank of Canada Governor Tiff Macklem had urged Canadians to keep some cash on hand. Fortune reported on December 21 that the finance minister said the government \"fully stands behind your deposits\".",
+  "note": "A line about deposit coverage can reach customers as news about safety, so banks and regulators have to plan for it alongside the cyber defenses themselves.",
+  "sources": [
+    {
+      "name": "Fortune",
+      "url": "https://fortune.com/2026/12/21/canada-cash-cyberattacks-bank-deposit-insurance-coverage-ai-hacks/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "On Thursday, the Canada Deposit Insurance Corp. decided that was a good time to explain on social media what it will do and what it won’t do."
+    },
+    {
+      "source": 0,
+      "text": "“CDIC deposit insurance doesn't cover deposit losses due to fraud, scams, or theft, including losses resulting from a cyberattack or other fraudulent activity,” it said."
+    },
+    {
+      "source": 0,
+      "text": "CDIC President Gina Byrne apologized for the initial post, saying in a statement that Canada’s banking system has multiple layers of protection for depositors."
+    },
+    {
+      "source": 0,
+      "text": "It apparently failed to read the room because just two days earlier Canadians were urged to keep plenty of cash handy in the event of a cyberattack."
+    },
+    {
+      "source": 0,
+      "text": "That same day, Bank of Canada Governor Tiff Macklem cited the cyber threat as he exhorted Canadians to brace for disruption."
+    },
+    {
+      "source": 0,
+      "text": "“I would recommend you keep some cash on hand. Keep some of our beautiful banknotes on hand.”"
+    },
+    {
+      "source": 0,
+      "text": "“Canadians work hard for their money. That is why the government fully stands behind your deposits and behind the institutions and regulators that protect against cyberattacks on your hard-earned money,” Finance Minister François-Philippe Champagne said on social media Saturday evening."
+    },
+    {
+      "source": 0,
+      "text": "December 21, 2026, 11:35 AM ET"
+    }
+  ]
+}
