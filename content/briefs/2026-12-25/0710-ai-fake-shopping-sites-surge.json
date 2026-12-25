@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-25-ai-fake-shopping-sites-surge",
+  "publishedAt": "2026-12-25T07:10:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "headline": "AI tools enabled a surge in fake online shopping sites, WSJ reports",
+  "body": "AI tools have enabled a surge in fake websites used by scammers to steal credit card numbers, the Wall Street Journal reported. The report cited Gen Digital data showing 25 million blocked attempts to visit fake shopping sites in October, and Federal Trade Commission data showing $117.7 million in losses to online shopping fraud in 2025.",
+  "note": "For banks and card issuers, the fraud often begins with a link a shopper clicks, well before any payment is made.",
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/commerce/ecommerce/2026/ai-tools-power-surge-fake-ecommerce-sites/" }
+  ],
+  "wire": ["4cf167c21368"],
+  "evidence": [
+    { "source": 0, "text": "Artificial intelligence tools have enabled a surge in fake websites used by scammers to steal shoppers’ credit card numbers and other personal information, The Wall Street Journal reported Wednesday (Dec. 23)." },
+    { "source": 0, "text": "Outlining the surge in the number of fake websites, the report cited data from Gen Digital showing that the company blocked 25 million attempts to visit fake shopping sites in October, from Check Point Software Technologies showing that nearly one-fifth of the over 4,000 new sales-related domains registered in October and early November are risky and from the Federal Trade Commission showing that consumers’ losses to online shopping fraud totaled $117.7 million in 2025." },
+    { "source": 0, "text": "Shoppers often land on these sites by clicking on links displayed in search results, social media ads or artificial intelligence chatbots, according to the report." }
+  ]
+}
