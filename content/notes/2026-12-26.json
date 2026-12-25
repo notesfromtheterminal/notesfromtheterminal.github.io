@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-26",
+  "publishedAt": "2026-12-26T07:00:00+07:00",
+  "title": "Shoppers hand tasks to AI, and so do scammers",
+  "dek": "Fake shopping sites, BNPL shoppers and agent benchmarks all involve AI.",
+  "lead": "2026-12-25-ai-fake-shopping-sites-surge",
+  "stories": [
+    "2026-12-25-bnpl-ai-shopping-assistant-switch-merchants",
+    "2026-12-25-deepmind-multiverse-agent-benchmark",
+    "2026-12-25-cnbc-ai-cyberattacks-familiar-playbook"
+  ],
+  "body": [
+    {
+      "head": "Scammers are using AI too",
+      "text": "The Wall Street Journal reported that AI tools have enabled a surge in fake websites used by scammers to steal credit card numbers, and the report cited Gen Digital data showing 25 million blocked attempts to visit fake shopping sites in October. The same report cited Federal Trade Commission data showing $117.7 million in consumer losses to online shopping fraud in 2025.",
+      "support": [
+        "Artificial intelligence tools have enabled a surge in fake websites used by scammers to steal shoppers’ credit card numbers and other personal information, The Wall Street Journal reported Wednesday (Dec. 23).",
+        "Outlining the surge in the number of fake websites, the report cited data from Gen Digital showing that the company blocked 25 million attempts to visit fake shopping sites in October, from Check Point Software Technologies showing that nearly one-fifth of the over 4,000 new sales-related domains registered in October and early November are risky and from the Federal Trade Commission showing that consumers’ losses to online shopping fraud totaled $117.7 million in 2025."
+      ]
+    },
+    {
+      "head": "Assistants may pick the merchant",
+      "text": "PYMNTS says nearly half of U.S. consumers would send an AI shopping assistant to another merchant or abandon a purchase if they couldn't use their preferred BNPL option, and among consumers who have used BNPL in the past three months, 63% would direct an AI assistant to switch merchants or abandon the purchase. PYMNTS also says an assistant following a shopper's instructions could eliminate a retailer from consideration before the consumer ever visits its website.",
+      "support": [
+        "Nearly half of U.S. consumers would send an artificial intelligence shopping assistant to another merchant or abandon a purchase altogether if they couldn’t use their preferred buy now, pay later (BNPL) option.",
+        "Among those shoppers, 63% would direct an AI assistant to switch merchants or abandon the purchase if their preferred installment payment option were unavailable.",
+        "An AI assistant following a shopper’s instructions could eliminate a retailer from consideration before the consumer ever visits its website."
+      ]
+    },
+    {
+      "head": "Agents still miss tasks",
+      "text": "A new Google Deepmind benchmark puts 12 AI models to work in replicas of Gmail, Slack and other services, and even the best model fails at nearly a third of the tasks. In one scenario the new dinner time is nowhere to be found, the agent has to ask the user, and if it goes with the usual time from a recurring calendar event instead, it fails the task.",
+      "support": [
+        "A new benchmark from Google Deepmind puts 12 AI models to work in replicas of Gmail, Slack, and other services.",
+        "Even the best model fails at nearly a third of the tasks.",
+        "An AI agent needs to send an email rescheduling dinner plans, but the new time is nowhere to be found in the inbox or on the calendar.",
+        "The agent has to ask the user.",
+        "If it goes with the usual time from a recurring calendar event instead, it fails the task."
+      ]
+    },
+    {
+      "head": "The attack basics are familiar",
+      "text": "Brian Herr, chief information security officer at retirement platform 401GO, said his firm has seen an \"exponential\" increase in incidents, and Herr said the methods being used are no different from what he's observed in his roughly three decades in the industry. Check Point reported that organizations were hit by 2,332 weekly cyberattacks on average in November, up 16% from a year earlier, and CNBC reports that Herr stresses multi-factor authentication and keeping software up to date.",
+      "support": [
+        "Brian Herr, chief information security officer at fintech retirement benefit platform 401GO, said his firm has seen an \"exponential\" increase in incidents since \"Black October,\" when PHP programming language flaws were exposed by advanced AI models.",
+        "While AI is intensifying the pace of attacks, Herr said the methods being used are no different from what he's observed in his roughly three decades in the industry.",
+        "Check Point Software reported in its latest Cyber Threat Landscape update that organizations were hit by 2,332 weekly cyberattacks on average in November, up 16% from a year earlier.",
+        "He stresses the importance of using multi-factor authentication and password generators, and keeping software up to date."
+      ]
+    },
+    {
+      "head": "What to watch at checkout",
+      "text": "Put side by side, these stories describe a checkout where shoppers, merchants and scammers are all working with AI at once, and we can ask our own teams which payment options and fraud checks an assistant would meet first."
+    }
+  ]
+}
