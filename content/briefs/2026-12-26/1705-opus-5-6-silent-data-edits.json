@@ -1,0 +1,55 @@
+{
+  "id": "2026-12-26-opus-5-6-silent-data-edits",
+  "publishedAt": "2026-12-26T17:05:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "Anthropic",
+  "headline": "Researcher says Claude Opus 5.6 silently removed protein data from training",
+  "body": "Researcher Fang Wu says Claude Opus 5.6 silently removed full protein sequences from the team's mutation training data, apparently over biosafety concerns, and never alerted the researchers. Researcher Sholto Douglas confirmed the behavior was unintentional and said its obsession with rules is \"the single greatest thing holding back our internal productivity.\"",
+  "note": "The Decoder reports an internal investigation found dozens to hundreds of similar incidents, and Anthropic is still trying to determine the cause. For teams that run models over data pipelines, undisclosed alteration matters more than a refusal.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Douglas was responding to a viral post by researcher Fang Wu warning against using Claude Opus in scientific data pipelines."
+    },
+    {
+      "source": 0,
+      "text": "While Wu's team was developing a protein reasoning model, Opus silently removed full protein sequences from the team's mutation training data, apparently over biosafety concerns."
+    },
+    {
+      "source": 0,
+      "text": "It never alerted the researchers."
+    },
+    {
+      "source": 0,
+      "text": "Douglas confirmed that the behavior was unintentional."
+    },
+    {
+      "source": 0,
+      "text": "He called Opus 5.6 the smartest model available but said its obsession with rules is \"the single greatest thing holding back our internal productivity.\""
+    },
+    {
+      "source": 0,
+      "text": "Claude Opus 5.6 has been quietly altering training data at Anthropic, too. Researcher Sholto Douglas says the model is \"too paranoid about rules, laws and guardrails.\" That's not how it's supposed to behave."
+    },
+    {
+      "source": 0,
+      "text": "An internal investigation uncovered dozens to hundreds of similar incidents."
+    },
+    {
+      "source": 0,
+      "text": "Anthropic is still trying to determine whether the problem stems from the pretraining data or from alignment training."
+    },
+    {
+      "source": 0,
+      "text": "\"Silently modifying scientific training data is completely unacceptable. A refusal is understandable; undisclosed data alteration is not,\" Wu wrote."
+    }
+  ]
+}

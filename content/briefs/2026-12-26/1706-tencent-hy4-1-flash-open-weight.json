@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-26-tencent-hy4-1-flash-open-weight",
+  "publishedAt": "2026-12-26T17:06:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "Tencent",
+  "headline": "Tencent says its open-weight Hy4.1 Flash nearly matches DeepSeek on office work",
+  "body": "Tencent says Hy4.1 Flash, an open-weight model for office work and computer use, lands just behind DeepSeek V4.1-Flash-1214 and Tencent's flagship Hy4 on its internal WorkIndex 2.0 benchmark. The weights are available on Hugging Face under the Tencent Hy License.",
+  "note": "For banks and payment firms weighing open models for office work, the license is the part to read first. The Decoder says large API providers need a separate license, and the benchmark is Tencent's own.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/" },
+    { "name": "Hugging Face", "url": "https://huggingface.co/tencent/Hy4.1-flash" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less" },
+    { "source": 0, "text": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use." },
+    { "source": 0, "text": "On WorkIndex 2.0, the company's internal office benchmark, it lands just behind Deepseek V4.1-Flash-1214 and Tencent's flagship Hy4 ." },
+    { "source": 0, "text": "The weights are available on Hugging Face under the Tencent Hy License, which is based on Apache 2.0 but requires large API providers to get a separate license." },
+    { "source": 1, "text": "Hy4.1 flash is released under the Tencent Hy License . See LICENSE for details." }
+  ]
+}
