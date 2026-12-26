@@ -1,0 +1,21 @@
+{
+  "id": "2026-12-26-mistral-vibe-update-nano-flash",
+  "publishedAt": "2026-12-26T22:05:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "Mistral",
+  "headline": "Mistral 5 Nano climbed from 31 to 42 points on a coding agent index after a Vibe update",
+  "body": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index, and the larger Mistral 5 Flash from 43 to 47. Mistral credits a better harness. Nano's API cost per task rose from $0.35 to $0.42, according to Artificial Analysis, while Flash's dipped from $0.67 to $0.63.",
+  "note": "For teams weighing small models for internal coding work, the agent harness around a model can move results as much as the model itself. Studies disagree on how much the harness matters, so a test on your own codebase is the safer check.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index." },
+    { "source": 0, "text": "The larger Mistral 5 Flash climbed from 43 to 47." },
+    { "source": 0, "text": "Mistral credits a better harness , released a week after both models launched ." },
+    { "source": 0, "text": "Nano's API cost per task rose from $0.35 to $0.42, according to Artificial Analysis , while Flash's dipped from $0.67 to $0.63." },
+    { "source": 0, "text": "Studies disagree on how much the harness matters." }
+  ]
+}
