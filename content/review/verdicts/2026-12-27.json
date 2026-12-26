@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-27",
+  "commit": "1e7f185131b97429545ef94cc708a70ebf06ca16",
+  "verdict": "APPROVED",
+  "at": "2026-12-26T16:48:07.274Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section \"Two banks, two models\": note said \"Side by side, the three banks offer distinct models...\" but names only two banks (source's three include Wells Fargo). Source: \"Side by side, the three banks offer distinct models for handling outside tools in digital banking.\" Fix: cut the sentence and its support line. Also \"BBVA lets customers use outside tools and puts the consequences on them\" became \"BBVA puts the consequences of using outside tools on customers\" (source: customers will be responsible for the consequences of using them).\n2. Section \"A lender's own assistant in court\": note said \"Meanwhile the tool can be the bank's own.\" Source says \"a major lender's artificial intelligence voice assistant\"; a lender is not stated to be a bank, and \"meanwhile\" adds a time link. Fix: cut the sentence."
+}
