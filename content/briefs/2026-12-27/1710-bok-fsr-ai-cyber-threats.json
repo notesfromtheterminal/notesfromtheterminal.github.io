@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-27-bok-fsr-ai-cyber-threats",
+  "publishedAt": "2026-12-27T17:10:00+07:00",
+  "section": "rules",
+  "tags": ["banking"],
+  "company": "Bank of Korea",
+  "headline": "Bank of Korea says AI-based cyber threats could undermine financial stability",
+  "body": "On December 23, the Bank of Korea identified AI-based cyber threats as a new risk in its financial stability report for the second half of 2026. It surveyed 31 financial institutions, including banks and large securities firms, and only 14.3% had contingency plans in place, while 9.5% inspected the security of external vendors.",
+  "note": "For banks and securities firms, the report points to a small number of AI developers and to attacks that could hit several institutions at once. Its answer is joint contingency plans, tested across the financial sector.",
+  "figure": { "value": "14.3%", "label": "of 31 surveyed financial institutions had contingency plans in place" },
+  "sources": [
+    { "name": "Asia Business Daily", "url": "https://view.asiae.co.kr/en/article/2026122219433903626" },
+    { "name": "Korea Times", "url": "https://koreatimes.co.kr/economy/20261223/bok-sees-potential-financial-stability-risks-from-cyberthreats-ai-slowdown-private-sector-debt" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "The Bank of Korea has identified AI-based cyber threats as a new risk that could undermine financial stability." },
+    { "source": 0, "text": "On December 23, the Bank of Korea issued this warning in its “Financial Stability Report for the Second Half of 2026,” emphasizing the need for joint contingency plans across the financial sector and a system-wide response." },
+    { "source": 0, "text": "The Bank of Korea surveyed 31 financial institutions, including banks and large securities firms." },
+    { "source": 0, "text": "However, only 14.3% had contingency plans in place, including plans for customer protection, and just 9.5% inspected the security of external vendors." },
+    { "source": 0, "text": "This could spread concerns about eroding confidence across the financial sector through simultaneous attacks on multiple financial institutions, shared dependence on a small number of AI developers, and gaps in defenses." },
+    { "source": 0, "text": "To prepare for situations in which multiple financial institutions are affected simultaneously, contingency plans should set out recovery priorities for essential financial services and alternative means of providing them, and should be tested through joint exercises across the financial sector" },
+    { "source": 1, "text": "In its financial stability report, the central bank said the country's financial system remains relatively stable, backed by solid growth in the real economy, the strong resilience of financial institutions and robust external payment capacity." },
+    { "source": 1, "text": "The Bank of Korea (BOK) said Wednesday that widening cyberthreats, a contraction in artificial intelligence (AI)-related investment, global monetary tightening and weak financial soundness in the private sector could undermine the country's financial stability." }
+  ]
+}
