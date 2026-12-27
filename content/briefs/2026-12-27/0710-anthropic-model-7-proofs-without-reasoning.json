@@ -1,0 +1,16 @@
+{
+  "id": "2026-12-27-anthropic-model-7-proofs-without-reasoning",
+  "publishedAt": "2026-12-27T07:10:00+07:00",
+  "section": "models",
+  "tags": [],
+  "headline": "Anthropic's internal Model 7 produces proofs without spelling out its reasoning",
+  "body": "Anthropic's internal \"Model 7\" produces mathematical proofs and can write attack code in fewer than 320 characters. A safety evaluation by METR shows why its ability to do this without spelling out its reasoning could make AI harder to monitor.",
+  "note": "If a model reaches answers without visible reasoning, monitoring that reads the reasoning may catch less, which matters for banks that audit AI agents.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Anthropic's internal AI model, \"Model 7,\" produces mathematical proofs, cracks tricky crosswords, and can write attack code in fewer than 320 characters." },
+    { "source": 0, "text": "A safety evaluation by the research organization METR shows why the model's ability to do all this without spelling out its reasoning could make AI harder to monitor." }
+  ]
+}

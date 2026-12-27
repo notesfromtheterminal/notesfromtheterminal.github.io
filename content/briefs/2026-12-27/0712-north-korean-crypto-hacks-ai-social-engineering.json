@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-27-north-korean-crypto-hacks-ai-social-engineering",
+  "publishedAt": "2026-12-27T07:12:00+07:00",
+  "section": "payments",
+  "tags": [
+    "banking"
+  ],
+  "headline": "North Korean crypto hacks reportedly used AI tools and social engineering",
+  "body": "The WSJ reviewed data from a North Korean operation the FBI has dubbed FaceStealer, and the data reportedly reveals hackers used AI tools developed by American companies. AI is involved in nearly every stage, but the hackers also rely on classic social engineering. The FBI says the operation has resulted in more than $400 million in stolen crypto.",
+  "note": "Attacks that pair AI tools with classic social engineering are a fraud risk for any firm that moves money.",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.”"
+    },
+    {
+      "source": 0,
+      "text": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok."
+    },
+    {
+      "source": 0,
+      "text": "But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering."
+    },
+    {
+      "source": 0,
+      "text": "It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto."
+    }
+  ]
+}
