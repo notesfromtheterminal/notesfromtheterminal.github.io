@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-28-china-payment-firms-ai-cyberattacks",
+  "publishedAt": "2026-12-28T03:08:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "headline": "More than 50 Chinese payment firms reportedly hit by AI-assisted cyberattacks",
+  "body": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one business suffering losses of hundreds of thousands of dollars. AI-linked cyberattackers are believed to have compromised internal business systems and used banking connections to initiate unauthorized transactions. It remains unclear whether vulnerabilities in the software itself played a role, or which AI tools were used.",
+  "note": "The reported path ran through business software and the connections between corporate systems and banks, which is the link payments firms would need to check first.",
+  "figure": { "value": "50+", "label": "third-party payment firms in China reportedly hit" },
+  "sources": [
+    { "name": "TechCrunch", "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks during Christmas week, with at least one business suffering losses of hundreds of thousands of dollars." },
+    { "source": 0, "text": "The latest attacks in China mark the first reported cases in the country since a rise in AI-linked cyberattacks targeting financial systems worldwide in late September" },
+    { "source": 0, "text": "The incidents in China highlight potential security risks in enterprise resource planning (ERP) software, which businesses use to manage operations, including accounting and payments." },
+    { "source": 0, "text": "The AI-linked cyberattackers are believed to have compromised internal business systems and used these banking connections to initiate unauthorized transactions." },
+    { "source": 0, "text": "It remains unclear whether vulnerabilities in the software itself played a role in the attacks, or which AI tools were used." },
+    { "source": 0, "text": "Chinese financial authorities reportedly called for stronger cybersecurity safeguards last week, according to the report by Caixin." },
+    { "source": 0, "text": "Many of the affected companies used software from providers such as Kingdee and Yony, as well as services that connect corporate systems directly to banks." }
+  ]
+}
