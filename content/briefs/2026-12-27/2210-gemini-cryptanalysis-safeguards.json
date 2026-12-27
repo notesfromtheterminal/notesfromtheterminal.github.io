@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-27-gemini-cryptanalysis-safeguards",
+  "publishedAt": "2026-12-27T22:10:00+07:00",
+  "section": "models",
+  "tags": ["rules"],
+  "company": "Google DeepMind",
+  "headline": "Google DeepMind starts rolling out Gemini safeguards against breaking cryptography",
+  "body": "Google DeepMind says it has started rolling out safeguards on its latest Gemini models, presently Carbon and Neon, intended to prevent using Gemini to break widely used cryptographic schemes. It says defenders can still use Gemini to port their code to post-quantum cryptography, and that it expects the guardrails to affect a limited number of very specific requests.",
+  "note": "Financial systems are among the things the post names as protected by cryptography, and the stated carve-out for post-quantum migration work matters for bank security teams. DeepMind itself says such guardrails can occasionally cause unnecessary refusals.",
+  "sources": [
+    { "name": "Google DeepMind", "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography." },
+    { "source": 0, "text": "In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries." },
+    { "source": 0, "text": "With these steps, we expect the guardrails to affect a limited number of very specific requests." },
+    { "source": 0, "text": "Modern cryptography underpins the security of the internet, protecting everything from private communications and financial systems to software updates and cloud infrastructure." },
+    { "source": 0, "text": "We acknowledge that AI-based guardrails for dual-use operations such as cryptanalysis can occasionally result in unnecessary refusals." }
+  ]
+}
