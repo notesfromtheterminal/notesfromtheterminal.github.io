@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-28",
+  "publishedAt": "2026-12-28T07:00:00+07:00",
+  "title": "Regulators are asking banks to prepare for AI-powered attacks",
+  "dek": "Central banks in Korea and Thailand and a lab's own safeguards all point at the same cyber question for finance teams.",
+  "lead": "2026-12-27-bok-fsr-ai-cyber-threats",
+  "stories": [
+    "2026-12-27-bot-circular-ai-cyber-monitoring",
+    "2026-12-27-north-korean-crypto-hacks-ai-social-engineering",
+    "2026-12-27-gemini-cryptanalysis-safeguards"
+  ],
+  "body": [
+    {
+      "head": "Korea's central bank flags the gap",
+      "text": "The Bank of Korea has identified AI-based cyber threats as a new risk in its financial stability report for the second half of 2026, and it surveyed 31 financial institutions, including banks and large securities firms. Only 14.3% had contingency plans in place, and just 9.5% inspected the security of external vendors.",
+      "support": [
+        "The Bank of Korea has identified AI-based cyber threats as a new risk that could undermine financial stability.",
+        "The Bank of Korea surveyed 31 financial institutions, including banks and large securities firms.",
+        "However, only 14.3% had contingency plans in place, including plans for customer protection, and just 9.5% inspected the security of external vendors."
+      ]
+    },
+    {
+      "head": "Thailand instructs institutions on cyber threats",
+      "text": "Meanwhile the Bank of Thailand has instructed financial institutions to strengthen monitoring, prevention and response against cyber threats, particularly those powered by AI, and a newly issued circular directs institutions to manage third-party risks.",
+      "support": [
+        "The Bank of Thailand (BOT) has instructed financial institutions to strengthen monitoring, prevention, and response efforts against cyber threats, particularly those powered by artificial intelligence (AI).",
+        "A newly issued BOT circular directs institutions to address security vulnerabilities, enforce strict access controls on critical data, and manage third-party risks."
+      ]
+    },
+    {
+      "head": "Attackers use AI and old tricks",
+      "text": "The WSJ reportedly reviewed data from a North Korean operation the FBI has dubbed FaceStealer, and the data reportedly reveals hackers used AI tools from American companies. AI is involved in \"nearly every stage\" of the hacks, while the perpetrators also rely on classic social engineering, and the FBI says the operation has resulted in more than $400 million in stolen crypto.",
+      "support": [
+        "The WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.”",
+        "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok.",
+        "But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.",
+        "It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto."
+      ]
+    },
+    {
+      "head": "A lab adds its own guardrails",
+      "text": "Google DeepMind says it has started rolling out safeguards on its latest Gemini models intended to prevent using Gemini to break widely used cryptographic schemes, and it says defenders can still use Gemini to port their code to post-quantum cryptography. The company expects the guardrails to affect a limited number of very specific requests.",
+      "support": [
+        "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography.",
+        "In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic libraries.",
+        "With these steps, we expect the guardrails to affect a limited number of very specific requests."
+      ]
+    },
+    {
+      "head": "Questions for this week",
+      "text": "In our own shops we can ask whether our contingency plans exist on paper and have been tested, who watches our systems overnight, and which outside vendors we have actually looked at."
+    }
+  ]
+}
