@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-27-bot-circular-ai-cyber-monitoring",
+  "publishedAt": "2026-12-27T12:12:00+07:00",
+  "section": "sea",
+  "tags": [
+    "banking"
+  ],
+  "company": "Bank of Thailand",
+  "headline": "Bank of Thailand has instructed financial institutions to strengthen cyber monitoring",
+  "body": "On 24 December, the Bank of Thailand (BOT) has instructed financial institutions to strengthen monitoring, prevention and response against cyber threats, particularly those powered by artificial intelligence. Institutions are required to maintain 24/7 threat monitoring and robust data recovery capabilities, in case primary and backup systems are compromised. A new circular also directs institutions to manage third-party risks, and the measures apply to specialised financial institutions (SFIs).",
+  "note": "For Thai financial institutions, 24/7 threat monitoring is now a requirement, and third-party risks are covered too.",
+  "sources": [
+    {
+      "name": "Nation Thailand",
+      "url": "https://www.nationthailand.com/business/banking-finance/40075026"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "THURSDAY, DECEMBER 24, 2026"
+    },
+    {
+      "source": 0,
+      "text": "The Bank of Thailand (BOT) has instructed financial institutions to strengthen monitoring, prevention, and response efforts against cyber threats, particularly those powered by artificial intelligence (AI)."
+    },
+    {
+      "source": 0,
+      "text": "Institutions are required to maintain 24/7 threat monitoring and establish robust data recovery capabilities to prevent service interruptions if primary and backup systems are compromised."
+    },
+    {
+      "source": 0,
+      "text": "A newly issued BOT circular directs institutions to address security vulnerabilities, enforce strict access controls on critical data, and manage third-party risks."
+    },
+    {
+      "source": 0,
+      "text": "The measures also apply to specialised financial institutions (SFIs)."
+    }
+  ]
+}
