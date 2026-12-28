@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-28-amazon-agentic-shopping-talks-meta-openai",
+  "publishedAt": "2026-12-28T12:05:00+07:00",
+  "section": "payments",
+  "tags": ["models"],
+  "company": "Amazon",
+  "headline": "Amazon is discussing potential agentic shopping agreements with Meta and OpenAI, FT reports",
+  "body": "The Financial Times reported that Amazon is discussing potential agreements with Meta and OpenAI, according to sources familiar with the matter. Both companies have their own AI agents, Muse and Dots. PYMNTS has contacted Amazon for comment but has not yet gotten a reply.",
+  "note": "Amazon has spent more than a year resisting third-party AI agents, which could let shoppers bypass its storefront and its advertising revenue. Agreements with Meta and OpenAI would show whether Amazon will let outside agents reach its shoppers.",
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/amazon-could-open-door-to-meta-and-openai-shopping-agents/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Now, the company is considering potential agentic shopping collaborations with other, much larger partners, the Financial Times (FT) reported Friday (Dec. 25)." },
+    { "source": 0, "text": "Amazon is discussing potential agreements with fellow tech giants Meta and OpenAI , sources familiar with the matter told the FT." },
+    { "source": 0, "text": "Both companies have their own AI agents, Muse and Dots." },
+    { "source": 0, "text": "This comes after more than a year of Amazon resisting third-party AI agents, FT added, noting that agents pose a risk to Amazon in that they could allow consumers to bypass its storefront, which it uses to drive advertising revenue." },
+    { "source": 0, "text": "PYMNTS has contacted Amazon for comment but has not yet gotten a reply." }
+  ]
+}
