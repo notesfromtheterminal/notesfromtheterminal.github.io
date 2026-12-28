@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-29",
+  "publishedAt": "2026-12-29T07:00:00+07:00",
+  "title": "Who gets to let an AI agent in the door",
+  "dek": "Amazon, Nubank and several big banks are each setting how much access outside AI agents should get.",
+  "lead": "2026-12-28-amazon-agentic-shopping-talks-meta-openai",
+  "stories": [
+    "2026-12-22-nubank-agents-customer-accounts",
+    "2026-12-26-bbva-hsbc-ai-agent-terms",
+    "2026-12-24-banks-ai-agent-liability-clauses"
+  ],
+  "body": [
+    {
+      "head": "Amazon weighs opening its storefront",
+      "text": "Sources familiar with the matter told the FT that Amazon is discussing potential agreements with fellow tech giants Meta and OpenAI. This comes after more than a year of Amazon resisting third-party AI agents.",
+      "support": [
+        "Amazon is discussing potential agreements with fellow tech giants Meta and OpenAI , sources familiar with the matter told the FT.",
+        "This comes after more than a year of Amazon resisting third-party AI agents, FT added, noting that agents pose a risk to Amazon in that they could allow consumers to bypass its storefront, which it uses to drive advertising revenue."
+      ]
+    },
+    {
+      "head": "Nubank lets the customer hold the keys",
+      "text": "Nubank launched Nubank for Agents on Dec. 14, and customers choose what the assistant can do, set limits and approve every payment. At the same time PYMNTS reports that JPMorgan Chase and Citi block outside agents from customer accounts, though JPMorgan is beginning to open up through partnerships such as ChatGPT Wallet.",
+      "support": [
+        "Nubank launched Nubank for Agents on Dec. 14, letting customers connect AI platforms such as ChatGPT to their accounts to check their financial information and prepare Pix instant payments at participating merchants.",
+        "Customers choose what the assistant can do, set limits and approve every payment.",
+        "JPMorgan Chase and Citi block outside agents from customer accounts, though JPMorgan is beginning to open up through partnerships such as ChatGPT Wallet."
+      ]
+    },
+    {
+      "head": "Contracts now name who answers",
+      "text": "BBVA's amendment says customers will be responsible for the consequences of using AI tools developed by third parties, and it takes effect on 24 February 2027. At the same time, the AP reports that JPMorgan Chase, Citi and Wells Fargo have updated their terms to say customers are liable for losses from AI agent activity once they authorize those agents.",
+      "support": [
+        "The amendment sets out the responsibilities and security measures that apply when customers use artificial intelligence tools developed by third parties to deal with the bank, and it takes effect on 24 February 2027.",
+        "It states that customers will be responsible for the consequences of using them, under the applicable conditions, and advises them to check the information these tools provide and to review any operations they complete.",
+        "JPMorgan Chase, Citi and Wells Fargo have all updated their terms and conditions or added clauses to account agreements in recent weeks to clarify this point, stating explicitly that customers are liable for losses arising from AI agent activity once they authorize those agents to access their accounts."
+      ]
+    },
+    {
+      "head": "Read-only is the common middle",
+      "text": "The AP also reports that many banks have begun allowing \"read-only\" access to AI-backed programs, which means the AI can see and analyze financial data without the ability to move money or manipulate accounts. Some banks, such as Charles Schwab, have chosen to block AI agents from their platforms.",
+      "support": [
+        "Separately, many banks have begun allowing “read-only” access to AI-backed programs, which means the AI can see and analyze financial data without the ability to move money or manipulate accounts.",
+        "Some banks, such as Charles Schwab, have chosen to block AI agents from their platforms, while others, including Bank of America, JPMorgan and Citi, are restricting agents' activity."
+      ]
+    },
+    {
+      "head": "Questions for this week",
+      "text": "In our own shops we can ask which of these doors we have actually decided on, who in the business signs off on outside agents, and whether our customer terms say clearly who answers when one goes wrong."
+    }
+  ]
+}
