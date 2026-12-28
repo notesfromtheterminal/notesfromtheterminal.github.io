@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-29",
+  "commit": "309edd73c8be92374f9156865088f7f84c28253e",
+  "verdict": "APPROVED",
+  "at": "2026-12-28T16:48:16.707Z",
+  "notes": "Fixed by the review run, then approved:\n1. Sections \"Contracts now name who answers\" and \"Read-only is the common middle\" rested on an AP/ABC News article that returns HTTP 404 and could not be read. Cut the AP sentence in section 3 (JPMorgan, Citi, Wells Fargo terms) and the whole \"Read-only\" section; BBVA sentence kept (Paypers: \"customers will be responsible for the consequences of using them\").\n2. Section 2: \"At the same time PYMNTS reports\" -> \"PYMNTS also reports\" (no time link between the two claims in the source)."
+}
