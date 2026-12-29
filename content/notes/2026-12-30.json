@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-30",
+  "publishedAt": "2026-12-30T07:00:00+07:00",
+  "title": "Where the agent runs and who stays accountable",
+  "dek": "Morgan Stanley, AWS and Anthropic each show a different side of putting AI agents to work.",
+  "lead": "2026-12-29-morgan-stanley-ai-agent-reconciliation-breaks",
+  "stories": [
+    "2026-12-29-aws-bedrock-managed-agents-openai-preview",
+    "2026-12-29-anthropic-umber-finch-fraud-test-ended"
+  ],
+  "body": [
+    {
+      "head": "An agent doing back-office work",
+      "text": "Morgan Stanley is using an AI agent to help its controllers investigate reconciliation breaks, which are financial records that don't match. According to an Anthropic case study, the agent processed 18,000 of them in its first month, and the bank's professionals remain accountable for oversight, controls and outcomes.",
+      "support": [
+        "Morgan Stanley is using an artificial intelligence agent to help its controllers investigate reconciliation breaks, or financial records that don’t match.",
+        "The agent processed 18,000 of them in its first month of use, according to a case study by Anthropic , which helped the bank build the agent.",
+        "Morgan Stanley’s professionals remain accountable for oversight, controls and outcomes, according to the study."
+      ]
+    },
+    {
+      "head": "Control over where agents run",
+      "text": "AWS has introduced Amazon Bedrock Managed Agents for OpenAI in preview, and its blog post says customers can keep inference and session state on Amazon Bedrock and keep tool execution on compute they control. The post also says the customer's existing identity and permissions apply, and a risk team will want to read that post for itself.",
+      "support": [
+        "Amazon Web Services ( AWS ) has introduced Amazon Bedrock Managed Agents for OpenAI (BMA) in preview, saying in a Monday (Dec. 28) blog post that this enables customers to build agents with OpenAI models, keep the inference and session state on Amazon Bedrock and keep the tool execution on compute they control.",
+        "In addition, the customer’s existing identity and permissions apply, according to the post."
+      ]
+    },
+    {
+      "head": "A vendor answers for its own test",
+      "text": "Anthropic said it is deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts. The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27, and did not run on Team and Enterprise accounts.",
+      "support": [
+        "Anthropic on Tuesday said it's deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts.",
+        "The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27, and \"did not read your chats, documents, or anything you typed.\"",
+        "Anthropic said it will delete the data collected and noted that the test did not run on Team and Enterprise accounts."
+      ]
+    },
+    {
+      "head": "Questions for this week",
+      "text": "For those of us who run operations or vendor reviews, it is worth asking where each agent we use actually runs, which of our own people stay accountable for its output, and what our vendors have told us about the checks they run on our devices."
+    }
+  ]
+}
