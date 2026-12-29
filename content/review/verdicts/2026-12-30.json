@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-30",
+  "commit": "10e6029df988451feee87f74ea468d8e79465329",
+  "verdict": "APPROVED",
+  "at": "2026-12-29T16:48:29.156Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 2: note said \"Meanwhile AWS has introduced...\"; AWS's post was Monday Dec. 28, Anthropic's statement Tuesday, so no simultaneity is supported. New: \"AWS has introduced...\".\n2. Section 3: note said \"At the same time, Anthropic said...\"; same date problem. New: \"Anthropic said...\".\n3. Section 3 subheading: \"Vendors answer for their own tests\" covered only one vendor and one test. New: \"A vendor answers for its own test\"."
+}
