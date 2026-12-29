@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-30-google-gemini-code-stolen-testing-breach",
+  "publishedAt": "2026-12-30T03:15:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "Google",
+  "headline": "Alphabet says attacker took code from two Gemini models",
+  "body": "Alphabet said in a filing with the Securities and Exchange Commission that an attacker took copies of code from two of its AI models. According to Google, the attacker exploited an employee's credentials to gain access to a testing environment on December 24 and 25. Google says it found no signs of model tampering, and The Decoder notes that it mentions only code, not whether model weights were taken.",
+  "note": "The entry point was an employee credential, which puts access to testing environments in focus for any bank or fintech that uses AI models. The Decoder says Google argues the industry needs a collective defense against these attacks.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html" },
+    { "name": "The Decoder", "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "The hacker \"exploited a vulnerability involving an employee credential\" on Dec. 24 and 25, procuring copies of code from versions of its Gemini 4 Hydrogen and Gemini 4 Carbon models, Alphabet said in a filing with the Securities and Exchange Commission." },
+    { "source": 0, "text": "\"Google's security teams blocked the attacker's access to the testing environment,\" the company said in the filing." },
+    { "source": 1, "text": "According to Google , the attacker exploited a vulnerability involving an employee's credentials to gain access to a standalone testing environment on December 24 and 25, 2026." },
+    { "source": 1, "text": "The company says it found no signs of model tampering or insider involvement." },
+    { "source": 1, "text": "Google mentions only code and doesn't say whether model weights were taken." },
+    { "source": 1, "text": "It argues that the industry needs to mount a collective defense against these attacks." }
+  ]
+}
