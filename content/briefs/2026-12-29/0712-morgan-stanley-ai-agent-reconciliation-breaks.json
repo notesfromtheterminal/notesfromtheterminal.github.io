@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-29-morgan-stanley-ai-agent-reconciliation-breaks",
+  "publishedAt": "2026-12-29T07:12:00+07:00",
+  "section": "banking",
+  "tags": [
+    "models"
+  ],
+  "star": false,
+  "company": "Morgan Stanley",
+  "headline": "Morgan Stanley is using an AI agent to investigate reconciliation breaks",
+  "body": "Morgan Stanley is using an AI agent to help its controllers investigate reconciliation breaks in financial records. According to a case study by Anthropic, which helped build the agent, it processed 18,000 reconciliation breaks in its first month.",
+  "note": "The study did not give cost savings or accuracy rates. Morgan Stanley's professionals remain accountable for oversight, controls and outcomes, according to the study.",
+  "figure": {
+    "value": "18,000",
+    "label": "reconciliation breaks processed in first month, per Anthropic"
+  },
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/morgan-stanley-puts-ai-work-when-numbers-do-not-add-up/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Morgan Stanley is using an artificial intelligence agent to help its controllers investigate reconciliation breaks, or financial records that don’t match."
+    },
+    {
+      "source": 0,
+      "text": "The agent processed 18,000 of them in its first month of use, according to a case study by Anthropic , which helped the bank build the agent."
+    },
+    {
+      "source": 0,
+      "text": "Morgan Stanley’s professionals remain accountable for oversight, controls and outcomes, according to the study."
+    },
+    {
+      "source": 0,
+      "text": "per the study, which did not give cost savings or accuracy rates."
+    }
+  ]
+}

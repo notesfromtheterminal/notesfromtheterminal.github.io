@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-29-moneymoon-series-a-saudi-p2p-ai",
+  "publishedAt": "2026-12-29T07:12:00+07:00",
+  "section": "deals",
+  "tags": [
+    "banking"
+  ],
+  "star": false,
+  "company": "Moneymoon",
+  "headline": "Saudi peer-to-peer platform Moneymoon raises $6 million in Series A",
+  "body": "Moneymoon raised $6 million in a Series A round to keep building its peer-to-peer financing and investment platform in Saudi Arabia, the company said in a LinkedIn post. The round was led by SIB Capital through its S60 Ventures fund.",
+  "note": "Moneymoon says it is investing in artificial intelligence, machine learning and data science to assess and manage credit risk. It operates within the Saudi Central Bank's Regulatory Sandbox.",
+  "figure": {
+    "value": "$6M",
+    "label": "Series A round, led by SIB Capital's S60 Ventures fund"
+  },
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/investment-tracker/fintech-investments/2026/moneymoon-raises-6-million-dollars-scale-ai-powered-peer-lending-saudi-arabia/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Moneymoon raised $6 million in a Series A funding round to continue building its peer-to-peer financing and investment platform in Saudi Arabia, the company said in a post on LinkedIn."
+    },
+    {
+      "source": 0,
+      "text": "The round was led by SIB Capital through its S60 Ventures fund, with participation from AlJazira Capital , venture capital firms and family offices, according to the post."
+    },
+    {
+      "source": 0,
+      "text": "Moneymoon is investing in artificial intelligence, machine learning and data science to continuously improve how the company assesses, predicts and manages credit risk, per the post."
+    },
+    {
+      "source": 0,
+      "text": "We operate within the Saudi Central Bank’s Regulatory Sandbox , with the ambition of building a globally competitive company from Saudi Arabia,"
+    }
+  ]
+}
