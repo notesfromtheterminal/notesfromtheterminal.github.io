@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-29-aws-bedrock-managed-agents-openai-preview",
+  "publishedAt": "2026-12-29T17:10:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "Amazon Web Services",
+  "headline": "AWS introduced Amazon Bedrock Managed Agents for OpenAI in preview",
+  "body": "Amazon Web Services introduced Amazon Bedrock Managed Agents for OpenAI in preview, saying in a blog post on Monday. This enables customers to build agents with OpenAI models and keep the inference and session state on Amazon Bedrock. Customers keep tool execution on compute they control.",
+  "note": "For banks and payment firms weighing agents, the post says a customer's existing identity and permissions still apply.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/aws-and-openai-launch-managed-agents-service/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Amazon Web Services ( AWS ) has introduced Amazon Bedrock Managed Agents for OpenAI (BMA) in preview, saying in a Monday (Dec. 28) blog post that this enables customers to build agents with OpenAI models, keep the inference and session state on Amazon Bedrock and keep the tool execution on compute they control."
+    },
+    {
+      "source": 0,
+      "text": "In addition, the customer’s existing identity and permissions apply, according to the post."
+    }
+  ]
+}
