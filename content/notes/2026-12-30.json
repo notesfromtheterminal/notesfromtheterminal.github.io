@@ -20,15 +20,15 @@
     },
     {
       "head": "Control over where agents run",
-      "text": "Meanwhile AWS has introduced Amazon Bedrock Managed Agents for OpenAI in preview, and its blog post says customers can keep inference and session state on Amazon Bedrock and keep tool execution on compute they control. The post also says the customer's existing identity and permissions apply, and a risk team will want to read that post for itself.",
+      "text": "AWS has introduced Amazon Bedrock Managed Agents for OpenAI in preview, and its blog post says customers can keep inference and session state on Amazon Bedrock and keep tool execution on compute they control. The post also says the customer's existing identity and permissions apply, and a risk team will want to read that post for itself.",
       "support": [
         "Amazon Web Services ( AWS ) has introduced Amazon Bedrock Managed Agents for OpenAI (BMA) in preview, saying in a Monday (Dec. 28) blog post that this enables customers to build agents with OpenAI models, keep the inference and session state on Amazon Bedrock and keep the tool execution on compute they control.",
         "In addition, the customer’s existing identity and permissions apply, according to the post."
       ]
     },
     {
-      "head": "Vendors answer for their own tests",
-      "text": "At the same time, Anthropic said it is deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts. The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27, and did not run on Team and Enterprise accounts.",
+      "head": "A vendor answers for its own test",
+      "text": "Anthropic said it is deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts. The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27, and did not run on Team and Enterprise accounts.",
       "support": [
         "Anthropic on Tuesday said it's deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts.",
         "The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27, and \"did not read your chats, documents, or anything you typed.\"",
