@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-29-anthropic-umber-finch-fraud-test-ended",
+  "publishedAt": "2026-12-29T22:10:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "Anthropic",
+  "headline": "Anthropic ends Claude Desktop fraud test after privacy criticism and says it is deleting the data",
+  "body": "Anthropic said the fraud prevention test ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27. The company said it \"did not read your chats, documents, or anything you typed\" and that it will delete the data collected, unless required to keep it.",
+  "note": "Fraud checks on user devices are a trade-off every platform that holds accounts or payments faces, and how openly a vendor discloses them is part of what its business customers can weigh.",
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+    },
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Anthropic on Tuesday said it's deleting data from a fraud prevention test that drew privacy criticism for collecting information from some Claude Desktop accounts."
+    },
+    {
+      "source": 0,
+      "text": "The company said the tool ran on less than 10% of Free, Pro, Max and Ultra accounts between Dec. 15 and Dec. 27, and \"did not read your chats, documents, or anything you typed.\""
+    },
+    {
+      "source": 0,
+      "text": "Anthropic said it will delete the data collected and noted that the test did not run on Team and Enterprise accounts."
+    },
+    {
+      "source": 0,
+      "text": "Anthropic said it's deleting the data from the test unless required to keep it."
+    }
+  ]
+}
