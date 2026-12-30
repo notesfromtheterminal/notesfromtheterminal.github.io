@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-30-banks-encryption-upgrades-after-ai-findings",
+  "publishedAt": "2026-12-30T07:10:00+07:00",
+  "section": "banking",
+  "tags": ["rules"],
+  "star": true,
+  "company": "Bank of America",
+  "headline": "Banks speed up encryption replacement after Anthropic and OpenAI said AI found code weaknesses",
+  "body": "PYMNTS reports that banks are speeding up plans to replace their encryption after Anthropic and OpenAI said AI research had found weaknesses in some internet codes, and both said there was no immediate threat. Bank of America CEO Brian Moynihan said the bank had expected the threat to be \"four or five years out.\" The European Banking Authority found that only 8% of the European banks it surveyed have a migration plan in operation.",
+  "note": "A bank cannot move systems it has not listed, and the European Banking Authority found about a third of the 85 banks it surveyed have a complete, regularly updated inventory of their encryption. The replacement is post-quantum encryption, which the same report says the AI findings do not affect.",
+  "figure": { "value": "8%", "label": "European banks surveyed with a migration plan in operation" },
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-and-openai-put-banks-on-the-encryption-clock/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Banks are speeding up plans to replace their encryption after Anthropic and OpenAI said AI research had found weaknesses in some of the codes that protect the internet." },
+    { "source": 0, "text": "Both statements said there was no immediate threat." },
+    { "source": 0, "text": "Bank of America had expected the threat to be “four or five years out,” CEO Brian Moynihan said at a Dec. 9 Goldman Sachs conference." },
+    { "source": 0, "text": "About a third of the 85 European banks surveyed have a complete, regularly updated inventory of their encryption, the European Banking Authority found ." },
+    { "source": 0, "text": "Only 8% have a migration plan in operation." },
+    { "source": 0, "text": "The replacement is post-quantum encryption, which was designed to withstand future quantum computers and is not affected by the weaknesses the AI companies found." }
+  ]
+}

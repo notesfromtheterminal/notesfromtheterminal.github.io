@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-30-paycheck-adults-ai-bill-triage-survey",
+  "publishedAt": "2026-12-30T07:10:00+07:00",
+  "section": "payments",
+  "tags": ["banking"],
+  "headline": "Roughly 21 million US paycheck-to-paycheck adults use AI to pick which bill to pay",
+  "body": "PYMNTS Intelligence says roughly 21 million US adults living paycheck to paycheck have turned to AI to decide which bill gets paid first when cash runs short. Of the 37 million who faced more bills due than they could pay in the prior three months, 58.5% asked AI which bill to prioritize. Nearly nine in 10 AI users relied on a platform outside their bank's app as their primary money tool.",
+  "note": "PYMNTS Intelligence argues the blind spot for billers and lenders is distribution: if a bank's late fees and grace periods sit behind its logins, a chatbot cannot weigh them when it ranks bills.",
+  "figure": { "value": "21M", "label": "US paycheck-to-paycheck adults using AI to pick which bill to pay" },
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/news/artificial-intelligence/2026/21-million-consumers-let-ai-triage-bills-while-hidden-terms-cost-providers-cash/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Roughly 21 million adults in the United States living paycheck to paycheck have turned to artificial intelligence to decide which bill gets paid first when cash runs short" },
+    { "source": 0, "text": "Among the 37 million paycheck-to-paycheck AI users who faced more bills due than they could pay at once over the prior three months, 58.5% asked AI which bill to prioritize, per the report." },
+    { "source": 0, "text": "Nearly nine in 10 AI users relied on a platform outside their bank’s app as their primary money tool, with general chatbots leading." },
+    { "source": 0, "text": "The blind spot for billers, utilities and lenders is distribution." },
+    { "source": 0, "text": "If the bank’s late fees, grace periods or extensions sit behind logins or off the open web, chatbots cannot weigh them." }
+  ]
+}

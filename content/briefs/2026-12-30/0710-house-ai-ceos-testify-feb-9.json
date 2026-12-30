@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-30-house-committee-ai-ceos-testify-feb-9",
+  "publishedAt": "2026-12-30T07:10:00+07:00",
+  "section": "models",
+  "tags": ["rules"],
+  "headline": "Five top AI leaders agree to testify before House committee on Feb. 9",
+  "body": "Rep. Frank Pallone, the incoming House Energy and Commerce Committee chair, announced the hearing, scheduled for Feb. 9. CNBC reports that Sen. Bernie Sanders also sent a letter calling on the same tech leaders to testify publicly at an unspecific date.",
+  "note": "For banks and payment firms that build on these companies' models, the hearing is an early signal of where congressional rules on AI may head.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Incoming House Energy and Commerce Committee Chair Frank Pallone, D-N.J., announced the hearing, scheduled for Feb. 9." },
+    { "source": 0, "text": "The leaders of the top artificial intelligence companies have agreed to testify before Congress in February, in one of Democrats' first major moves as they prepare to take the gavels and attempt to rein in AI." },
+    { "source": 0, "text": "Rep. Frank Pallone, D-N.J., the incoming chair of the House Energy and Commerce Committee, announced on Tuesday that Anthropic CEO Dario Amodei , Alphabet CEO Sundar Pichai , Meta CEO Mark Zuckerberg , OpenAI CEO Sam Altman and SpaceX CEO Elon Musk will appear on Feb. 9." },
+    { "source": 0, "text": "Sen. Bernie Sanders , I-Vt., who is set to lead the Senate Health, Education, Labor and Pensions Committee, sent a letter to tech leaders calling them to testify publicly at an unspecific date on the threats AI could pose to the economy, retirees, schools and hospitals." }
+  ]
+}
