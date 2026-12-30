@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-31-california-adm-rules-lending-2027",
+  "publishedAt": "2026-12-31T03:08:00+07:00",
+  "section": "rules",
+  "tags": [
+    "banking"
+  ],
+  "star": false,
+  "headline": "California's automated decision rules for lending apply from January 1, 2027",
+  "body": "Alston & Bird says California's rules on automated decision-making technology (ADMT) apply from January 1, 2027. From that date, covered businesses must notify consumers before using ADMT, and offer an opt-out unless an exception applies. PYMNTS says the rules cover technology that replaces or substantially replaces human decision-making in areas including lending.",
+  "note": "For lenders, notice and opt-out rights apply before a tool is used.",
+  "sources": [
+    {
+      "name": "Alston & Bird",
+      "url": "https://alston.com/en/insights/publications/2026/12/ai-automated-decision-making-chatbot-regulations"
+    },
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/legal/2026/5-states-ring-in-2027-with-new-automated-decision-making-rules/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "California’s CCPA regulations on businesses’ use of automated decision-making technology (ADMT) to make significant decisions apply beginning January 1, 2027, requiring pre-use notices, opt-out rights (subject to exceptions), and access rights."
+    },
+    {
+      "source": 0,
+      "text": "Starting January 1, 2027, covered businesses must notify consumers before using ADMT, offer an opt-out unless an exception applies (such as a human appeal), and respond to requests for access to information about their use of ADMT in relation to the consumer."
+    },
+    {
+      "source": 0,
+      "text": "A decision is “significant” if it results in the provision or denial of financial or lending services, housing, education enrollment or opportunities, employment or independent contracting opportunities or compensation, or health care services."
+    },
+    {
+      "source": 1,
+      "text": "California’s ADMT regulations, adopted under the California Consumer Privacy Act, cover technologies that replace or substantially replace human decision-making in areas including employment, lending, housing, education and healthcare."
+    },
+    {
+      "source": 0,
+      "text": "On January 1, 2027, California and Colorado artificial intelligence rules take effect that may change your use of automated decision-making tools and technologies and artificial intelligence (AI) chatbots."
+    }
+  ]
+}

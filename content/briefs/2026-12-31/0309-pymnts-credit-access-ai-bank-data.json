@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-31-pymnts-credit-access-ai-bank-data",
+  "publishedAt": "2026-12-31T03:09:00+07:00",
+  "section": "banking",
+  "tags": [],
+  "star": false,
+  "headline": "Consumers with credit access issues would let an AI agent view bank transaction history",
+  "body": "According to PYMNTS Intelligence's report, “A Second Look at Origination,” 52% of consumers with credit access issues would let an AI agent continuously view their bank transaction history, compared with 40% without those issues. PYMNTS says credit access issues include a credit score of less than 601, a card application rejected in the past two years, or a lack of credit history.",
+  "note": "For lenders, consumers with credit access issues are more willing to share bank transaction data.",
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/consumer-finance/2026/credit-constrained-consumers-are-more-willing-to-trust-ai-with-their-financial-data/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "According to PYMNTS Intelligence’s report, “A Second Look at Origination,” 52% of consumers with credit access issues would let an AI agent continuously view their bank transaction history, compared with 40% of consumers without those issues."
+    },
+    {
+      "source": 0,
+      "text": "For context, credit access issues include a credit score of less than 601, a credit card application that’s been rejected in the past two years, or a lack of credit history."
+    }
+  ]
+}
