@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-31",
+  "publishedAt": "2026-12-31T07:00:00+07:00",
+  "title": "Counting the attacks, the providers and the gaps",
+  "dek": "A central bank survey, an encryption push and a payroll figure all ask what a firm can show about its AI.",
+  "lead": "2026-12-30-rbi-fsr-ai-cyberattack-survey",
+  "stories": [
+    "2026-12-30-banks-encryption-upgrades-after-ai-findings",
+    "2026-12-30-paychex-ai-agents-150000-payrolls"
+  ],
+  "body": [
+    {
+      "head": "A regulator counts the attempts",
+      "text": "The Reserve Bank of India's December 2026 Financial Stability Report says around 70 per cent of the banks and non-banking financial companies (NBFCs) it surveyed detected attempted AI-enabled cyberattacks, and two institutions reported financial losses from deepfake impersonation. The survey covered 26 entities, a small group, and the figure is still one to hold up against our own incident logs.",
+      "support": [
+        "According to data from the Reserve Bank of India's Financial Stability Report December 2026, around 70 per cent of surveyed banks and non-banking financial companies (NBFCs) detected attempted artificial intelligence-enabled cyberattacks.",
+        "Most of these attempts involved reconnaissance and API probing, while two institutions reported financial losses from deepfake impersonation.",
+        "The findings came from a survey of 26 entities, comprising six public sector banks (PSBs), five foreign banks (FBs), seven private sector banks (PVBs), and eight NBFCs."
+      ]
+    },
+    {
+      "head": "Few providers, thin insurance",
+      "text": "The same report says three global technology firms accounted for nearly two-thirds of reported AI provider relationships across cloud services, foundation models, and integration platforms. Only one-third of the surveyed institutions held insurance policies that explicitly covered losses from AI-enabled cyber incidents, and the other two-thirds were silent on them.",
+      "support": [
+        "Third-party concentration emerged as a key vulnerability, as three global technology firms accounted for nearly two-thirds of reported AI provider relationships across cloud services, foundation models, and integration platforms.",
+        "Only one-third of the surveyed institutions held insurance policies that explicitly covered losses from AI-enabled cyber incidents, while the remaining two-thirds remained silent on such events."
+      ]
+    },
+    {
+      "head": "Encryption plans are the other gap",
+      "text": "Banks are also speeding up plans to replace their encryption, and only 8% have a migration plan in operation. Bank of America CEO Brian Moynihan said the bank had expected the threat to be \"four or five years out.\"",
+      "support": [
+        "Banks are speeding up plans to replace their encryption after Anthropic and OpenAI said AI research had found weaknesses in some of the codes that protect the internet.",
+        "Only 8% have a migration plan in operation.",
+        "Bank of America had expected the threat to be “four or five years out,” CEO Brian Moynihan said at a Dec. 9 Goldman Sachs conference."
+      ]
+    },
+    {
+      "head": "Agents at work, with people nearby",
+      "text": "Paychex CEO John Gibson said AI agents have run more than 150,000 payrolls without human intervention this fiscal year, though specialists still review payrolls customers send by email. If we are the ones signing off on an agent's work, the first question is what we could show today: an inventory of our AI, an incident log, a list of providers.",
+      "support": [
+        "Paychex CEO John Gibson said AI agents have run more than 150,000 payrolls without human intervention this fiscal year, though specialists still review payrolls customers send by email."
+      ]
+    }
+  ],
+  "suggestion": "A line on which of these three records (inventory, incident log, provider list) your own team could produce fastest would fit at the end of the last section."
+}
