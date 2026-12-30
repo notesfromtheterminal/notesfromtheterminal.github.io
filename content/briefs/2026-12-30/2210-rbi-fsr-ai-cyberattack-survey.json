@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-30-rbi-fsr-ai-cyberattack-survey",
+  "publishedAt": "2026-12-30T22:10:00+07:00",
+  "section": "banking",
+  "tags": ["rules"],
+  "star": true,
+  "company": "Reserve Bank of India",
+  "headline": "RBI survey: about 70% of 26 banks and NBFCs detected attempted AI-enabled cyberattacks",
+  "body": "In its December 2026 Financial Stability Report, the Reserve Bank of India (RBI) said around 70 per cent of surveyed banks and non-banking financial companies (NBFCs) detected attempted AI-enabled cyberattacks. Two institutions reported financial losses from deepfake impersonation. The survey covered 26 entities, and three global technology firms accounted for nearly two-thirds of reported AI provider relationships.",
+  "note": "The survey is small, but it puts numbers on two things risk teams track: how often AI-linked attacks are being attempted, and how few providers sit behind bank AI systems. Only one-third of respondents held insurance that explicitly covered AI-enabled cyber losses.",
+  "figure": { "value": "~70%", "label": "of 26 surveyed banks and NBFCs detected AI-enabled attack attempts" },
+  "sources": [
+    { "name": "The Tribune (ANI)", "url": "https://www.tribuneindia.com/news/ai-enabled-cyberattacks/around-70-of-surveyed-banks-nbfcs-detect-ai-enabled-cyberattack-attempts-rbi-report" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "According to data from the Reserve Bank of India's Financial Stability Report December 2026, around 70 per cent of surveyed banks and non-banking financial companies (NBFCs) detected attempted artificial intelligence-enabled cyberattacks." },
+    { "source": 0, "text": "Most of these attempts involved reconnaissance and API probing, while two institutions reported financial losses from deepfake impersonation." },
+    { "source": 0, "text": "The findings came from a survey of 26 entities, comprising six public sector banks (PSBs), five foreign banks (FBs), seven private sector banks (PVBs), and eight NBFCs." },
+    { "source": 0, "text": "Third-party concentration emerged as a key vulnerability, as three global technology firms accounted for nearly two-thirds of reported AI provider relationships across cloud services, foundation models, and integration platforms." },
+    { "source": 0, "text": "Only one-third of the surveyed institutions held insurance policies that explicitly covered losses from AI-enabled cyber incidents, while the remaining two-thirds remained silent on such events." }
+  ]
+}
