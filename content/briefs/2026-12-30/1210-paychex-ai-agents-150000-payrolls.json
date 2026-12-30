@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-30-paychex-ai-agents-150000-payrolls",
+  "publishedAt": "2026-12-30T12:10:00+07:00",
+  "section": "payments",
+  "tags": [],
+  "company": "Paychex",
+  "headline": "Paychex CEO says AI agents ran more than 150,000 payrolls without human intervention",
+  "body": "Paychex CEO John Gibson said AI agents have run more than 150,000 payrolls without human intervention this fiscal year, though specialists still review payrolls customers send by email. Gibson gave the figure on the company's Dec. 22 earnings call, and Paychex is testing bundles, per-employee fees and outcome-based pricing for some AI products.",
+  "note": "The pricing detail is the part to watch: Paychex is not charging customers by how much AI they use, and is testing bundles and outcome-based prices instead.",
+  "figure": { "value": "150,000", "label": "payrolls run by AI agents without human intervention this fiscal year" },
+  "sources": [
+    { "name": "PYMNTS", "url": "https://www.pymnts.com/back-office/payroll/2026/paychexs-ai-runs-150000-payrolls-without-a-human/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Paychex CEO John Gibson said AI agents have run more than 150,000 payrolls without human intervention this fiscal year, though specialists still review payrolls customers send by email." },
+    { "source": 0, "text": "CEO John Gibson gave the figure on the company’s Dec. 22 earnings call ." },
+    { "source": 0, "text": "Paychex is testing bundles, per-employee fees and outcome-based pricing for some AI products, and about 40% of Paycor enterprise clients already pay for AI-enabled reporting and data insights." },
+    { "source": 0, "text": "Paychex is not charging customers by how much AI they use, Gibson said." }
+  ]
+}

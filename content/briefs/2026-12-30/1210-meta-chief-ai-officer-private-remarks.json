@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-30-meta-chief-ai-officer-private-remarks",
+  "publishedAt": "2026-12-30T12:10:00+07:00",
+  "section": "models",
+  "tags": [],
+  "company": "Meta",
+  "headline": "Meta's chief AI officer apologized for private remarks on AI",
+  "body": "The New York Times reported private remarks that Wang, Meta's 29-year-old chief AI officer, made to startup founders this past summer. TechCrunch says Wang told the audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy. Wang later apologized on X, and said the Times used excerpts that were \"clearly taken out of context.\"",
+  "note": "The gap between Mark Zuckerberg's public argument that AI should empower workers and Wang's private remarks is the detail to watch for anyone planning for AI's effect on staffing.",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "The New York Times reported Tuesday on private remarks that Wang, Meta’s 29-year-old chief AI officer, made to startup founders this past summer at an event hosted by the investment firm Greenoaks, and they differ pretty dramatically from what his employer has been saying."
+    },
+    {
+      "source": 0,
+      "text": "While Mark Zuckerberg has publicly argued that AI should empower workers rather than replace them, Wang told his audience that AI will be better than people at building businesses, and that tech giants like Meta could hollow out the economy."
+    },
+    {
+      "source": 0,
+      "text": "Wang later apologized on X for his language, which included referring to humans as “stupid” and “retards.”"
+    },
+    {
+      "source": 0,
+      "text": "Wrote Wang, “It was totally dumb and wrong and that’s on me.”"
+    },
+    {
+      "source": 0,
+      "text": "But he said the Times used excerpts that were “clearly taken out of context,” and that while he takes AI’s risks seriously, he firmly believes they can be mitigated."
+    }
+  ]
+}
