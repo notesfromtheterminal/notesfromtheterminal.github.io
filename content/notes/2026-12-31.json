@@ -11,7 +11,7 @@
   "body": [
     {
       "head": "A regulator counts the attempts",
-      "text": "The Reserve Bank of India's December 2026 Financial Stability Report says around 70 per cent of the banks and non-banking financial companies (NBFCs) it surveyed detected attempted AI-enabled cyberattacks, and two institutions reported financial losses from deepfake impersonation. The survey covered 26 entities, a small group, and the figure is still one to hold up against our own incident logs.",
+      "text": "The Reserve Bank of India's December 2026 Financial Stability Report says around 70 per cent of the banks and non-banking financial companies (NBFCs) it surveyed detected attempted AI-enabled cyberattacks, and two institutions reported financial losses from deepfake impersonation. The survey covered 26 entities, and the figure is still one to hold up against our own incident logs.",
       "support": [
         "According to data from the Reserve Bank of India's Financial Stability Report December 2026, around 70 per cent of surveyed banks and non-banking financial companies (NBFCs) detected attempted artificial intelligence-enabled cyberattacks.",
         "Most of these attempts involved reconnaissance and API probing, while two institutions reported financial losses from deepfake impersonation.",
@@ -28,7 +28,7 @@
     },
     {
       "head": "Encryption plans are the other gap",
-      "text": "Banks are also speeding up plans to replace their encryption, and only 8% have a migration plan in operation. Bank of America CEO Brian Moynihan said the bank had expected the threat to be \"four or five years out.\"",
+      "text": "Banks are also speeding up plans to replace their encryption. Bank of America CEO Brian Moynihan said the bank had expected the threat to be \"four or five years out.\"",
       "support": [
         "Banks are speeding up plans to replace their encryption after Anthropic and OpenAI said AI research had found weaknesses in some of the codes that protect the internet.",
         "Only 8% have a migration plan in operation.",
