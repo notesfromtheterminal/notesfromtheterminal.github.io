@@ -1,0 +1,7 @@
+{
+  "note": "2026-12-31",
+  "commit": "ee9f5a47670f1d1219b8033f1e125eb0685c075d",
+  "verdict": "APPROVED",
+  "at": "2026-12-30T16:48:35.274Z",
+  "notes": "Fixed by the review run, then approved:\n1. Section 3: note said \"and only 8% have a migration plan in operation\" about banks generally. Source: \"only 8% of European banks surveyed have a migration plan in operation\" (85 European banks, per the European Banking Authority). The section's evidence lacks the scope, so the clause is cut: \"Banks are also speeding up plans to replace their encryption.\"\n2. Section 1: \"a small group\" is not in the source. Cut: \"The survey covered 26 entities, and the figure is still one to hold up against our own incident logs.\""
+}
