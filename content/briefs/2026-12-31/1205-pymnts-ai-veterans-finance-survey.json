@@ -1,0 +1,33 @@
+{
+  "id": "2026-12-31-pymnts-ai-veterans-finance-survey",
+  "publishedAt": "2026-12-31T12:05:00+07:00",
+  "section": "banking",
+  "tags": [],
+  "star": false,
+  "headline": "PYMNTS survey: consumers with a year of generative AI experience consider it essential for finances",
+  "body": "In the July edition of PYMNTS Intelligence's Consumer AI Benchmark Report, based on a survey of 2,226 U.S. adults, 31% of consumers with at least one year of generative AI experience consider the technology essential for managing finances and banking, compared with 13% of newcomers. PYMNTS Intelligence says banks and FinTechs face a widening retention gap as seasoned users come to rely on AI models for money decisions.",
+  "note": "For banks and FinTechs, the report's focus is the retention gap among experienced users, who already rely on AI for money decisions.",
+  "figure": {
+    "value": "31%",
+    "label": "consumers with at least one year of generative AI experience"
+  },
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions/"
+    }
+  ],
+  "wire": [
+    "5b333a3b2dce"
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "The July edition of the Consumer AI Benchmark Report , based on a survey of 2,226 U.S. adults, indicates 31% of consumers with at least one year of generative AI experience consider the technology essential for managing finances and banking, compared with 13% of newcomers."
+    },
+    {
+      "source": 0,
+      "text": "Banks and FinTechs face a widening retention gap as seasoned generative artificial intelligence users move past experimentation and come to rely on AI models for money decisions, according to PYMNTS Intelligence ."
+    }
+  ]
+}
