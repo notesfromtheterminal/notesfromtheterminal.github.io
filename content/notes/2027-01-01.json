@@ -20,15 +20,15 @@
     },
     {
       "head": "Some borrowers are willing to share",
-      "text": "Meanwhile a PYMNTS Intelligence report, “A Second Look at Origination,” found that 52% of consumers with credit access issues would let an AI agent continuously view their bank transaction history, compared with 40% of consumers without those issues. PYMNTS says credit access issues include a credit score of less than 601, a rejected card application in the past two years, or a lack of credit history.",
+      "text": "A PYMNTS Intelligence report, “A Second Look at Origination,” found that 52% of consumers with credit access issues would let an AI agent continuously view their bank transaction history, compared with 40% of consumers without those issues. PYMNTS says credit access issues include a credit score of less than 601, a rejected card application in the past two years, or a lack of credit history.",
       "support": [
         "According to PYMNTS Intelligence’s report, “A Second Look at Origination,” 52% of consumers with credit access issues would let an AI agent continuously view their bank transaction history, compared with 40% of consumers without those issues.",
         "For context, credit access issues include a credit score of less than 601, a credit card application that’s been rejected in the past two years, or a lack of credit history."
       ]
     },
     {
-      "head": "Networks test intent checks",
-      "text": "At the same time JCB has formed an agentic commerce pact with Google Cloud, and the two companies also want to run proof-of-concept testing of technologies to verify transactions and ensure they match customer intent. PYMNTS adds that as agentic commerce becomes more popular, confirming that purchases are authentic will become a critical challenge for payments.",
+      "head": "A card brand eyes intent checks",
+      "text": "JCB has formed an agentic commerce pact with Google Cloud, and the two companies also want to conduct proof-of-concept testing of technologies to verify transactions and ensure they match customer intent. PYMNTS adds that as agentic commerce becomes more popular, confirming that purchases are authentic will become a critical challenge for payments.",
       "support": [
         "Japanese payment brand JCB has formed an agentic commerce pact with Google Cloud .",
         "The companies also want to conduct proof-of-concept testing of technologies to verify transactions and ensure they match customer intent.",
@@ -37,7 +37,7 @@
     },
     {
       "head": "A question for the new year",
-      "text": "Putting the three side by side, we have a regulator asking customers to keep agents out, a survey showing some borrowers open to sharing data, and a network working on checks that a purchase matches what the customer wanted. For anyone building or approving agent products this year, the practical question is what permission an agent should carry and who can see it."
+      "text": "Putting the three side by side, we have a regulator asking customers to keep agents out, a survey showing some borrowers open to sharing data, and a card brand that wants to test technologies to verify transactions match customer intent. For anyone building or approving agent products, the practical question is what permission an agent should carry and who can see it."
     }
   ]
 }
