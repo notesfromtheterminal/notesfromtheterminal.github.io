@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "publishedAt": "2027-01-01T07:00:00+07:00",
+  "title": "Who gets to hold the keys to the account",
+  "dek": "A central bank advisory, a survey of borrowers and a card network pact all circle the same question: how an AI agent gets access.",
+  "lead": "2026-12-31-bnm-ai-agents-bank-accounts-warning",
+  "stories": [
+    "2026-12-31-pymnts-credit-access-ai-bank-data",
+    "2026-12-31-jcb-google-cloud-agentic-commerce"
+  ],
+  "body": [
+    {
+      "head": "A central bank draws a line",
+      "text": "Bank Negara Malaysia (BNM) issued five precautionary steps for consumers in an infographic titled “Assemble your defences!”, and one of them is about AI. The advisory says that when using AI tools, consumers should never share banking credentials or allow AI agents to control their bank accounts.",
+      "support": [
+        "PETALING JAYA: Bank Negara Malaysia (BNM) has issued five precautionary steps to help consumers protect their banking and personal data from scams.",
+        "In an infographic titled “Assemble your defences!”, the central bank urged consumers to secure credentials, update devices, verify requests, monitor accounts and act fast on suspicious activity.",
+        "“When using AI tools, never share banking credentials or allow AI agents to control your bank accounts,” the advisory added."
+      ]
+    },
+    {
+      "head": "Some borrowers are willing to share",
+      "text": "A PYMNTS Intelligence report, “A Second Look at Origination,” found that 52% of consumers with credit access issues would let an AI agent continuously view their bank transaction history, compared with 40% of consumers without those issues. PYMNTS says credit access issues include a credit score of less than 601, a rejected card application in the past two years, or a lack of credit history.",
+      "support": [
+        "According to PYMNTS Intelligence’s report, “A Second Look at Origination,” 52% of consumers with credit access issues would let an AI agent continuously view their bank transaction history, compared with 40% of consumers without those issues.",
+        "For context, credit access issues include a credit score of less than 601, a credit card application that’s been rejected in the past two years, or a lack of credit history."
+      ]
+    },
+    {
+      "head": "A card brand eyes intent checks",
+      "text": "JCB has formed an agentic commerce pact with Google Cloud, and the two companies also want to conduct proof-of-concept testing of technologies to verify transactions and ensure they match customer intent. PYMNTS adds that as agentic commerce becomes more popular, confirming that purchases are authentic will become a critical challenge for payments.",
+      "support": [
+        "Japanese payment brand JCB has formed an agentic commerce pact with Google Cloud .",
+        "The companies also want to conduct proof-of-concept testing of technologies to verify transactions and ensure they match customer intent.",
+        "And as agentic commerce becomes more popular, confirming that purchases are authentic will become a critical challenge for payments."
+      ]
+    },
+    {
+      "head": "A question for the new year",
+      "text": "Putting the three side by side, we have a regulator asking customers to keep agents out, a survey showing some borrowers open to sharing data, and a card brand that wants to test technologies to verify transactions match customer intent. For anyone building or approving agent products, the practical question is what permission an agent should carry and who can see it."
+    }
+  ]
+}
