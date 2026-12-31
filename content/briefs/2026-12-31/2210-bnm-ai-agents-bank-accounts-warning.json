@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-31-bnm-ai-agents-bank-accounts-warning",
+  "publishedAt": "2026-12-31T22:10:00+07:00",
+  "section": "sea",
+  "tags": [
+    "banking",
+    "rules"
+  ],
+  "star": false,
+  "company": "Bank Negara Malaysia",
+  "headline": "Bank Negara Malaysia's advisory says to never let AI agents control bank accounts",
+  "body": "Bank Negara Malaysia (BNM), the central bank, issued five precautionary steps for consumers in an infographic titled \"Assemble your defences!\", The Star reports. The advisory said that when using AI tools, consumers should \"never share banking credentials or allow AI agents to control your bank accounts.\" BNM also recommended turning on transaction alerts and reviewing statements regularly.",
+  "note": "Agentic banking and shopping assistants depend on customers granting access, and the central bank's advisory points the other way. Banks building agent products will need a sanctioned route for delegated access, so customers have no reason to share passwords.",
+  "sources": [
+    {
+      "name": "The Star",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/31/bnm-issues-five-anti-scam-steps-as-ai-and-phishing-risks-grow"
+    },
+    {
+      "name": "Malay Mail (Bernama)",
+      "url": "https://www.malaymail.com/news/malaysia/2026/12/31/dont-let-ai-agents-access-your-bank-accounts-bank-negara-warns-malaysians/249067"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "PETALING JAYA: Bank Negara Malaysia (BNM) has issued five precautionary steps to help consumers protect their banking and personal data from scams."
+    },
+    {
+      "source": 0,
+      "text": "In an infographic titled “Assemble your defences!”, the central bank urged consumers to secure credentials, update devices, verify requests, monitor accounts and act fast on suspicious activity."
+    },
+    {
+      "source": 0,
+      "text": "“When using AI tools, never share banking credentials or allow AI agents to control your bank accounts,” the advisory added."
+    },
+    {
+      "source": 0,
+      "text": "It also recommended turning on transaction alerts, reviewing statements regularly and reporting unfamiliar charges regardless of size."
+    },
+    {
+      "source": 0,
+      "text": "Suspected scam victims should also contact the National Scam Response Centre (NSRC) at 997."
+    }
+  ]
+}
