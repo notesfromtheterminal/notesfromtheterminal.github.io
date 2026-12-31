@@ -1,0 +1,7 @@
+{
+  "note": "2027-01-01",
+  "commit": "c18185b2cd34e548a2af67a98e8fc07238041000",
+  "verdict": "APPROVED",
+  "at": "2026-12-31T16:48:22.336Z",
+  "notes": "Fixed by the review run, then approved:\n1. Heading \"Networks test intent checks\" overstated: source says JCB and Google Cloud \"want to conduct proof-of-concept testing\"; one card brand, not networks. New: \"A card brand eyes intent checks\".\n2. \"At the same time JCB ... want to run\" : JCB's release was Dec. 28, BNM advisory Dec. 31, so \"at the same time\" is a false time link. Source: \"The companies also want to conduct proof-of-concept testing\". New: \"JCB has formed ... also want to conduct\".\n3. Closing: \"a network working on checks\" overstated (\"want to conduct ... testing\"). New: \"a card brand that wants to test technologies to verify transactions match customer intent\". Also cut \"this year\" (unsupported time word).\n4. \"Meanwhile a PYMNTS Intelligence report\" removed time link (briefs from different days): \"A PYMNTS Intelligence report\"."
+}
