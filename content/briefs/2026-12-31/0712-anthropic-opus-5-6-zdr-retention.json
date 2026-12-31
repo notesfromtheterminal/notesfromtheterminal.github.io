@@ -1,0 +1,23 @@
+{
+  "id": "2026-12-31-anthropic-opus-5-6-zdr-retention",
+  "publishedAt": "2026-12-31T07:12:00+07:00",
+  "section": "models",
+  "tags": ["banking"],
+  "star": false,
+  "company": "Anthropic",
+  "headline": "Anthropic extends 30-day data retention to Claude Opus 5.6 for ZDR agreements",
+  "body": "Anthropic has extended its default 30-day data retention policy to Claude Opus 5.6, including for companies with Zero Data Retention (ZDR) agreements. Anthropic cites security concerns, and says that larger patterns of misuse, such as state-sponsored espionage or data extortion campaigns, only surface across many requests. The company says it doesn't use the stored data to train its models.",
+  "note": "For a company with a ZDR agreement, Opus 5.6 needs explicit approval to run without retention, or the company must switch to Opus 5.5.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Anthropic has extended its default 30-day data retention policy to Claude Opus 5.6." },
+    { "source": 0, "text": "For companies with Zero Data Retention (ZDR) agreements, the new rule applies whether they use Claude through the API, Claude Code, AWS Bedrock, Google Cloud, or Microsoft Foundry, according to Anthropic ." },
+    { "source": 0, "text": "Anthropic cites security concerns as the reason for the change:" },
+    { "source": 0, "text": "Larger patterns of misuse, such as state-sponsored espionage or data extortion campaigns, only surface when our safeguards classifiers can zoom out across many requests." },
+    { "source": 0, "text": "The company says it doesn't use the stored data to train its models." },
+    { "source": 0, "text": "Organizations with Zero Data Retention (ZDR) agreements need explicit approval to use it internally without data retention." },
+    { "source": 0, "text": "Otherwise, they must switch to Opus 5.5." }
+  ]
+}

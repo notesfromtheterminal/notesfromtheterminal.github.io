@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-31-spacex-grok-trained-on-claude-answers",
+  "publishedAt": "2026-12-31T07:12:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "company": "SpaceX",
+  "headline": "SpaceX reportedly used Claude's answers to train Grok, NYT reports",
+  "body": "According to The New York Times, SpaceX secretly used Anthropic's AI models to train its chatbot, Grok. The Times reports that SpaceX teams spent more than a year comparing Grok's answers with those from Anthropic's models, and sometimes used Claude's responses as training data. After Anthropic executives complained, SpaceX cut off access to Anthropic's models and shut down the training projects.",
+  "note": "The case shows that Anthropic's terms of service prohibit that kind of training, and that Anthropic can now audit how SpaceX uses its models.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers" },
+    { "source": 0, "text": "SpaceX secretly used Anthropic's AI models to train its own chatbot, Grok." },
+    { "source": 0, "text": "That's according to The New York Times, which spoke with more than a dozen current and former SpaceX employees and reviewed internal memos." },
+    { "source": 0, "text": "The Times now reports that SpaceX teams spent more than a year comparing Grok's answers with those from Anthropic's models." },
+    { "source": 0, "text": "Sometimes they went further, using Claude's responses as training data for Grok." },
+    { "source": 0, "text": "Anthropic's terms of service prohibit that kind of training." },
+    { "source": 0, "text": "After Anthropic executives complained, SpaceX cut off access to Anthropic's models and shut down the training projects, which involved hundreds of people." },
+    { "source": 0, "text": "Anthropic can now audit how SpaceX uses its models, too." }
+  ]
+}
