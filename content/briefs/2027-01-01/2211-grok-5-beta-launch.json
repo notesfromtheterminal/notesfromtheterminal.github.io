@@ -1,0 +1,19 @@
+{
+  "id": "2027-01-01-grok-5-beta-launch",
+  "publishedAt": "2027-01-01T22:11:00+07:00",
+  "section": "models",
+  "tags": [],
+  "star": false,
+  "headline": "SpaceXSI rolls out Grok 5 in beta as its new flagship model",
+  "body": "SpaceXSI is rolling out Grok 5 in beta as its new flagship AI model for coding, engineering and knowledge work. The Decoder reports that Artificial Analysis scored it 60 on its Intelligence Index, behind Claude Opus 5.6 at 65 and GPT-6.3 Astra at 61. Standard API rates are $2 per million input tokens and $6 per million output tokens.",
+  "note": "Artificial Analysis found Grok 5 costs 52 to 89 percent less per task than Grok 4.7, which matters to teams pricing agent workloads.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "SpaceXSI is rolling out Grok 5, its new flagship AI model for coding, engineering, and knowledge work." },
+    { "source": 0, "text": "Grok 5 scored 60 on the Intelligence Index from independent benchmarking firm Artificial Analysis, a 25-point improvement over Grok 4.7. That puts it roughly on par with Gemini 4 Neon (59), behind Anthropic's Claude Opus 5.6 (65) and OpenAI's GPT-6.3 Astra (61)." },
+    { "source": 0, "text": "Standard API rates are $2 per million input tokens and $6 per million output tokens." },
+    { "source": 0, "text": "Artificial Analysis also found that Grok 5 costs 52 to 89 percent less per task than its predecessor, depending on the compute setting." }
+  ]
+}

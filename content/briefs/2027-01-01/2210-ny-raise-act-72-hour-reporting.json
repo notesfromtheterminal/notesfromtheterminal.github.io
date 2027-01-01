@@ -1,0 +1,18 @@
+{
+  "id": "2027-01-01-ny-raise-act-72-hour-reporting",
+  "publishedAt": "2027-01-01T22:10:00+07:00",
+  "section": "rules",
+  "tags": [],
+  "star": false,
+  "headline": "New York RAISE Act goes into effect with new AI safety incident reporting requirements",
+  "body": "New York's Responsible AI Safety and Education (RAISE) Act went into effect on Friday. CNBC reports that Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence have registered as large frontier developers, according to DIGIT, an office within New York's Department of Financial Services. The law requires them to report critical safety incidents to DIGIT within 72 hours after discovery.",
+  "note": "Banks that buy from these labs may see incident disclosures on a tighter clock, so vendor-risk teams could check how their contracts handle notice.",
+  "sources": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday." },
+    { "source": 0, "text": "Anthropic , Google , Meta , Microsoft , OpenAI and SpaceX Super Intelligence (formerly known as xAI) have already registered as large frontier developers and will be subject to the new regulations, according to the Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT), part of New York's Department of Financial Services." },
+    { "source": 0, "text": "The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports." }
+  ]
+}
