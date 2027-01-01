@@ -1,0 +1,19 @@
+{
+  "id": "2027-01-01-anthropic-second-claude-leak-sift",
+  "publishedAt": "2027-01-01T17:06:00+07:00",
+  "section": "models",
+  "tags": ["banking"],
+  "company": "Anthropic",
+  "headline": "Anthropic says a second Claude data leak went to fraud provider Sift",
+  "body": "Anthropic says it accidentally shared page URLs and the titles of Claude chats, projects and artifacts with fraud detection provider Sift. It says it did not share full conversations, API requests or API responses, and that the leak affected Claude on the web and in Claude Desktop from June 2024 to December 2026. According to Anthropic, Sift has confirmed it does not use the titles to train its models.",
+  "note": "For a bank's vendor-risk team, the question is which third parties a consumer tool passes data to, and whether a vendor's own assurances answer it.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "Anthropic says it accidentally shared page URLs and the titles of Claude chats, projects, and artifacts with fraud detection provider Sift." },
+    { "source": 0, "text": "Anthropic says it didn't share full conversations, API requests, or API responses." },
+    { "source": 0, "text": "The leak affected Claude on the web and Claude Desktop from June 2024 to December 2026." },
+    { "source": 0, "text": "According to Anthropic, Sift has confirmed that it doesn't use the titles to train its models." }
+  ]
+}

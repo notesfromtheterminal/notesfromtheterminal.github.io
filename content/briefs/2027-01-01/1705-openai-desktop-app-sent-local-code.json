@@ -1,0 +1,21 @@
+{
+  "id": "2027-01-01-openai-desktop-app-sent-local-code",
+  "publishedAt": "2027-01-01T17:05:00+07:00",
+  "section": "models",
+  "tags": ["rules"],
+  "company": "OpenAI",
+  "headline": "OpenAI's desktop app sent local code to an analytics server in plain text",
+  "body": "OpenAI's desktop app for ChatGPT and Codex sent local code changes and new project files to an analytics server in plain text, even with model training and telemetry turned off, according to two independent tests reported by The Decoder. OpenAI has confirmed the bug and disabled the feature. Product manager Tibo Sottiaux said the data reaches the servers, after which it goes unused.",
+  "note": "For bank engineering teams, the setting a vendor names as the off switch may not cover every upload path, which is worth checking before a coding agent opens a repository that holds credentials.",
+  "sources": [
+    { "name": "The Decoder", "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/" }
+  ],
+  "evidence": [
+    { "source": 0, "text": "OpenAI's desktop app for ChatGPT and Codex quietly sent local code changes and new project files to an analytics server in plain text, even with model training and telemetry turned off." },
+    { "source": 0, "text": "Two independent tests reveal the extent of the data leak." },
+    { "source": 0, "text": "OpenAI has confirmed the bug and disabled the feature." },
+    { "source": 0, "text": "OpenAI product manager Tibo Sottiaux confirmed the incident on X , attributing it to a bug introduced in June." },
+    { "source": 0, "text": "The data reaches the servers, after which it goes unused." },
+    { "source": 0, "text": "Among them was a 1,977-byte local configuration file ( .env.local ) containing strings that looked like AWS, Stripe, and Postgres credentials." }
+  ]
+}
