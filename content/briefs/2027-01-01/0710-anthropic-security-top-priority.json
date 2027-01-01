@@ -1,0 +1,41 @@
+{
+  "id": "2027-01-01-anthropic-security-top-priority",
+  "publishedAt": "2027-01-01T07:10:00+07:00",
+  "section": "models",
+  "tags": [
+    "rules"
+  ],
+  "star": false,
+  "company": "Anthropic",
+  "headline": "Amodei says Anthropic will make security its top priority in January",
+  "body": "Amodei says on X that attackers failed to break into Anthropic, unlike at Google, and that \"who resists an attack and who falls prey to one can involve a lot of luck.\" He says Anthropic will step up its security work in January, making it the company's \"top priority\" for the new year.",
+  "note": "For a bank or fintech that relies on a model provider, the provider's security is part of vendor risk, and Amodei's own account is that luck played a part.",
+  "sources": [
+    {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Amodei confirmed on X that attackers failed to break into Anthropic, unlike at Google ."
+    },
+    {
+      "source": 0,
+      "text": "But as he put it, \"who resists an attack and who falls prey to one can involve a lot of luck.\""
+    },
+    {
+      "source": 0,
+      "text": "The company has spent the past few months moving some of its best developers into security roles."
+    },
+    {
+      "source": 0,
+      "text": "Amodei said Anthropic will step up those efforts in January, making security its \"top priority\" for the new year."
+    },
+    {
+      "source": 0,
+      "text": "Amodei was responding to critics who question the geopolitical advantage of building more powerful AI models if security at AI companies is too weak to stop rivals from stealing and replicating those frontier models."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "2027-01-01-pymnts-bnpl-ai-shopping-essentials",
+  "publishedAt": "2027-01-01T07:12:00+07:00",
+  "section": "payments",
+  "tags": [],
+  "star": false,
+  "headline": "Estimated 112 million US consumers would ask AI assistants to find BNPL for essentials",
+  "body": "Groceries, utility bills and home services top the list of purchases for which Americans would ask an AI shopping assistant to find a merchant offering buy now, pay later. Estimated 112 million U.S. consumers, or 44% of adults, would do the same for essentials. PYMNTS Intelligence produced the report in collaboration with PayPal.",
+  "note": "These are survey answers about what consumers would do, so the 44% is stated intent only.",
+  "figure": {
+    "value": "44%",
+    "label": "of US adults who would ask an AI assistant to find BNPL for essentials"
+  },
+  "sources": [
+    {
+      "name": "PYMNTS",
+      "url": "https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "Groceries, utility bills and home services top the list of purchases for which Americans would ask an artificial intelligence shopping assistant to find a merchant offering buy now, pay later (BNPL)."
+    },
+    {
+      "source": 0,
+      "text": "An estimated 112 million U.S. consumers, or 44% of adults, would give an AI assistant those instructions when shopping for essentials."
+    },
+    {
+      "source": 0,
+      "text": "That exceeds the 39% who would do so for leisure and hospitality purchases and the 35% who would seek installment payment options for retail purchases."
+    },
+    {
+      "source": 0,
+      "text": "The findings come from “ BNPL in Agentic Shopping: How Payment Preferences Drive Merchant Selection ,” a December PYMNTS Intelligence report produced in collaboration with PayPal."
+    },
+    {
+      "source": 0,
+      "text": "The research surveyed 2,634 U.S. consumers in July about the role they want payment options to play when AI assistants shop on their behalf."
+    }
+  ]
+}
