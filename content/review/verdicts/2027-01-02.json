@@ -1,0 +1,7 @@
+{
+  "note": "2027-01-02",
+  "commit": "0c33ec0842d369c337e08790a8dd632d277d3136",
+  "verdict": "APPROVED",
+  "at": "2027-01-01T16:48:03.240Z",
+  "notes": "Fixed by the review run, then approved:\n1. Dek: note said \"Anthropic and OpenAI each reported data going to outside services\". Source: OpenAI's leak was found by two independent tests and OpenAI \"confirmed the bug\". New: \"Anthropic disclosed and OpenAI confirmed data going to outside services\" (same in email preview).\n2. Section 2 heading \"Two disclosures from one day\" -> \"Two data leaks from one day\" (source: \"data leak\"; OpenAI's was found by outside tests).\n3. Section 2: cut \"Meanwhile\" (source's \"Meanwhile\" linked a lawsuit, not OpenAI).\n4. Section 1: \"goes into effect on Friday\" -> \"went into effect on Friday\" (note is dated Saturday; matches dek).\n5. Section 4: \"what each one reports\" -> \"what each one has to report\" (source: the law \"requires AI companies to report\")."
+}
