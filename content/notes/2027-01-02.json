@@ -1,0 +1,45 @@
+{
+  "date": "2027-01-02",
+  "publishedAt": "2027-01-02T07:00:00+07:00",
+  "title": "The AI labs now report incidents on a clock",
+  "dek": "New York's RAISE Act went into effect on Friday, while Anthropic disclosed and OpenAI confirmed data going to outside services.",
+  "lead": "2027-01-01-ny-raise-act-72-hour-reporting",
+  "stories": [
+    "2027-01-01-anthropic-second-claude-leak-sift",
+    "2027-01-01-openai-desktop-app-sent-local-code",
+    "2027-01-01-anthropic-security-top-priority"
+  ],
+  "body": [
+    {
+      "head": "A reporting clock starts",
+      "text": "New York's Responsible AI Safety and Education (RAISE) Act went into effect on Friday, and it sets a timeline that is much shorter than California's existing 15-day deadline: the law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery. Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX Super Intelligence have already registered as large frontier developers.",
+      "support": [
+        "New York State's Responsible AI Safety and Education (RAISE) Act, an AI regulation passed in 2025, goes into effect on Friday.",
+        "The law requires AI companies to report critical safety incidents to DIGIT within 72 hours after discovery, a much shorter timeline than California's existing 15-day deadline for safety incident reports.",
+        "Anthropic , Google , Meta , Microsoft , OpenAI and SpaceX Super Intelligence (formerly known as xAI) have already registered as large frontier developers and will be subject to the new regulations, according to the Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT), part of New York's Department of Financial Services."
+      ]
+    },
+    {
+      "head": "Two data leaks from one day",
+      "text": "Anthropic says it accidentally shared page URLs and the titles of Claude chats, projects, and artifacts with fraud detection provider Sift, and it says it didn't share full conversations, API requests, or API responses. OpenAI's desktop app for ChatGPT and Codex quietly sent local code changes and new project files to an analytics server in plain text, even with model training and telemetry turned off, and OpenAI has confirmed the bug and disabled the feature.",
+      "support": [
+        "Anthropic says it accidentally shared page URLs and the titles of Claude chats, projects, and artifacts with fraud detection provider Sift.",
+        "Anthropic says it didn't share full conversations, API requests, or API responses.",
+        "OpenAI's desktop app for ChatGPT and Codex quietly sent local code changes and new project files to an analytics server in plain text, even with model training and telemetry turned off.",
+        "OpenAI has confirmed the bug and disabled the feature."
+      ]
+    },
+    {
+      "head": "Security moves up the list",
+      "text": "Amodei said Anthropic will step up its security efforts in January, making security its \"top priority\" for the new year. He was responding to critics who question the geopolitical advantage of building more powerful AI models if security at AI companies is too weak to stop rivals from stealing and replicating those frontier models.",
+      "support": [
+        "Amodei said Anthropic will step up those efforts in January, making security its \"top priority\" for the new year.",
+        "Amodei was responding to critics who question the geopolitical advantage of building more powerful AI models if security at AI companies is too weak to stop rivals from stealing and replicating those frontier models."
+      ]
+    },
+    {
+      "head": "What to ask your vendors",
+      "text": "If your bank or lender buys from any of these labs, it may be worth asking what each one has to report and how fast, and what data its apps send to outside services. Which of your own tools share data with third parties, and would you hear about it within days?"
+    }
+  ]
+}
