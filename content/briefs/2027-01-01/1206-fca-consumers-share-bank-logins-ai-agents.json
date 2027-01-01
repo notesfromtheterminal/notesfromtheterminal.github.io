@@ -1,0 +1,40 @@
+{
+  "id": "2027-01-01-fca-consumers-share-bank-logins-ai-agents",
+  "publishedAt": "2027-01-01T12:06:00+07:00",
+  "section": "rules",
+  "tags": [
+    "banking"
+  ],
+  "star": false,
+  "headline": "UK watchdog warns consumers not to share bank passwords with AI agents",
+  "body": "On Tuesday, Dec 29, the Financial Conduct Authority (FCA) warned consumers not to share banking passwords or login details with AI agents. The FCA published research showing one in eight adults surveyed would let an AI agent invest 100 British pounds without approving every trade.",
+  "note": "The FCA separates asking AI for help from giving it permission to act. HSBC is among the UK banks that have banned customers from using AI agents for accounts and payments.",
+  "sources": [
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents"
+    }
+  ],
+  "evidence": [
+    {
+      "source": 0,
+      "text": "The United Kingdom’s financial watchdog has warned consumers not to share banking passwords or login details with artificial intelligence (AI) agents, as it intensifies scrutiny of the increasingly popular AI bots."
+    },
+    {
+      "source": 0,
+      "text": "Tuesday’s warning from the Financial Conduct Authority (FCA) comes after the body published research showing one in eight adults surveyed would be happy to let an AI agent invest 100 British pounds ($127) on their behalf without approving every trade."
+    },
+    {
+      "source": 0,
+      "text": "“AI agents could make managing your money easier, but there’s a big difference between asking AI for help and giving it permission to act,” FCA strategy director Charlotte Clark said."
+    },
+    {
+      "source": 0,
+      "text": "HSBC is among the UK banks that have banned customers from using AI agents to access their accounts or carry out online transactions, including payments."
+    },
+    {
+      "source": 0,
+      "text": "Published On 29 Dec 2026 29 Dec 2026"
+    }
+  ]
+}
